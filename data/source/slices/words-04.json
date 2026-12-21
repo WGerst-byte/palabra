@@ -1,0 +1,1016 @@
+[
+  {
+    "id": "w0868",
+    "es": "naturaleza",
+    "de": "Natur",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0869",
+    "es": "mundo",
+    "de": "Welt",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0870",
+    "es": "tierra",
+    "de": "Erde",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0871",
+    "es": "cielo",
+    "de": "Himmel",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0872",
+    "es": "sol",
+    "de": "Sonne",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0873",
+    "es": "luna",
+    "de": "Mond",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0874",
+    "es": "estrella",
+    "de": "Stern",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0875",
+    "es": "planeta",
+    "de": "Planet",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0876",
+    "es": "universo",
+    "de": "Universum",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0877",
+    "es": "espacio",
+    "de": "Raum",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0878",
+    "es": "nube",
+    "de": "Wolke",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0879",
+    "es": "lluvia",
+    "de": "Regen",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0880",
+    "es": "nieve",
+    "de": "Schnee",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0881",
+    "es": "granizo",
+    "de": "Hagel",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0882",
+    "es": "viento",
+    "de": "Wind",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0883",
+    "es": "tormenta",
+    "de": "Sturm",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0884",
+    "es": "trueno",
+    "de": "Donner",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0885",
+    "es": "relámpago",
+    "de": "Blitz",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0886",
+    "es": "arcoíris",
+    "de": "Regenbogen",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0887",
+    "es": "niebla",
+    "de": "Nebel",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0888",
+    "es": "rocío",
+    "de": "Tau",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0889",
+    "es": "calor",
+    "de": "Hitze",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0890",
+    "es": "frío",
+    "de": "Kälte",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0891",
+    "es": "temperatura",
+    "de": "Temperatur",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0892",
+    "es": "clima",
+    "de": "Klima",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0893",
+    "es": "tiempo",
+    "de": "Wetter/Zeit",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0894",
+    "es": "estación",
+    "de": "Jahreszeit",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0895",
+    "es": "primavera",
+    "de": "Frühling",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0896",
+    "es": "verano",
+    "de": "Sommer",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0897",
+    "es": "otoño",
+    "de": "Herbst",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0898",
+    "es": "invierno",
+    "de": "Winter",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0899",
+    "es": "amanecer",
+    "de": "Sonnenaufgang",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0900",
+    "es": "atardecer",
+    "de": "Sonnenuntergang",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0901",
+    "es": "sombra",
+    "de": "Schatten",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0902",
+    "es": "aire",
+    "de": "Luft",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0903",
+    "es": "oxígeno",
+    "de": "Sauerstoff",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0904",
+    "es": "fuego",
+    "de": "Feuer",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0905",
+    "es": "arena",
+    "de": "Sand",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0906",
+    "es": "piedra",
+    "de": "Stein",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0907",
+    "es": "roca",
+    "de": "Fels",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0908",
+    "es": "volcán",
+    "de": "Vulkan",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0909",
+    "es": "terremoto",
+    "de": "Erdbeben",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0910",
+    "es": "inundación",
+    "de": "Überschwemmung",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0911",
+    "es": "sequía",
+    "de": "Dürre",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0912",
+    "es": "mar",
+    "de": "Meer",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0913",
+    "es": "océano",
+    "de": "Ozean",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0914",
+    "es": "costa",
+    "de": "Küste",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0915",
+    "es": "isla",
+    "de": "Insel",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0916",
+    "es": "península",
+    "de": "Halbinsel",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0917",
+    "es": "golfo",
+    "de": "Golf",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0918",
+    "es": "bahía",
+    "de": "Bucht",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0919",
+    "es": "cabo",
+    "de": "Kap",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0920",
+    "es": "arroyo",
+    "de": "Bach",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0921",
+    "es": "laguna",
+    "de": "Lagune",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0922",
+    "es": "pantano",
+    "de": "Sumpf",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0923",
+    "es": "selva",
+    "de": "Dschungel",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0924",
+    "es": "jungla",
+    "de": "Dschungel",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0925",
+    "es": "desierto",
+    "de": "Wüste",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0926",
+    "es": "oasis",
+    "de": "Oase",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0927",
+    "es": "pradera",
+    "de": "Wiese",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0928",
+    "es": "campo",
+    "de": "Feld",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0929",
+    "es": "huerto",
+    "de": "Gemüsegarten",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0930",
+    "es": "flor",
+    "de": "Blume",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0931",
+    "es": "rosa",
+    "de": "Rose",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0932",
+    "es": "margarita",
+    "de": "Gänseblümchen",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0933",
+    "es": "tulipán",
+    "de": "Tulpe",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0934",
+    "es": "girasol",
+    "de": "Sonnenblume",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0935",
+    "es": "clavel",
+    "de": "Nelke",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0936",
+    "es": "lirio",
+    "de": "Lilie",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0937",
+    "es": "orquídea",
+    "de": "Orchidee",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0938",
+    "es": "árbol",
+    "de": "Baum",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0939",
+    "es": "arbusto",
+    "de": "Strauch",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0940",
+    "es": "hierba",
+    "de": "Gras",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0941",
+    "es": "planta",
+    "de": "Pflanze",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0942",
+    "es": "hoja",
+    "de": "Blatt",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0943",
+    "es": "rama",
+    "de": "Zweig",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0944",
+    "es": "tronco",
+    "de": "Stamm",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0945",
+    "es": "raíz",
+    "de": "Wurzel",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0946",
+    "es": "semilla",
+    "de": "Samen",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0947",
+    "es": "fruto",
+    "de": "Frucht",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0948",
+    "es": "animal",
+    "de": "Tier",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0949",
+    "es": "mamífero",
+    "de": "Säugetier",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0950",
+    "es": "ave",
+    "de": "Vogel",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0951",
+    "es": "pájaro",
+    "de": "Vogel",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0952",
+    "es": "pez",
+    "de": "Fisch",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0953",
+    "es": "reptil",
+    "de": "Reptil",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0954",
+    "es": "anfibio",
+    "de": "Amphibie",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0955",
+    "es": "insecto",
+    "de": "Insekt",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0956",
+    "es": "perro",
+    "de": "Hund",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0957",
+    "es": "cachorro",
+    "de": "Welpe",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0958",
+    "es": "gato",
+    "de": "Katze",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0959",
+    "es": "gatito",
+    "de": "Kätzchen",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0960",
+    "es": "caballo",
+    "de": "Pferd",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0961",
+    "es": "yegua",
+    "de": "Stute",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0962",
+    "es": "potro",
+    "de": "Fohlen",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0963",
+    "es": "vaca",
+    "de": "Kuh",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0964",
+    "es": "toro",
+    "de": "Stier",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0965",
+    "es": "ternero",
+    "de": "Kalb",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0966",
+    "es": "oveja",
+    "de": "Schaf",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0967",
+    "es": "cabra",
+    "de": "Ziege",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0968",
+    "es": "cerdo",
+    "de": "Schwein",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0969",
+    "es": "jabalí",
+    "de": "Wildschwein",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0970",
+    "es": "liebre",
+    "de": "Hase",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0971",
+    "es": "ratón",
+    "de": "Maus",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0972",
+    "es": "rata",
+    "de": "Ratte",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0973",
+    "es": "ardilla",
+    "de": "Eichhörnchen",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0974",
+    "es": "zorro",
+    "de": "Fuchs",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0975",
+    "es": "lobo",
+    "de": "Wolf",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0976",
+    "es": "oso",
+    "de": "Bär",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0977",
+    "es": "ciervo",
+    "de": "Hirsch",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0978",
+    "es": "corzo",
+    "de": "Reh",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0979",
+    "es": "elefante",
+    "de": "Elefant",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0980",
+    "es": "león",
+    "de": "Löwe",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0981",
+    "es": "leona",
+    "de": "Löwin",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0982",
+    "es": "tigre",
+    "de": "Tiger",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0983",
+    "es": "pantera",
+    "de": "Panther",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0984",
+    "es": "jirafa",
+    "de": "Giraffe",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0985",
+    "es": "cebra",
+    "de": "Zebra",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0986",
+    "es": "mono",
+    "de": "Affe",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0987",
+    "es": "chimpancé",
+    "de": "Schimpanse",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0988",
+    "es": "gorila",
+    "de": "Gorilla",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0989",
+    "es": "hipopótamo",
+    "de": "Flusspferd",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0990",
+    "es": "rinoceronte",
+    "de": "Nashorn",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0991",
+    "es": "camello",
+    "de": "Kamel",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0992",
+    "es": "dromedario",
+    "de": "Dromedar",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0993",
+    "es": "llama",
+    "de": "Lama",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0994",
+    "es": "alpaca",
+    "de": "Alpaka",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0995",
+    "es": "canguro",
+    "de": "Känguru",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0996",
+    "es": "koala",
+    "de": "Koala",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0997",
+    "es": "panda",
+    "de": "Panda",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0998",
+    "es": "oso polar",
+    "de": "Eisbär",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w0999",
+    "es": "foca",
+    "de": "Robbe",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w1000",
+    "es": "delfín",
+    "de": "Delfin",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w1001",
+    "es": "ballena",
+    "de": "Wal",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w1002",
+    "es": "tiburón",
+    "de": "Hai",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w1003",
+    "es": "tortuga",
+    "de": "Schildkröte",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w1004",
+    "es": "serpiente",
+    "de": "Schlange",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w1005",
+    "es": "lagarto",
+    "de": "Eidechse",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w1006",
+    "es": "cocodrilo",
+    "de": "Krokodil",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w1007",
+    "es": "rana",
+    "de": "Frosch",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w1008",
+    "es": "sapo",
+    "de": "Kröte",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w1009",
+    "es": "mariposa",
+    "de": "Schmetterling",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w1010",
+    "es": "abeja",
+    "de": "Biene",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w1011",
+    "es": "avispa",
+    "de": "Wespe",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w1012",
+    "es": "hormiga",
+    "de": "Ameise",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w1013",
+    "es": "mosquito",
+    "de": "Mücke",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w1014",
+    "es": "mosca",
+    "de": "Fliege",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w1015",
+    "es": "araña",
+    "de": "Spinne",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w1016",
+    "es": "escarabajo",
+    "de": "Käfer",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w1017",
+    "es": "mariquita",
+    "de": "Marienkäfer",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w1018",
+    "es": "gusano",
+    "de": "Wurm",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w1019",
+    "es": "caracol",
+    "de": "Schnecke",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w1020",
+    "es": "águila",
+    "de": "Adler",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w1021",
+    "es": "halcón",
+    "de": "Falke",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w1022",
+    "es": "búho",
+    "de": "Uhu",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w1023",
+    "es": "lechuza",
+    "de": "Schleiereule",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w1024",
+    "es": "cuervo",
+    "de": "Rabe",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w1025",
+    "es": "paloma",
+    "de": "Taube",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w1026",
+    "es": "gorrión",
+    "de": "Spatz",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w1027",
+    "es": "golondrina",
+    "de": "Schwalbe",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w1028",
+    "es": "cigüeña",
+    "de": "Storch",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w1029",
+    "es": "flamenco",
+    "de": "Flamingo",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w1030",
+    "es": "pingüino",
+    "de": "Pinguin",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w1031",
+    "es": "avestruz",
+    "de": "Strauß",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w1032",
+    "es": "gallina",
+    "de": "Henne",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w1033",
+    "es": "gallo",
+    "de": "Hahn",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w1034",
+    "es": "pollo",
+    "de": "Huhn/Küken",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w1035",
+    "es": "pato",
+    "de": "Ente",
+    "topic": "Natur, Wetter und Tiere"
+  },
+  {
+    "id": "w1036",
+    "es": "cisne",
+    "de": "Schwan",
+    "topic": "Natur, Wetter und Tiere"
+  }
+]

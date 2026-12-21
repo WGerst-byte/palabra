@@ -1,0 +1,930 @@
+{
+  "w1037": {
+    "exampleEs": "La academia ofrece cursos de verano para jóvenes.",
+    "exampleDe": "Die Akademie bietet Sommerkurse für Jugendliche an."
+  },
+  "w1038": {
+    "exampleEs": "Mi clase tiene veinticinco estudiantes este año.",
+    "exampleDe": "Meine Klasse hat dieses Jahr fünfundzwanzig Schüler."
+  },
+  "w1039": {
+    "exampleEs": "El aula está llena de mesas y sillas.",
+    "exampleDe": "Das Klassenzimmer ist voller Tische und Stühle."
+  },
+  "w1040": {
+    "exampleEs": "Hice un curso de cocina de cuatro semanas.",
+    "exampleDe": "Ich machte einen vierwöchigen Kochkurs."
+  },
+  "w1041": {
+    "exampleEs": "Cada asignatura tiene un profesor diferente.",
+    "exampleDe": "Jedes Schulfach hat einen anderen Lehrer."
+  },
+  "w1042": {
+    "exampleEs": "La biología es una materia muy interesante.",
+    "exampleDe": "Biologie ist ein sehr interessantes Fach."
+  },
+  "w1043": {
+    "exampleEs": "La lección de hoy trata sobre los verbos.",
+    "exampleDe": "Die heutige Lektion handelt von Verben."
+  },
+  "w1044": {
+    "exampleEs": "Hago los deberes de matemáticas antes de cenar.",
+    "exampleDe": "Ich mache die Mathe-Hausaufgaben vor dem Abendessen."
+  },
+  "w1045": {
+    "exampleEs": "Mañana tengo un examen de historia muy difícil.",
+    "exampleDe": "Morgen habe ich eine sehr schwierige Geschichtsprüfung."
+  },
+  "w1046": {
+    "exampleEs": "Tuvimos una prueba sorpresa en clase.",
+    "exampleDe": "Wir hatten einen Überraschungstest im Unterricht."
+  },
+  "w1047": {
+    "exampleEs": "Obtuve una nota muy alta en el examen.",
+    "exampleDe": "Ich erhielt eine sehr gute Note in der Prüfung."
+  },
+  "w1048": {
+    "exampleEs": "Recibí una calificación positiva por mi proyecto.",
+    "exampleDe": "Ich erhielt eine positive Bewertung für mein Projekt."
+  },
+  "w1049": {
+    "exampleEs": "Necesito el título universitario para trabajar en ese hospital.",
+    "exampleDe": "Ich brauche den Universitätsabschluss, um in diesem Krankenhaus zu arbeiten."
+  },
+  "w1050": {
+    "exampleEs": "Recibí el diploma después de terminar el curso.",
+    "exampleDe": "Ich erhielt das Diplom nach Abschluss des Kurses."
+  },
+  "w1051": {
+    "exampleEs": "Estudiar una carrera universitaria requiere mucho esfuerzo.",
+    "exampleDe": "Ein Universitätsstudium erfordert viel Anstrengung."
+  },
+  "w1052": {
+    "exampleEs": "Dedico mucho tiempo al estudio de la medicina.",
+    "exampleDe": "Ich widme dem Studium der Medizin viel Zeit."
+  },
+  "w1053": {
+    "exampleEs": "El aprendizaje de un nuevo idioma lleva tiempo.",
+    "exampleDe": "Das Lernen einer neuen Sprache braucht Zeit."
+  },
+  "w1054": {
+    "exampleEs": "La enseñanza de idiomas necesita profesores bien preparados.",
+    "exampleDe": "Der Sprachunterricht braucht gut ausgebildete Lehrer."
+  },
+  "w1055": {
+    "exampleEs": "Una buena educación abre muchas puertas profesionales.",
+    "exampleDe": "Eine gute Bildung öffnet viele berufliche Türen."
+  },
+  "w1056": {
+    "exampleEs": "El maestro explicó la lección con mucha paciencia.",
+    "exampleDe": "Der Lehrer erklärte die Lektion mit viel Geduld."
+  },
+  "w1057": {
+    "exampleEs": "La estudiante entregó su trabajo al final del semestre.",
+    "exampleDe": "Die Studentin gab ihre Arbeit am Ende des Semesters ab."
+  },
+  "w1058": {
+    "exampleEs": "El director de la escuela habló con los padres.",
+    "exampleDe": "Der Schuldirektor sprach mit den Eltern."
+  },
+  "w1059": {
+    "exampleEs": "La directora anunció cambios en el horario escolar.",
+    "exampleDe": "Die Direktorin kündigte Änderungen am Stundenplan an."
+  },
+  "w1060": {
+    "exampleEs": "Entregué los papeles en la secretaría del centro.",
+    "exampleDe": "Ich gab die Unterlagen im Sekretariat der Schule ab."
+  },
+  "w1061": {
+    "exampleEs": "Los alumnos hacen experimentos en el laboratorio.",
+    "exampleDe": "Die Schüler machen Experimente im Labor."
+  },
+  "w1062": {
+    "exampleEs": "Estoy leyendo un libro sobre la historia de España.",
+    "exampleDe": "Ich lese gerade ein Buch über die Geschichte Spaniens."
+  },
+  "w1063": {
+    "exampleEs": "Escribo las palabras nuevas en mi cuaderno.",
+    "exampleDe": "Ich schreibe die neuen Wörter in mein Heft."
+  },
+  "w1064": {
+    "exampleEs": "Anoté la dirección en una libreta pequeña.",
+    "exampleDe": "Ich notierte die Adresse in einem kleinen Notizbuch."
+  },
+  "w1065": {
+    "exampleEs": "Necesito una hoja de papel para escribir.",
+    "exampleDe": "Ich brauche ein Blatt Papier zum Schreiben."
+  },
+  "w1066": {
+    "exampleEs": "Dibuja el círculo con un lápiz.",
+    "exampleDe": "Zeichne den Kreis mit einem Bleistift."
+  },
+  "w1067": {
+    "exampleEs": "Firmo el documento con un bolígrafo azul.",
+    "exampleDe": "Ich unterschreibe das Dokument mit einem blauen Kugelschreiber."
+  },
+  "w1068": {
+    "exampleEs": "Antes se escribía con una pluma de ave.",
+    "exampleDe": "Früher schrieb man mit einer Vogelfeder."
+  },
+  "w1069": {
+    "exampleEs": "Borro el error con la goma de borrar.",
+    "exampleDe": "Ich radiere den Fehler mit dem Radiergummi aus."
+  },
+  "w1070": {
+    "exampleEs": "Traza una línea recta con la regla.",
+    "exampleDe": "Ziehe mit dem Lineal eine gerade Linie."
+  },
+  "w1071": {
+    "exampleEs": "Necesito unas tijeras para cortar este papel.",
+    "exampleDe": "Ich brauche eine Schere, um dieses Papier zu schneiden."
+  },
+  "w1072": {
+    "exampleEs": "El pegamento se seca muy rápido.",
+    "exampleDe": "Der Kleber trocknet sehr schnell."
+  },
+  "w1073": {
+    "exampleEs": "Me regalaron un estuche con lápices de colores.",
+    "exampleDe": "Ich bekam ein Federmäppchen mit Buntstiften geschenkt."
+  },
+  "w1074": {
+    "exampleEs": "La profesora escribe la fecha en la pizarra.",
+    "exampleDe": "Die Lehrerin schreibt das Datum an die Tafel."
+  },
+  "w1075": {
+    "exampleEs": "El niño dibuja un sol con tiza.",
+    "exampleDe": "Das Kind malt mit Kreide eine Sonne."
+  },
+  "w1076": {
+    "exampleEs": "Marco las palabras importantes con un rotulador.",
+    "exampleDe": "Ich markiere die wichtigen Wörter mit einem Filzstift."
+  },
+  "w1077": {
+    "exampleEs": "Busco la palabra en el diccionario.",
+    "exampleDe": "Ich suche das Wort im Wörterbuch."
+  },
+  "w1078": {
+    "exampleEs": "La gramática española tiene muchos tiempos verbales.",
+    "exampleDe": "Die spanische Grammatik hat viele Zeitformen."
+  },
+  "w1079": {
+    "exampleEs": "Amplío mi vocabulario leyendo cada día.",
+    "exampleDe": "Ich erweitere meinen Wortschatz, indem ich jeden Tag lese."
+  },
+  "w1080": {
+    "exampleEs": "La lectura de este libro me resulta muy interesante.",
+    "exampleDe": "Das Lesen dieses Buches finde ich sehr interessant."
+  },
+  "w1081": {
+    "exampleEs": "La escritura de este texto me llevó una hora.",
+    "exampleDe": "Das Schreiben dieses Textes dauerte eine Stunde."
+  },
+  "w1082": {
+    "exampleEs": "Mi ortografía en español ha mejorado mucho.",
+    "exampleDe": "Meine Rechtschreibung im Spanischen hat sich sehr verbessert."
+  },
+  "w1083": {
+    "exampleEs": "Las matemáticas son mi asignatura favorita.",
+    "exampleDe": "Mathematik ist mein Lieblingsfach."
+  },
+  "w1084": {
+    "exampleEs": "Las ciencias explican muchos fenómenos naturales.",
+    "exampleDe": "Die Naturwissenschaften erklären viele natürliche Phänomene."
+  },
+  "w1085": {
+    "exampleEs": "En historia estudiamos la Edad Media.",
+    "exampleDe": "In Geschichte behandeln wir das Mittelalter."
+  },
+  "w1086": {
+    "exampleEs": "La geografía nos ayuda a entender el mundo.",
+    "exampleDe": "Die Geografie hilft uns, die Welt zu verstehen."
+  },
+  "w1087": {
+    "exampleEs": "En filosofía hablamos sobre la libertad humana.",
+    "exampleDe": "In Philosophie sprechen wir über die menschliche Freiheit."
+  },
+  "w1088": {
+    "exampleEs": "Me gusta mucho el arte contemporáneo.",
+    "exampleDe": "Ich mag die zeitgenössische Kunst sehr."
+  },
+  "w1089": {
+    "exampleEs": "La música clásica me ayuda a concentrarme.",
+    "exampleDe": "Klassische Musik hilft mir, mich zu konzentrieren."
+  },
+  "w1090": {
+    "exampleEs": "En educación física jugamos al fútbol.",
+    "exampleDe": "Im Sportunterricht spielen wir Fußball."
+  },
+  "w1091": {
+    "exampleEs": "El inglés es un idioma muy útil para viajar.",
+    "exampleDe": "Englisch ist eine sehr nützliche Sprache zum Reisen."
+  },
+  "w1092": {
+    "exampleEs": "La lengua materna se aprende desde pequeño.",
+    "exampleDe": "Die Muttersprache lernt man von klein auf."
+  },
+  "w1093": {
+    "exampleEs": "Aprendo inglés para conseguir un mejor trabajo.",
+    "exampleDe": "Ich lerne Englisch, um einen besseren Job zu bekommen."
+  },
+  "w1094": {
+    "exampleEs": "El español se habla en España y en Latinoamérica.",
+    "exampleDe": "Spanisch wird in Spanien und in Lateinamerika gesprochen."
+  },
+  "w1095": {
+    "exampleEs": "Mi hermana estudia francés en la universidad.",
+    "exampleDe": "Meine Schwester studiert Französisch an der Universität."
+  },
+  "w1096": {
+    "exampleEs": "El alemán es un idioma difícil para mí.",
+    "exampleDe": "Deutsch ist für mich eine schwierige Sprache."
+  },
+  "w1097": {
+    "exampleEs": "Me gustaría aprender italiano antes de viajar a Roma.",
+    "exampleDe": "Ich würde gern Italienisch lernen, bevor ich nach Rom reise."
+  },
+  "w1098": {
+    "exampleEs": "Ella habla portugués porque creció en Brasil.",
+    "exampleDe": "Sie spricht Portugiesisch, weil sie in Brasilien aufgewachsen ist."
+  },
+  "w1099": {
+    "exampleEs": "El curso de ruso empieza el próximo lunes.",
+    "exampleDe": "Der Russischkurs beginnt nächsten Montag."
+  },
+  "w1100": {
+    "exampleEs": "Aprender chino requiere mucha paciencia.",
+    "exampleDe": "Chinesisch zu lernen erfordert viel Geduld."
+  },
+  "w1101": {
+    "exampleEs": "Todavía no entiendo las películas en japonés.",
+    "exampleDe": "Ich verstehe noch keine Filme auf Japanisch."
+  },
+  "w1102": {
+    "exampleEs": "Ella estudia árabe por motivos de trabajo.",
+    "exampleDe": "Sie lernt Arabisch aus beruflichen Gründen."
+  },
+  "w1103": {
+    "exampleEs": "Busco trabajo desde hace tres meses.",
+    "exampleDe": "Ich suche seit drei Monaten Arbeit."
+  },
+  "w1104": {
+    "exampleEs": "Encontrar empleo en esta ciudad resulta bastante difícil.",
+    "exampleDe": "In dieser Stadt eine Beschäftigung zu finden, ist ziemlich schwierig."
+  },
+  "w1105": {
+    "exampleEs": "El oficio de panadero requiere mucha paciencia.",
+    "exampleDe": "Der Beruf des Bäckers erfordert viel Geduld."
+  },
+  "w1106": {
+    "exampleEs": "¿Qué profesión te gustaría ejercer en el futuro?",
+    "exampleDe": "Welchen Beruf möchtest du in Zukunft ausüben?"
+  },
+  "w1107": {
+    "exampleEs": "Mi padre trabaja en una empresa de tecnología.",
+    "exampleDe": "Mein Vater arbeitet in einem Technologieunternehmen."
+  },
+  "w1108": {
+    "exampleEs": "Llego a la oficina a las nueve.",
+    "exampleDe": "Ich komme um neun Uhr im Büro an."
+  },
+  "w1109": {
+    "exampleEs": "La fábrica de coches está fuera de la ciudad.",
+    "exampleDe": "Die Autofabrik liegt außerhalb der Stadt."
+  },
+  "w1110": {
+    "exampleEs": "El negocio de flores de Marta funciona muy bien.",
+    "exampleDe": "Martas Blumengeschäft läuft sehr gut."
+  },
+  "w1111": {
+    "exampleEs": "El comercio entre ambos países ha crecido mucho.",
+    "exampleDe": "Der Handel zwischen beiden Ländern ist stark gewachsen."
+  },
+  "w1112": {
+    "exampleEs": "La industria turística da trabajo a mucha gente.",
+    "exampleDe": "Die Tourismusindustrie gibt vielen Menschen Arbeit."
+  },
+  "w1113": {
+    "exampleEs": "Ofrecer un servicio de calidad es esencial para cualquier empresa.",
+    "exampleDe": "Eine gute Dienstleistung anzubieten ist für jedes Unternehmen unerlässlich."
+  },
+  "w1114": {
+    "exampleEs": "Solicité un puesto de becario en esa empresa.",
+    "exampleDe": "Ich habe mich um eine Stelle als Praktikant in diesem Unternehmen beworben."
+  },
+  "w1115": {
+    "exampleEs": "El nuevo director asumió el cargo el lunes.",
+    "exampleDe": "Der neue Direktor übernahm am Montag das Amt."
+  },
+  "w1116": {
+    "exampleEs": "Firmé el contrato de trabajo esta mañana.",
+    "exampleDe": "Ich habe den Arbeitsvertrag heute Morgen unterschrieben."
+  },
+  "w1117": {
+    "exampleEs": "Mi sueldo aumenta un poco cada año.",
+    "exampleDe": "Mein Gehalt steigt jedes Jahr ein wenig."
+  },
+  "w1118": {
+    "exampleEs": "El salario mínimo ha subido este año.",
+    "exampleDe": "Der Mindestlohn ist dieses Jahr gestiegen."
+  },
+  "w1119": {
+    "exampleEs": "Reviso la nómina antes de firmarla.",
+    "exampleDe": "Ich prüfe die Gehaltsabrechnung, bevor ich sie unterschreibe."
+  },
+  "w1120": {
+    "exampleEs": "El horario de las clases está en la pizarra.",
+    "exampleDe": "Der Zeitplan für den Unterricht steht an der Tafel."
+  },
+  "w1121": {
+    "exampleEs": "Después de una larga jornada, vuelvo a casa cansado.",
+    "exampleDe": "Nach einem langen Arbeitstag kehre ich müde nach Hause zurück."
+  },
+  "w1122": {
+    "exampleEs": "Este verano pasaremos las vacaciones en la playa.",
+    "exampleDe": "Diesen Sommer verbringen wir den Urlaub am Strand."
+  },
+  "w1123": {
+    "exampleEs": "Mis padres me dieron permiso para ir a la fiesta.",
+    "exampleDe": "Meine Eltern gaben mir die Erlaubnis, zur Party zu gehen."
+  },
+  "w1124": {
+    "exampleEs": "Disfruto de mi jubilación con mis nietos.",
+    "exampleDe": "Ich genieße meine Rente mit meinen Enkeln."
+  },
+  "w1125": {
+    "exampleEs": "El paro juvenil ha bajado en los últimos meses.",
+    "exampleDe": "Die Jugendarbeitslosigkeit ist in den letzten Monaten gesunken."
+  },
+  "w1126": {
+    "exampleEs": "El desempleo afecta sobre todo a los jóvenes.",
+    "exampleDe": "Die Arbeitslosigkeit betrifft vor allem junge Menschen."
+  },
+  "w1127": {
+    "exampleEs": "La entrevista con el periodista duró una hora.",
+    "exampleDe": "Das Interview mit dem Journalisten dauerte eine Stunde."
+  },
+  "w1128": {
+    "exampleEs": "Envié mi currículum a tres empresas diferentes.",
+    "exampleDe": "Ich habe meinen Lebenslauf an drei verschiedene Unternehmen geschickt."
+  },
+  "w1129": {
+    "exampleEs": "Tengo experiencia como camarero los fines de semana.",
+    "exampleDe": "Ich habe Erfahrung als Kellner an den Wochenenden."
+  },
+  "w1130": {
+    "exampleEs": "La empresa ofrece formación gratuita a sus empleados.",
+    "exampleDe": "Das Unternehmen bietet seinen Mitarbeitern eine kostenlose Ausbildung."
+  },
+  "w1131": {
+    "exampleEs": "La práctica diaria es clave para hablar bien español.",
+    "exampleDe": "Die tägliche Praxis ist entscheidend, um gut Spanisch zu sprechen."
+  },
+  "w1132": {
+    "exampleEs": "La reunión del equipo empieza a las diez.",
+    "exampleDe": "Die Teambesprechung beginnt um zehn Uhr."
+  },
+  "w1133": {
+    "exampleEs": "Estamos trabajando juntos en un proyecto nuevo.",
+    "exampleDe": "Wir arbeiten gemeinsam an einem neuen Projekt."
+  },
+  "w1134": {
+    "exampleEs": "Hoy tengo que terminar esta tarea difícil.",
+    "exampleDe": "Heute muss ich diese schwierige Aufgabe beenden."
+  },
+  "w1135": {
+    "exampleEs": "El director leyó el informe antes de la reunión.",
+    "exampleDe": "Der Direktor las den Bericht vor der Besprechung."
+  },
+  "w1136": {
+    "exampleEs": "Adjunto el documento en este correo.",
+    "exampleDe": "Ich füge das Dokument dieser E-Mail bei."
+  },
+  "w1137": {
+    "exampleEs": "Necesito tu firma en este formulario.",
+    "exampleDe": "Ich brauche deine Unterschrift auf diesem Formular."
+  },
+  "w1138": {
+    "exampleEs": "Recibo el correo dos veces por semana.",
+    "exampleDe": "Ich bekomme die Post zweimal pro Woche."
+  },
+  "w1139": {
+    "exampleEs": "Recibí una llamada inesperada de mi jefe.",
+    "exampleDe": "Ich erhielt einen unerwarteten Anruf von meinem Chef."
+  },
+  "w1140": {
+    "exampleEs": "Esta noche no hay internet en casa.",
+    "exampleDe": "Heute Abend gibt es zu Hause kein Internet."
+  },
+  "w1141": {
+    "exampleEs": "Encontré la receta en una página web.",
+    "exampleDe": "Ich fand das Rezept auf einer Webseite."
+  },
+  "w1142": {
+    "exampleEs": "Te escribí un correo electrónico esta mañana.",
+    "exampleDe": "Ich habe dir heute Morgen eine E-Mail geschrieben."
+  },
+  "w1143": {
+    "exampleEs": "Olvidé la contraseña de mi cuenta de correo.",
+    "exampleDe": "Ich habe das Passwort für mein E-Mail-Konto vergessen."
+  },
+  "w1144": {
+    "exampleEs": "El usuario debe aceptar las condiciones del servicio.",
+    "exampleDe": "Der Benutzer muss die Nutzungsbedingungen akzeptieren."
+  },
+  "w1145": {
+    "exampleEs": "Guardé el archivo en una carpeta nueva.",
+    "exampleDe": "Ich habe die Datei in einem neuen Ordner gespeichert."
+  },
+  "w1146": {
+    "exampleEs": "La carpeta está llena de documentos antiguos.",
+    "exampleDe": "Der Ordner ist voller alter Dokumente."
+  },
+  "w1147": {
+    "exampleEs": "El escáner de la oficina no funciona bien.",
+    "exampleDe": "Der Scanner im Büro funktioniert nicht richtig."
+  },
+  "w1148": {
+    "exampleEs": "Hazme una fotocopia del documento, por favor.",
+    "exampleDe": "Mach mir bitte eine Fotokopie von dem Dokument."
+  },
+  "w1149": {
+    "exampleEs": "La factura del restaurante suma cuarenta euros.",
+    "exampleDe": "Die Rechnung im Restaurant beträgt vierzig Euro."
+  },
+  "w1150": {
+    "exampleEs": "Guarda el recibo por si quieres devolver la camisa.",
+    "exampleDe": "Bewahre die Quittung auf, falls du das Hemd zurückgeben möchtest."
+  },
+  "w1151": {
+    "exampleEs": "Nuestro presupuesto para este viaje es limitado.",
+    "exampleDe": "Unser Budget für diese Reise ist begrenzt."
+  },
+  "w1152": {
+    "exampleEs": "El proveedor entrega las cajas cada martes.",
+    "exampleDe": "Der Lieferant liefert die Kisten jeden Dienstag."
+  },
+  "w1153": {
+    "exampleEs": "Mi compañero de trabajo me ayuda mucho.",
+    "exampleDe": "Mein Arbeitskollege hilft mir sehr."
+  },
+  "w1154": {
+    "exampleEs": "Todo el equipo trabaja muy bien en conjunto.",
+    "exampleDe": "Das ganze Team arbeitet sehr gut zusammen."
+  },
+  "w1155": {
+    "exampleEs": "Un buen liderazgo inspira a todo el equipo.",
+    "exampleDe": "Eine gute Führung inspiriert das ganze Team."
+  },
+  "w1156": {
+    "exampleEs": "Asumir esta responsabilidad no me asusta.",
+    "exampleDe": "Diese Verantwortung zu übernehmen, macht mir keine Angst."
+  },
+  "w1157": {
+    "exampleEs": "Este trabajo requiere mucha creatividad y paciencia.",
+    "exampleDe": "Diese Arbeit erfordert viel Kreativität und Geduld."
+  },
+  "w1158": {
+    "exampleEs": "La nueva máquina mejora la eficiencia de la fábrica.",
+    "exampleDe": "Die neue Maschine verbessert die Effizienz der Fabrik."
+  },
+  "w1159": {
+    "exampleEs": "Este producto es de excelente calidad.",
+    "exampleDe": "Dieses Produkt ist von ausgezeichneter Qualität."
+  },
+  "w1160": {
+    "exampleEs": "El nuevo software aumentó la productividad del equipo.",
+    "exampleDe": "Die neue Software steigerte die Produktivität des Teams."
+  },
+  "w1161": {
+    "exampleEs": "En mi tiempo libre me gusta leer novelas.",
+    "exampleDe": "In meiner Freizeit lese ich gern Romane."
+  },
+  "w1162": {
+    "exampleEs": "La falta de ocio provoca estrés en los trabajadores.",
+    "exampleDe": "Mangelnde Freizeit führt bei Arbeitnehmern zu Stress."
+  },
+  "w1163": {
+    "exampleEs": "Mi hobby favorito es cuidar mis plantas.",
+    "exampleDe": "Mein Lieblingshobby ist es, meine Pflanzen zu pflegen."
+  },
+  "w1164": {
+    "exampleEs": "Hago deporte tres veces por semana.",
+    "exampleDe": "Ich treibe dreimal pro Woche Sport."
+  },
+  "w1165": {
+    "exampleEs": "Los niños juegan al fútbol en el patio.",
+    "exampleDe": "Die Kinder spielen auf dem Hof Fußball."
+  },
+  "w1166": {
+    "exampleEs": "Mi hermano juega al baloncesto en el instituto.",
+    "exampleDe": "Mein Bruder spielt in der Schule Basketball."
+  },
+  "w1167": {
+    "exampleEs": "Juego al tenis con mi padre los domingos.",
+    "exampleDe": "Ich spiele sonntags mit meinem Vater Tennis."
+  },
+  "w1168": {
+    "exampleEs": "El sábado jugamos al pádel con unos amigos.",
+    "exampleDe": "Am Samstag spielen wir mit ein paar Freunden Padel."
+  },
+  "w1169": {
+    "exampleEs": "La natación es mi deporte favorito en verano.",
+    "exampleDe": "Schwimmen ist mein Lieblingssport im Sommer."
+  },
+  "w1170": {
+    "exampleEs": "El ciclismo es un deporte muy completo.",
+    "exampleDe": "Radfahren ist ein sehr vielseitiger Sport."
+  },
+  "w1171": {
+    "exampleEs": "El running es mi manera favorita de hacer ejercicio.",
+    "exampleDe": "Laufen ist meine liebste Art, Sport zu treiben."
+  },
+  "w1172": {
+    "exampleEs": "Hacemos senderismo por las montañas cada primavera.",
+    "exampleDe": "Wir wandern jeden Frühling in den Bergen."
+  },
+  "w1173": {
+    "exampleEs": "El montañismo puede ser peligroso sin experiencia.",
+    "exampleDe": "Bergsteigen kann ohne Erfahrung gefährlich sein."
+  },
+  "w1174": {
+    "exampleEs": "El esquí es un deporte de invierno muy popular.",
+    "exampleDe": "Skifahren ist ein sehr beliebter Wintersport."
+  },
+  "w1175": {
+    "exampleEs": "El surf es mi deporte acuático favorito.",
+    "exampleDe": "Surfen ist mein liebster Wassersport."
+  },
+  "w1176": {
+    "exampleEs": "Hacemos vela en el lago cada verano.",
+    "exampleDe": "Wir segeln jeden Sommer auf dem See."
+  },
+  "w1177": {
+    "exampleEs": "La pesca en el río está prohibida este mes.",
+    "exampleDe": "Das Angeln im Fluss ist diesen Monat verboten."
+  },
+  "w1178": {
+    "exampleEs": "La caza del ciervo solo se permite en otoño.",
+    "exampleDe": "Die Hirschjagd ist nur im Herbst erlaubt."
+  },
+  "w1179": {
+    "exampleEs": "Mi abuelo me enseñó a jugar al ajedrez.",
+    "exampleDe": "Mein Großvater brachte mir das Schachspielen bei."
+  },
+  "w1180": {
+    "exampleEs": "Jugamos a las cartas después de cenar.",
+    "exampleDe": "Wir spielen nach dem Abendessen Karten."
+  },
+  "w1181": {
+    "exampleEs": "El juego de mesa duró toda la tarde.",
+    "exampleDe": "Das Brettspiel dauerte den ganzen Nachmittag."
+  },
+  "w1182": {
+    "exampleEs": "El niño no quiere compartir su juguete nuevo.",
+    "exampleDe": "Das Kind will sein neues Spielzeug nicht teilen."
+  },
+  "w1183": {
+    "exampleEs": "Mi sobrina duerme siempre con su muñeca.",
+    "exampleDe": "Meine Nichte schläft immer mit ihrer Puppe."
+  },
+  "w1184": {
+    "exampleEs": "Los niños juegan con una pelota en el parque.",
+    "exampleDe": "Die Kinder spielen mit einem Ball im Park."
+  },
+  "w1185": {
+    "exampleEs": "El portero atrapó el balón con las dos manos.",
+    "exampleDe": "Der Torwart fing den Ball mit beiden Händen."
+  },
+  "w1186": {
+    "exampleEs": "Necesito una raqueta nueva para jugar al tenis.",
+    "exampleDe": "Ich brauche einen neuen Schläger, um Tennis zu spielen."
+  },
+  "w1187": {
+    "exampleEs": "Los niños alquilan patines en la pista de hielo.",
+    "exampleDe": "Die Kinder leihen sich auf der Eisbahn Schlittschuhe aus."
+  },
+  "w1188": {
+    "exampleEs": "Vimos una película muy divertida anoche.",
+    "exampleDe": "Wir haben gestern Abend einen sehr lustigen Film gesehen."
+  },
+  "w1189": {
+    "exampleEs": "Esta serie tiene solamente tres temporadas.",
+    "exampleDe": "Diese Serie hat nur drei Staffeln."
+  },
+  "w1190": {
+    "exampleEs": "El documental sobre los océanos me fascinó.",
+    "exampleDe": "Die Dokumentation über die Ozeane hat mich fasziniert."
+  },
+  "w1191": {
+    "exampleEs": "Leí una noticia sorprendente en el periódico.",
+    "exampleDe": "Ich las eine überraschende Nachricht in der Zeitung."
+  },
+  "w1192": {
+    "exampleEs": "Mi padre compra el periódico todos los domingos.",
+    "exampleDe": "Mein Vater kauft jeden Sonntag die Zeitung."
+  },
+  "w1193": {
+    "exampleEs": "Compro una revista de moda cada mes.",
+    "exampleDe": "Ich kaufe jeden Monat eine Modezeitschrift."
+  },
+  "w1194": {
+    "exampleEs": "Me regalaron una novela de aventuras.",
+    "exampleDe": "Ich bekam einen Abenteuerroman geschenkt."
+  },
+  "w1195": {
+    "exampleEs": "Escribí un cuento corto para la clase de literatura.",
+    "exampleDe": "Ich schrieb eine kurze Erzählung für den Literaturunterricht."
+  },
+  "w1196": {
+    "exampleEs": "Me encanta la poesía de Federico García Lorca.",
+    "exampleDe": "Ich liebe die Poesie von Federico García Lorca."
+  },
+  "w1197": {
+    "exampleEs": "Esta obra es la más famosa del pintor.",
+    "exampleDe": "Dieses Werk ist das berühmteste des Malers."
+  },
+  "w1198": {
+    "exampleEs": "El musical de anoche entusiasmó al público.",
+    "exampleDe": "Das Musical von gestern Abend begeisterte das Publikum."
+  },
+  "w1199": {
+    "exampleEs": "Compramos dos entradas para el concierto del sábado.",
+    "exampleDe": "Wir kauften zwei Karten für das Konzert am Samstag."
+  },
+  "w1200": {
+    "exampleEs": "Esta canción me recuerda a mi infancia.",
+    "exampleDe": "Dieses Lied erinnert mich an meine Kindheit."
+  },
+  "w1201": {
+    "exampleEs": "El cantante saludó al público desde el escenario.",
+    "exampleDe": "Der Sänger begrüßte das Publikum von der Bühne aus."
+  },
+  "w1202": {
+    "exampleEs": "Un grupo de amigos se reúne en la plaza.",
+    "exampleDe": "Eine Gruppe von Freunden trifft sich auf dem Platz."
+  },
+  "w1203": {
+    "exampleEs": "La banda toca música en vivo el viernes.",
+    "exampleDe": "Die Band spielt am Freitag Livemusik."
+  },
+  "w1204": {
+    "exampleEs": "El violín es un instrumento de cuerda.",
+    "exampleDe": "Die Geige ist ein Saiteninstrument."
+  },
+  "w1205": {
+    "exampleEs": "La guitarra española tiene un sonido muy cálido.",
+    "exampleDe": "Die spanische Gitarre hat einen sehr warmen Klang."
+  },
+  "w1206": {
+    "exampleEs": "Toco el piano media hora cada día.",
+    "exampleDe": "Ich spiele täglich eine halbe Stunde Klavier."
+  },
+  "w1207": {
+    "exampleEs": "Mi hermana aprende a tocar el violín.",
+    "exampleDe": "Meine Schwester lernt Geige spielen."
+  },
+  "w1208": {
+    "exampleEs": "Mi hermano toca la batería en un grupo de rock.",
+    "exampleDe": "Mein Bruder spielt Schlagzeug in einer Rockband."
+  },
+  "w1209": {
+    "exampleEs": "La niña toca una flauta de madera.",
+    "exampleDe": "Das Mädchen spielt eine Holzflöte."
+  },
+  "w1210": {
+    "exampleEs": "El saxofón suena muy bien en el jazz.",
+    "exampleDe": "Das Saxofon klingt im Jazz sehr gut."
+  },
+  "w1211": {
+    "exampleEs": "Mi tío toca la trompeta en una orquesta.",
+    "exampleDe": "Mein Onkel spielt Trompete in einem Orchester."
+  },
+  "w1212": {
+    "exampleEs": "El baile flamenco es muy expresivo.",
+    "exampleDe": "Der Flamencotanz ist sehr ausdrucksstark."
+  },
+  "w1213": {
+    "exampleEs": "Nos gusta bailar salsa los viernes por la noche.",
+    "exampleDe": "Wir tanzen freitags abends gern Salsa."
+  },
+  "w1214": {
+    "exampleEs": "A mi hermano le encanta cantar en la ducha.",
+    "exampleDe": "Mein Bruder singt sehr gern unter der Dusche."
+  },
+  "w1215": {
+    "exampleEs": "Mi padre sabe tocar la guitarra.",
+    "exampleDe": "Mein Vater kann Gitarre spielen."
+  },
+  "w1216": {
+    "exampleEs": "Me gusta escuchar música mientras leo.",
+    "exampleDe": "Ich höre gern Musik, während ich lese."
+  },
+  "w1217": {
+    "exampleEs": "Vi a tu hermana en el mercado esta mañana.",
+    "exampleDe": "Ich habe deine Schwester heute Morgen auf dem Markt gesehen."
+  },
+  "w1218": {
+    "exampleEs": "Mira este cuadro tan bonito.",
+    "exampleDe": "Schau dir dieses schöne Gemälde an."
+  },
+  "w1219": {
+    "exampleEs": "Me gusta leer antes de dormir.",
+    "exampleDe": "Ich lese gern vor dem Einschlafen."
+  },
+  "w1220": {
+    "exampleEs": "Escribo una carta a mi abuela cada mes.",
+    "exampleDe": "Ich schreibe jeden Monat einen Brief an meine Großmutter."
+  },
+  "w1221": {
+    "exampleEs": "De pequeño me gustaba dibujar animales.",
+    "exampleDe": "Als Kind habe ich gern Tiere gezeichnet."
+  },
+  "w1222": {
+    "exampleEs": "Pintamos las paredes del dormitorio de azul.",
+    "exampleDe": "Wir malen die Schlafzimmerwände blau."
+  },
+  "w1223": {
+    "exampleEs": "Me gusta fotografiar paisajes al amanecer.",
+    "exampleDe": "Ich fotografiere gern Landschaften im Morgengrauen."
+  },
+  "w1224": {
+    "exampleEs": "Vamos a grabar nuestra primera canción mañana.",
+    "exampleDe": "Morgen nehmen wir unser erstes Lied auf."
+  },
+  "w1225": {
+    "exampleEs": "Mi abuela teje un jersey de lana.",
+    "exampleDe": "Meine Großmutter strickt einen Wollpullover."
+  },
+  "w1226": {
+    "exampleEs": "La jardinería me relaja mucho los fines de semana.",
+    "exampleDe": "Die Gartenarbeit entspannt mich am Wochenende sehr."
+  },
+  "w1227": {
+    "exampleEs": "Hacer bricolaje en casa es mi pasatiempo favorito.",
+    "exampleDe": "Heimwerken ist mein Lieblingshobby."
+  },
+  "w1228": {
+    "exampleEs": "Mi hermano pequeño colecciona cromos de fútbol.",
+    "exampleDe": "Mein kleiner Bruder sammelt Fußballbilder."
+  },
+  "w1229": {
+    "exampleEs": "Mi abuelo tiene una colección enorme de sellos.",
+    "exampleDe": "Mein Großvater hat eine riesige Briefmarkensammlung."
+  },
+  "w1230": {
+    "exampleEs": "La exposición de arte abre sus puertas mañana.",
+    "exampleDe": "Die Kunstausstellung öffnet morgen ihre Türen."
+  },
+  "w1231": {
+    "exampleEs": "Pasamos la tarde en una galería de arte.",
+    "exampleDe": "Wir verbrachten den Nachmittag in einer Kunstgalerie."
+  },
+  "w1232": {
+    "exampleEs": "La pintura al óleo exige mucha paciencia.",
+    "exampleDe": "Die Ölmalerei erfordert viel Geduld."
+  },
+  "w1233": {
+    "exampleEs": "El museo exhibe una escultura de mármol.",
+    "exampleDe": "Das Museum zeigt eine Marmorskulptur."
+  },
+  "w1234": {
+    "exampleEs": "La fotografía de paisajes es mi gran pasión.",
+    "exampleDe": "Die Landschaftsfotografie ist meine große Leidenschaft."
+  },
+  "w1235": {
+    "exampleEs": "Estudio diseño gráfico en una escuela de arte.",
+    "exampleDe": "Ich studiere Grafikdesign an einer Kunstschule."
+  },
+  "w1236": {
+    "exampleEs": "Esta chaqueta está muy de moda este otoño.",
+    "exampleDe": "Diese Jacke ist diesen Herbst sehr in Mode."
+  },
+  "w1237": {
+    "exampleEs": "La fiesta del pueblo empieza el viernes por la noche.",
+    "exampleDe": "Das Dorffest beginnt am Freitagabend."
+  },
+  "w1238": {
+    "exampleEs": "La celebración duró hasta pasada la medianoche.",
+    "exampleDe": "Die Feier dauerte bis nach Mitternacht."
+  },
+  "w1239": {
+    "exampleEs": "Mi cumpleaños es el cinco de mayo.",
+    "exampleDe": "Mein Geburtstag ist am fünften Mai."
+  },
+  "w1240": {
+    "exampleEs": "La boda de mi prima será en junio.",
+    "exampleDe": "Die Hochzeit meiner Cousine findet im Juni statt."
+  },
+  "w1241": {
+    "exampleEs": "Mañana celebramos el aniversario de la empresa.",
+    "exampleDe": "Morgen feiern wir das Jubiläum des Unternehmens."
+  },
+  "w1242": {
+    "exampleEs": "En Navidad toda la familia cena junta.",
+    "exampleDe": "An Weihnachten isst die ganze Familie gemeinsam zu Abend."
+  },
+  "w1243": {
+    "exampleEs": "Celebramos el Año Nuevo con fuegos artificiales.",
+    "exampleDe": "Wir feiern Neujahr mit Feuerwerk."
+  },
+  "w1244": {
+    "exampleEs": "En Semana Santa viajamos a Sevilla en familia.",
+    "exampleDe": "An Ostern reisen wir als Familie nach Sevilla."
+  },
+  "w1245": {
+    "exampleEs": "El carnaval llena las calles de disfraces y música.",
+    "exampleDe": "Der Karneval füllt die Straßen mit Kostümen und Musik."
+  },
+  "w1246": {
+    "exampleEs": "Hicimos una excursión al lago con los niños.",
+    "exampleDe": "Wir machten einen Ausflug zum See mit den Kindern."
+  },
+  "w1247": {
+    "exampleEs": "Hacemos un picnic en el parque esta tarde.",
+    "exampleDe": "Wir machen heute Nachmittag ein Picknick im Park."
+  },
+  "w1248": {
+    "exampleEs": "Hacer camping en la montaña requiere buena preparación.",
+    "exampleDe": "Camping in den Bergen erfordert gute Vorbereitung."
+  },
+  "w1249": {
+    "exampleEs": "Los niños quieren ver los leones del zoológico.",
+    "exampleDe": "Die Kinder wollen die Löwen im Zoo sehen."
+  },
+  "w1250": {
+    "exampleEs": "El acuario de la ciudad tiene tiburones enormes.",
+    "exampleDe": "Das Aquarium der Stadt hat riesige Haie."
+  },
+  "w1251": {
+    "exampleEs": "La feria del libro se celebra en abril.",
+    "exampleDe": "Die Buchmesse findet im April statt."
+  },
+  "w1252": {
+    "exampleEs": "El circo llegó al pueblo con payasos y acróbatas.",
+    "exampleDe": "Der Zirkus kam mit Clowns und Akrobaten in die Stadt."
+  },
+  "w1253": {
+    "exampleEs": "Pasamos el domingo en el parque de atracciones.",
+    "exampleDe": "Wir verbrachten den Sonntag im Freizeitpark."
+  },
+  "w1254": {
+    "exampleEs": "Este videojuego es demasiado difícil para mí.",
+    "exampleDe": "Dieses Videospiel ist zu schwierig für mich."
+  },
+  "w1255": {
+    "exampleEs": "Mis hijos juegan con la consola todas las tardes.",
+    "exampleDe": "Meine Kinder spielen jeden Nachmittag mit der Konsole."
+  },
+  "w1256": {
+    "exampleEs": "Descargué una aplicación para aprender idiomas.",
+    "exampleDe": "Ich habe eine App zum Sprachenlernen heruntergeladen."
+  },
+  "w1257": {
+    "exampleEs": "Subí las fotos de la boda a una red social.",
+    "exampleDe": "Ich habe die Hochzeitsfotos in einem sozialen Netzwerk hochgeladen."
+  },
+  "w1258": {
+    "exampleEs": "Te dejé un mensaje en el contestador.",
+    "exampleDe": "Ich habe dir eine Nachricht auf dem Anrufbeantworter hinterlassen."
+  },
+  "w1259": {
+    "exampleEs": "Le hice una foto a mi perro.",
+    "exampleDe": "Ich machte ein Foto von meinem Hund."
+  },
+  "w1260": {
+    "exampleEs": "Nos hacemos un selfi antes de salir.",
+    "exampleDe": "Wir machen ein Selfie, bevor wir ausgehen."
+  },
+  "w1261": {
+    "exampleEs": "Estamos grabando un vídeo de la actuación.",
+    "exampleDe": "Wir nehmen gerade ein Video der Aufführung auf."
+  },
+  "w1262": {
+    "exampleEs": "Prefiero ver el fútbol en streaming.",
+    "exampleDe": "Ich schaue Fußball lieber im Streaming."
+  },
+  "w1263": {
+    "exampleEs": "Escucho un podcast sobre historia mientras cocino.",
+    "exampleDe": "Ich höre einen Podcast über Geschichte, während ich koche."
+  },
+  "w1264": {
+    "exampleEs": "Por la noche vemos la televisión en familia.",
+    "exampleDe": "Abends sehen wir als Familie fern."
+  },
+  "w1265": {
+    "exampleEs": "La prensa local informó sobre el accidente.",
+    "exampleDe": "Die Lokalpresse berichtete über den Unfall."
+  },
+  "w1266": {
+    "exampleEs": "La publicidad de este producto es muy engañosa.",
+    "exampleDe": "Die Werbung für dieses Produkt ist sehr irreführend."
+  },
+  "w1267": {
+    "exampleEs": "Puse un anuncio para vender mi bicicleta.",
+    "exampleDe": "Ich gab eine Anzeige auf, um mein Fahrrad zu verkaufen."
+  },
+  "w1268": {
+    "exampleEs": "El reportaje sobre la selva me impresionó mucho.",
+    "exampleDe": "Die Reportage über den Dschungel hat mich sehr beeindruckt."
+  }
+}

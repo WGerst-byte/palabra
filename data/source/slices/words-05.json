@@ -1,0 +1,1394 @@
+[
+  {
+    "id": "w1037",
+    "es": "academia",
+    "de": "Akademie",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1038",
+    "es": "clase",
+    "de": "Klasse",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1039",
+    "es": "aula",
+    "de": "Klassenzimmer",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1040",
+    "es": "curso",
+    "de": "Kurs",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1041",
+    "es": "asignatura",
+    "de": "Schulfach",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1042",
+    "es": "materia",
+    "de": "Fach",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1043",
+    "es": "lección",
+    "de": "Lektion",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1044",
+    "es": "deberes",
+    "de": "Hausaufgaben",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1045",
+    "es": "examen",
+    "de": "Prüfung",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1046",
+    "es": "prueba",
+    "de": "Test",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1047",
+    "es": "nota",
+    "de": "Note",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1048",
+    "es": "calificación",
+    "de": "Bewertung",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1049",
+    "es": "título",
+    "de": "Abschluss",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1050",
+    "es": "diploma",
+    "de": "Diplom",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1051",
+    "es": "carrera",
+    "de": "Studium/Beruf",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1052",
+    "es": "estudio",
+    "de": "Studium",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1053",
+    "es": "aprendizaje",
+    "de": "Lernen",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1054",
+    "es": "enseñanza",
+    "de": "Unterricht",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1055",
+    "es": "educación",
+    "de": "Bildung",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1056",
+    "es": "maestro",
+    "de": "Lehrer",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1057",
+    "es": "estudiante",
+    "de": "Student",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1058",
+    "es": "director",
+    "de": "Direktor",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1059",
+    "es": "directora",
+    "de": "Direktorin",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1060",
+    "es": "secretaría",
+    "de": "Sekretariat",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1061",
+    "es": "laboratorio",
+    "de": "Labor",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1062",
+    "es": "libro",
+    "de": "Buch",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1063",
+    "es": "cuaderno",
+    "de": "Heft",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1064",
+    "es": "libreta",
+    "de": "Notizbuch",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1065",
+    "es": "papel",
+    "de": "Papier",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1066",
+    "es": "lápiz",
+    "de": "Bleistift",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1067",
+    "es": "bolígrafo",
+    "de": "Kugelschreiber",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1068",
+    "es": "pluma",
+    "de": "Feder",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1069",
+    "es": "goma",
+    "de": "Radiergummi",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1070",
+    "es": "regla",
+    "de": "Lineal",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1071",
+    "es": "tijeras",
+    "de": "Schere",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1072",
+    "es": "pegamento",
+    "de": "Kleber",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1073",
+    "es": "estuche",
+    "de": "Federmäppchen",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1074",
+    "es": "pizarra",
+    "de": "Tafel",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1075",
+    "es": "tiza",
+    "de": "Kreide",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1076",
+    "es": "rotulador",
+    "de": "Filzstift",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1077",
+    "es": "diccionario",
+    "de": "Wörterbuch",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1078",
+    "es": "gramática",
+    "de": "Grammatik",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1079",
+    "es": "vocabulario",
+    "de": "Wortschatz",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1080",
+    "es": "lectura",
+    "de": "Lesen",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1081",
+    "es": "escritura",
+    "de": "Schreiben",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1082",
+    "es": "ortografía",
+    "de": "Rechtschreibung",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1083",
+    "es": "matemáticas",
+    "de": "Mathematik",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1084",
+    "es": "ciencias",
+    "de": "Naturwissenschaften",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1085",
+    "es": "historia",
+    "de": "Geschichte",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1086",
+    "es": "geografía",
+    "de": "Geografie",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1087",
+    "es": "filosofía",
+    "de": "Philosophie",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1088",
+    "es": "arte",
+    "de": "Kunst",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1089",
+    "es": "música",
+    "de": "Musik",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1090",
+    "es": "educación física",
+    "de": "Sportunterricht",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1091",
+    "es": "idioma",
+    "de": "Sprache",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1092",
+    "es": "lengua",
+    "de": "Sprache",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1093",
+    "es": "inglés",
+    "de": "Englisch",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1094",
+    "es": "español",
+    "de": "Spanisch",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1095",
+    "es": "francés",
+    "de": "Französisch",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1096",
+    "es": "alemán",
+    "de": "Deutsch",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1097",
+    "es": "italiano",
+    "de": "Italienisch",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1098",
+    "es": "portugués",
+    "de": "Portugiesisch",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1099",
+    "es": "ruso",
+    "de": "Russisch",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1100",
+    "es": "chino",
+    "de": "Chinesisch",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1101",
+    "es": "japonés",
+    "de": "Japanisch",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1102",
+    "es": "árabe",
+    "de": "Arabisch",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1103",
+    "es": "trabajo",
+    "de": "Arbeit",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1104",
+    "es": "empleo",
+    "de": "Beschäftigung",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1105",
+    "es": "oficio",
+    "de": "Beruf",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1106",
+    "es": "profesión",
+    "de": "Beruf",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1107",
+    "es": "empresa",
+    "de": "Unternehmen",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1108",
+    "es": "oficina",
+    "de": "Büro",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1109",
+    "es": "fábrica",
+    "de": "Fabrik",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1110",
+    "es": "negocio",
+    "de": "Geschäft",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1111",
+    "es": "comercio",
+    "de": "Handel",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1112",
+    "es": "industria",
+    "de": "Industrie",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1113",
+    "es": "servicio",
+    "de": "Dienstleistung",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1114",
+    "es": "puesto",
+    "de": "Stelle",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1115",
+    "es": "cargo",
+    "de": "Amt",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1116",
+    "es": "contrato",
+    "de": "Vertrag",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1117",
+    "es": "sueldo",
+    "de": "Gehalt",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1118",
+    "es": "salario",
+    "de": "Lohn",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1119",
+    "es": "nómina",
+    "de": "Gehaltsabrechnung",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1120",
+    "es": "horario",
+    "de": "Zeitplan",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1121",
+    "es": "jornada",
+    "de": "Arbeitstag",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1122",
+    "es": "vacaciones",
+    "de": "Urlaub",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1123",
+    "es": "permiso",
+    "de": "Erlaubnis",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1124",
+    "es": "jubilación",
+    "de": "Rente",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1125",
+    "es": "paro",
+    "de": "Arbeitslosigkeit",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1126",
+    "es": "desempleo",
+    "de": "Arbeitslosigkeit",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1127",
+    "es": "entrevista",
+    "de": "Interview",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1128",
+    "es": "currículum",
+    "de": "Lebenslauf",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1129",
+    "es": "experiencia",
+    "de": "Erfahrung",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1130",
+    "es": "formación",
+    "de": "Ausbildung",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1131",
+    "es": "práctica",
+    "de": "Praxis",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1132",
+    "es": "reunión",
+    "de": "Besprechung",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1133",
+    "es": "proyecto",
+    "de": "Projekt",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1134",
+    "es": "tarea",
+    "de": "Aufgabe",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1135",
+    "es": "informe",
+    "de": "Bericht",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1136",
+    "es": "documento",
+    "de": "Dokument",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1137",
+    "es": "firma",
+    "de": "Unterschrift",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1138",
+    "es": "correo",
+    "de": "Post",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1139",
+    "es": "llamada",
+    "de": "Anruf",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1140",
+    "es": "internet",
+    "de": "Internet",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1141",
+    "es": "web",
+    "de": "Web",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1142",
+    "es": "correo electrónico",
+    "de": "E-Mail",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1143",
+    "es": "contraseña",
+    "de": "Passwort",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1144",
+    "es": "usuario",
+    "de": "Benutzer",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1145",
+    "es": "archivo",
+    "de": "Datei",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1146",
+    "es": "carpeta",
+    "de": "Ordner",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1147",
+    "es": "escáner",
+    "de": "Scanner",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1148",
+    "es": "fotocopia",
+    "de": "Fotokopie",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1149",
+    "es": "factura",
+    "de": "Rechnung",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1150",
+    "es": "recibo",
+    "de": "Quittung",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1151",
+    "es": "presupuesto",
+    "de": "Budget",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1152",
+    "es": "proveedor",
+    "de": "Lieferant",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1153",
+    "es": "compañero",
+    "de": "Kollege",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1154",
+    "es": "equipo",
+    "de": "Team",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1155",
+    "es": "liderazgo",
+    "de": "Führung",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1156",
+    "es": "responsabilidad",
+    "de": "Verantwortung",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1157",
+    "es": "creatividad",
+    "de": "Kreativität",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1158",
+    "es": "eficiencia",
+    "de": "Effizienz",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1159",
+    "es": "calidad",
+    "de": "Qualität",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1160",
+    "es": "productividad",
+    "de": "Produktivität",
+    "topic": "Schule, Bildung und Arbeit"
+  },
+  {
+    "id": "w1161",
+    "es": "tiempo libre",
+    "de": "Freizeit",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1162",
+    "es": "ocio",
+    "de": "Freizeit",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1163",
+    "es": "hobby",
+    "de": "Hobby",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1164",
+    "es": "deporte",
+    "de": "Sport",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1165",
+    "es": "fútbol",
+    "de": "Fußball",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1166",
+    "es": "baloncesto",
+    "de": "Basketball",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1167",
+    "es": "tenis",
+    "de": "Tennis",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1168",
+    "es": "pádel",
+    "de": "Padel",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1169",
+    "es": "natación",
+    "de": "Schwimmen",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1170",
+    "es": "ciclismo",
+    "de": "Radfahren",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1171",
+    "es": "running",
+    "de": "Laufen",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1172",
+    "es": "senderismo",
+    "de": "Wandern",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1173",
+    "es": "montañismo",
+    "de": "Bergsteigen",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1174",
+    "es": "esquí",
+    "de": "Ski",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1175",
+    "es": "surf",
+    "de": "Surfen",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1176",
+    "es": "vela",
+    "de": "Segeln",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1177",
+    "es": "pesca",
+    "de": "Angeln",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1178",
+    "es": "caza",
+    "de": "Jagd",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1179",
+    "es": "ajedrez",
+    "de": "Schach",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1180",
+    "es": "cartas",
+    "de": "Karten",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1181",
+    "es": "juego",
+    "de": "Spiel",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1182",
+    "es": "juguete",
+    "de": "Spielzeug",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1183",
+    "es": "muñeca",
+    "de": "Puppe",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1184",
+    "es": "pelota",
+    "de": "Ball",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1185",
+    "es": "balón",
+    "de": "Ball",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1186",
+    "es": "raqueta",
+    "de": "Schläger",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1187",
+    "es": "patines",
+    "de": "Schlittschuhe/Rollschuhe",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1188",
+    "es": "película",
+    "de": "Film",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1189",
+    "es": "serie",
+    "de": "Serie",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1190",
+    "es": "documental",
+    "de": "Dokumentation",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1191",
+    "es": "noticia",
+    "de": "Nachricht",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1192",
+    "es": "periódico",
+    "de": "Zeitung",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1193",
+    "es": "revista",
+    "de": "Zeitschrift",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1194",
+    "es": "novela",
+    "de": "Roman",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1195",
+    "es": "cuento",
+    "de": "Erzählung",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1196",
+    "es": "poesía",
+    "de": "Poesie",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1197",
+    "es": "obra",
+    "de": "Werk",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1198",
+    "es": "musical",
+    "de": "Musical",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1199",
+    "es": "concierto",
+    "de": "Konzert",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1200",
+    "es": "canción",
+    "de": "Lied",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1201",
+    "es": "cantante",
+    "de": "Sänger/in",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1202",
+    "es": "grupo",
+    "de": "Gruppe",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1203",
+    "es": "banda",
+    "de": "Band",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1204",
+    "es": "instrumento",
+    "de": "Instrument",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1205",
+    "es": "guitarra",
+    "de": "Gitarre",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1206",
+    "es": "piano",
+    "de": "Klavier",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1207",
+    "es": "violín",
+    "de": "Geige",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1208",
+    "es": "batería",
+    "de": "Schlagzeug",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1209",
+    "es": "flauta",
+    "de": "Flöte",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1210",
+    "es": "saxofón",
+    "de": "Saxofon",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1211",
+    "es": "trompeta",
+    "de": "Trompete",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1212",
+    "es": "baile",
+    "de": "Tanz",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1213",
+    "es": "bailar",
+    "de": "tanzen",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1214",
+    "es": "cantar",
+    "de": "singen",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1215",
+    "es": "tocar",
+    "de": "spielen",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1216",
+    "es": "escuchar",
+    "de": "hören",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1217",
+    "es": "ver",
+    "de": "sehen",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1218",
+    "es": "mirar",
+    "de": "anschauen",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1219",
+    "es": "leer",
+    "de": "lesen",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1220",
+    "es": "escribir",
+    "de": "schreiben",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1221",
+    "es": "dibujar",
+    "de": "zeichnen",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1222",
+    "es": "pintar",
+    "de": "malen",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1223",
+    "es": "fotografiar",
+    "de": "fotografieren",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1224",
+    "es": "grabar",
+    "de": "aufnehmen",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1225",
+    "es": "tejer",
+    "de": "stricken",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1226",
+    "es": "jardinería",
+    "de": "Gartenarbeit",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1227",
+    "es": "bricolaje",
+    "de": "Heimwerken",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1228",
+    "es": "coleccionar",
+    "de": "sammeln",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1229",
+    "es": "colección",
+    "de": "Sammlung",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1230",
+    "es": "exposición",
+    "de": "Ausstellung",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1231",
+    "es": "galería",
+    "de": "Galerie",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1232",
+    "es": "pintura",
+    "de": "Malerei",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1233",
+    "es": "escultura",
+    "de": "Skulptur",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1234",
+    "es": "fotografía",
+    "de": "Fotografie",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1235",
+    "es": "diseño",
+    "de": "Design",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1236",
+    "es": "moda",
+    "de": "Mode",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1237",
+    "es": "fiesta",
+    "de": "Fest",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1238",
+    "es": "celebración",
+    "de": "Feier",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1239",
+    "es": "cumpleaños",
+    "de": "Geburtstag",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1240",
+    "es": "boda",
+    "de": "Hochzeit",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1241",
+    "es": "aniversario",
+    "de": "Jubiläum",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1242",
+    "es": "Navidad",
+    "de": "Weihnachten",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1243",
+    "es": "Año Nuevo",
+    "de": "Neujahr",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1244",
+    "es": "Semana Santa",
+    "de": "Ostern",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1245",
+    "es": "carnaval",
+    "de": "Karneval",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1246",
+    "es": "excursión",
+    "de": "Ausflug",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1247",
+    "es": "picnic",
+    "de": "Picknick",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1248",
+    "es": "camping",
+    "de": "Camping",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1249",
+    "es": "zoológico",
+    "de": "Zoo",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1250",
+    "es": "acuario",
+    "de": "Aquarium",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1251",
+    "es": "feria",
+    "de": "Messe/Jahrmarkt",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1252",
+    "es": "circo",
+    "de": "Zirkus",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1253",
+    "es": "parque de atracciones",
+    "de": "Freizeitpark",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1254",
+    "es": "videojuego",
+    "de": "Videospiel",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1255",
+    "es": "consola",
+    "de": "Konsole",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1256",
+    "es": "aplicación",
+    "de": "App",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1257",
+    "es": "red social",
+    "de": "soziales Netzwerk",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1258",
+    "es": "mensaje",
+    "de": "Nachricht",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1259",
+    "es": "foto",
+    "de": "Foto",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1260",
+    "es": "selfi",
+    "de": "Selfie",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1261",
+    "es": "vídeo",
+    "de": "Video",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1262",
+    "es": "streaming",
+    "de": "Streaming",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1263",
+    "es": "podcast",
+    "de": "Podcast",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1264",
+    "es": "televisión",
+    "de": "Fernsehen",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1265",
+    "es": "prensa",
+    "de": "Presse",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1266",
+    "es": "publicidad",
+    "de": "Werbung",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1267",
+    "es": "anuncio",
+    "de": "Anzeige",
+    "topic": "Freizeit, Medien und Kultur"
+  },
+  {
+    "id": "w1268",
+    "es": "reportaje",
+    "de": "Reportage",
+    "topic": "Freizeit, Medien und Kultur"
+  }
+]

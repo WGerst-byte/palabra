@@ -1,0 +1,1182 @@
+{
+  "w0001": {
+    "exampleEs": "La temperatura exterior es de cero grados.",
+    "exampleDe": "Die Außentemperatur beträgt null Grad."
+  },
+  "w0002": {
+    "exampleEs": "Solo tengo uno, pero es suficiente.",
+    "exampleDe": "Ich habe nur eins, aber es reicht."
+  },
+  "w0003": {
+    "exampleEs": "Mi hermana tiene dos gatos en casa.",
+    "exampleDe": "Meine Schwester hat zwei Katzen zu Hause."
+  },
+  "w0004": {
+    "exampleEs": "Necesito tres huevos para hacer el pastel.",
+    "exampleDe": "Ich brauche drei Eier für den Kuchen."
+  },
+  "w0005": {
+    "exampleEs": "El tren sale a las cuatro de la tarde.",
+    "exampleDe": "Der Zug fährt um vier Uhr nachmittags ab."
+  },
+  "w0006": {
+    "exampleEs": "La reunión empieza a las cinco en punto.",
+    "exampleDe": "Die Besprechung beginnt Punkt fünf Uhr."
+  },
+  "w0007": {
+    "exampleEs": "Mi perro tiene seis meses y es muy juguetón.",
+    "exampleDe": "Mein Hund ist sechs Monate alt und sehr verspielt."
+  },
+  "w0008": {
+    "exampleEs": "Abrimos la tienda a las siete de la mañana.",
+    "exampleDe": "Wir öffnen das Geschäft um sieben Uhr morgens."
+  },
+  "w0009": {
+    "exampleEs": "El desayuno es a las ocho en el hotel.",
+    "exampleDe": "Das Frühstück gibt es um acht Uhr im Hotel."
+  },
+  "w0010": {
+    "exampleEs": "Mi hija empieza la escuela a los nueve años.",
+    "exampleDe": "Meine Tochter kommt mit neun Jahren in die Schule."
+  },
+  "w0011": {
+    "exampleEs": "El curso dura diez semanas en total.",
+    "exampleDe": "Der Kurs dauert insgesamt zehn Wochen."
+  },
+  "w0012": {
+    "exampleEs": "La panadería cierra a las once de la noche.",
+    "exampleDe": "Die Bäckerei schließt um elf Uhr abends."
+  },
+  "w0013": {
+    "exampleEs": "Un año tiene doce meses.",
+    "exampleDe": "Ein Jahr hat zwölf Monate."
+  },
+  "w0014": {
+    "exampleEs": "Mi sobrino cumple trece años mañana.",
+    "exampleDe": "Mein Neffe wird morgen dreizehn Jahre alt."
+  },
+  "w0015": {
+    "exampleEs": "El autobús número catorce pasa por el centro.",
+    "exampleDe": "Der Bus Nummer vierzehn fährt durch das Zentrum."
+  },
+  "w0016": {
+    "exampleEs": "La pausa del mediodía dura quince minutos.",
+    "exampleDe": "Die Mittagspause dauert fünfzehn Minuten."
+  },
+  "w0017": {
+    "exampleEs": "A los dieciséis años ya trabajaba los veranos.",
+    "exampleDe": "Mit sechzehn Jahren arbeitete er schon in den Sommerferien."
+  },
+  "w0018": {
+    "exampleEs": "El vuelo llega el diecisiete de mayo.",
+    "exampleDe": "Der Flug kommt am siebzehnten Mai an."
+  },
+  "w0019": {
+    "exampleEs": "Mi hermano cumplió dieciocho años el mes pasado.",
+    "exampleDe": "Mein Bruder wurde letzten Monat achtzehn."
+  },
+  "w0020": {
+    "exampleEs": "Mi hermano menor tiene diecinueve años.",
+    "exampleDe": "Mein jüngerer Bruder ist neunzehn Jahre alt."
+  },
+  "w0021": {
+    "exampleEs": "El billete de veinte euros sigue en mi bolsillo.",
+    "exampleDe": "Der Zwanzig-Euro-Schein ist noch in meiner Tasche."
+  },
+  "w0022": {
+    "exampleEs": "El sorteo se celebra el veintiuno de diciembre.",
+    "exampleDe": "Die Verlosung findet am einundzwanzigsten Dezember statt."
+  },
+  "w0023": {
+    "exampleEs": "Mi prima cumple veintidós años este sábado.",
+    "exampleDe": "Meine Cousine wird diesen Samstag zweiundzwanzig Jahre alt."
+  },
+  "w0024": {
+    "exampleEs": "La conferencia es el veintitrés de octubre.",
+    "exampleDe": "Die Konferenz findet am dreiundzwanzigsten Oktober statt."
+  },
+  "w0025": {
+    "exampleEs": "La farmacia está abierta las veinticuatro horas del día.",
+    "exampleDe": "Die Apotheke ist vierundzwanzig Stunden am Tag geöffnet."
+  },
+  "w0026": {
+    "exampleEs": "El alquiler de la bicicleta cuesta veinticinco euros al día.",
+    "exampleDe": "Die Fahrradmiete kostet fünfundzwanzig Euro pro Tag."
+  },
+  "w0027": {
+    "exampleEs": "El diccionario tiene veintiséis capítulos cortos.",
+    "exampleDe": "Das Wörterbuch hat sechsundzwanzig kurze Kapitel."
+  },
+  "w0028": {
+    "exampleEs": "En mi clase hay veintisiete estudiantes.",
+    "exampleDe": "In meiner Klasse sind siebenundzwanzig Schüler."
+  },
+  "w0029": {
+    "exampleEs": "Febrero de este año tuvo veintiocho días.",
+    "exampleDe": "Der Februar dieses Jahres hatte achtundzwanzig Tage."
+  },
+  "w0030": {
+    "exampleEs": "Algunos años febrero tiene veintinueve días.",
+    "exampleDe": "In manchen Jahren hat der Februar neunundzwanzig Tage."
+  },
+  "w0031": {
+    "exampleEs": "El examen dura treinta minutos como máximo.",
+    "exampleDe": "Die Prüfung dauert höchstens dreißig Minuten."
+  },
+  "w0032": {
+    "exampleEs": "Mi abuelo camina cuarenta minutos cada mañana.",
+    "exampleDe": "Mein Großvater geht jeden Morgen vierzig Minuten spazieren."
+  },
+  "w0033": {
+    "exampleEs": "El libro cuesta cincuenta euros en la librería.",
+    "exampleDe": "Das Buch kostet in der Buchhandlung fünfzig Euro."
+  },
+  "w0034": {
+    "exampleEs": "Una hora tiene exactamente sesenta minutos.",
+    "exampleDe": "Eine Stunde hat genau sechzig Minuten."
+  },
+  "w0035": {
+    "exampleEs": "Mi padre tiene setenta años y sigue muy activo.",
+    "exampleDe": "Mein Vater ist siebzig Jahre alt und noch sehr aktiv."
+  },
+  "w0036": {
+    "exampleEs": "El recorrido turístico dura ochenta minutos.",
+    "exampleDe": "Die Stadtrundfahrt dauert achtzig Minuten."
+  },
+  "w0037": {
+    "exampleEs": "El agua hierve a noventa grados en esta montaña.",
+    "exampleDe": "In diesem Gebirge kocht das Wasser bei neunzig Grad."
+  },
+  "w0038": {
+    "exampleEs": "Quiero comprar cien gramos de queso.",
+    "exampleDe": "Ich möchte hundert Gramm Käse kaufen."
+  },
+  "w0039": {
+    "exampleEs": "En la boda hay ciento cincuenta invitados.",
+    "exampleDe": "Auf der Hochzeit sind hundertfünfzig Gäste."
+  },
+  "w0040": {
+    "exampleEs": "La entrada cuesta doscientos pesos.",
+    "exampleDe": "Die Eintrittskarte kostet zweihundert Pesos."
+  },
+  "w0041": {
+    "exampleEs": "El nuevo móvil cuesta trescientos euros.",
+    "exampleDe": "Das neue Handy kostet dreihundert Euro."
+  },
+  "w0042": {
+    "exampleEs": "La plaza tiene cuatrocientos metros cuadrados.",
+    "exampleDe": "Der Platz hat vierhundert Quadratmeter."
+  },
+  "w0043": {
+    "exampleEs": "La multa asciende a quinientos euros.",
+    "exampleDe": "Die Geldstrafe beträgt fünfhundert Euro."
+  },
+  "w0044": {
+    "exampleEs": "El edificio nuevo tiene seiscientos apartamentos.",
+    "exampleDe": "Das neue Gebäude hat sechshundert Wohnungen."
+  },
+  "w0045": {
+    "exampleEs": "La montaña mide setecientos metros de altura.",
+    "exampleDe": "Der Berg ist siebenhundert Meter hoch."
+  },
+  "w0046": {
+    "exampleEs": "El libro de historia tiene ochocientas páginas.",
+    "exampleDe": "Das Geschichtsbuch hat achthundert Seiten."
+  },
+  "w0047": {
+    "exampleEs": "El estadio puede albergar novecientos espectadores.",
+    "exampleDe": "Das Stadion fasst neunhundert Zuschauer."
+  },
+  "w0048": {
+    "exampleEs": "Ese reloj cuesta mil euros.",
+    "exampleDe": "Diese Uhr kostet tausend Euro."
+  },
+  "w0049": {
+    "exampleEs": "La ciudad tiene más de un millón de habitantes.",
+    "exampleDe": "Die Stadt hat mehr als eine Million Einwohner."
+  },
+  "w0050": {
+    "exampleEs": "El primero de enero es mi cumpleaños.",
+    "exampleDe": "Am ersten Januar habe ich Geburtstag."
+  },
+  "w0051": {
+    "exampleEs": "Vivo en el segundo piso del edificio.",
+    "exampleDe": "Ich wohne im zweiten Stock des Gebäudes."
+  },
+  "w0052": {
+    "exampleEs": "La farmacia está en el tercer piso.",
+    "exampleDe": "Die Apotheke ist im dritten Stock."
+  },
+  "w0053": {
+    "exampleEs": "Mi oficina está en el cuarto piso.",
+    "exampleDe": "Mein Büro ist im vierten Stock."
+  },
+  "w0054": {
+    "exampleEs": "El quinto capítulo del libro es el mejor.",
+    "exampleDe": "Das fünfte Kapitel des Buches ist das beste."
+  },
+  "w0055": {
+    "exampleEs": "Mi hija está en sexto curso de primaria.",
+    "exampleDe": "Meine Tochter ist in der sechsten Klasse der Grundschule."
+  },
+  "w0056": {
+    "exampleEs": "El séptimo día de viaje llegamos a Lima.",
+    "exampleDe": "Am siebten Reisetag kamen wir in Lima an."
+  },
+  "w0057": {
+    "exampleEs": "El octavo piso tiene una terraza enorme.",
+    "exampleDe": "Die achte Etage hat eine riesige Terrasse."
+  },
+  "w0058": {
+    "exampleEs": "El noveno mes del año es septiembre.",
+    "exampleDe": "Der neunte Monat des Jahres ist der September."
+  },
+  "w0059": {
+    "exampleEs": "El décimo corredor cruzó la meta sonriendo.",
+    "exampleDe": "Der zehnte Läufer überquerte lächelnd die Ziellinie."
+  },
+  "w0060": {
+    "exampleEs": "Me comí la mitad de la tarta.",
+    "exampleDe": "Ich habe die Hälfte des Kuchens gegessen."
+  },
+  "w0061": {
+    "exampleEs": "Un tercio de los estudiantes llegó en bicicleta.",
+    "exampleDe": "Ein Drittel der Schüler kam mit dem Fahrrad."
+  },
+  "w0062": {
+    "exampleEs": "El camino de vuelta es el doble de largo.",
+    "exampleDe": "Der Rückweg ist doppelt so lang."
+  },
+  "w0063": {
+    "exampleEs": "El seguro ofrece una triple protección contra accidentes.",
+    "exampleDe": "Die Versicherung bietet einen dreifachen Schutz gegen Unfälle."
+  },
+  "w0064": {
+    "exampleEs": "Necesito comprar un par de zapatos nuevos.",
+    "exampleDe": "Ich muss ein Paar neue Schuhe kaufen."
+  },
+  "w0065": {
+    "exampleEs": "Compré una docena de huevos en el mercado.",
+    "exampleDe": "Ich habe ein Dutzend Eier auf dem Markt gekauft."
+  },
+  "w0066": {
+    "exampleEs": "Se necesita una gran cantidad de agua para la obra.",
+    "exampleDe": "Für die Baustelle braucht man eine große Menge Wasser."
+  },
+  "w0067": {
+    "exampleEs": "El número de invitados superó nuestras expectativas.",
+    "exampleDe": "Die Zahl der Gäste übertraf unsere Erwartungen."
+  },
+  "w0068": {
+    "exampleEs": "Trabajo mucho durante la semana.",
+    "exampleDe": "Ich arbeite viel unter der Woche."
+  },
+  "w0069": {
+    "exampleEs": "Tengo poco tiempo libre esta semana.",
+    "exampleDe": "Ich habe diese Woche wenig Freizeit."
+  },
+  "w0070": {
+    "exampleEs": "Ya tenemos bastante comida para todos.",
+    "exampleDe": "Wir haben schon genug Essen für alle."
+  },
+  "w0071": {
+    "exampleEs": "Había demasiada gente en el autobús.",
+    "exampleDe": "Im Bus waren zu viele Leute."
+  },
+  "w0072": {
+    "exampleEs": "Necesito más tiempo para terminar el informe.",
+    "exampleDe": "Ich brauche mehr Zeit, um den Bericht fertigzustellen."
+  },
+  "w0073": {
+    "exampleEs": "Este año trabajo menos horas que antes.",
+    "exampleDe": "Dieses Jahr arbeite ich weniger Stunden als früher."
+  },
+  "w0074": {
+    "exampleEs": "Lo he preparado todo para la fiesta.",
+    "exampleDe": "Ich habe alles für die Feier vorbereitet."
+  },
+  "w0075": {
+    "exampleEs": "No entendí nada de la explicación.",
+    "exampleDe": "Ich habe von der Erklärung nichts verstanden."
+  },
+  "w0076": {
+    "exampleEs": "¿Quieres algo de beber?",
+    "exampleDe": "Möchtest du etwas trinken?"
+  },
+  "w0077": {
+    "exampleEs": "Alguien llamó a la puerta hace un momento.",
+    "exampleDe": "Jemand hat vorhin an die Tür geklopft."
+  },
+  "w0078": {
+    "exampleEs": "Nadie sabía la respuesta en clase.",
+    "exampleDe": "Niemand wusste die Antwort im Unterricht."
+  },
+  "w0079": {
+    "exampleEs": "Cada alumno trae su propio diccionario.",
+    "exampleDe": "Jeder Schüler bringt sein eigenes Wörterbuch mit."
+  },
+  "w0080": {
+    "exampleEs": "He comprado varios regalos para mis sobrinos.",
+    "exampleDe": "Ich habe mehrere Geschenke für meine Neffen gekauft."
+  },
+  "w0081": {
+    "exampleEs": "Algunos amigos vinieron a cenar anoche.",
+    "exampleDe": "Einige Freunde kamen gestern Abend zum Abendessen."
+  },
+  "w0082": {
+    "exampleEs": "Ninguno de los dos me avisó del cambio.",
+    "exampleDe": "Keiner von beiden hat mir von der Änderung erzählt."
+  },
+  "w0083": {
+    "exampleEs": "Prefiero sentarme en otra mesa, si es posible.",
+    "exampleDe": "Ich setze mich lieber an einen anderen Tisch, wenn möglich."
+  },
+  "w0084": {
+    "exampleEs": "Por casualidad compramos el mismo libro.",
+    "exampleDe": "Zufällig haben wir dasselbe Buch gekauft."
+  },
+  "w0085": {
+    "exampleEs": "Ambos hermanos viven en Barcelona.",
+    "exampleDe": "Beide Brüder leben in Barcelona."
+  },
+  "w0086": {
+    "exampleEs": "Mi hermano es dos años mayor que yo.",
+    "exampleDe": "Mein Bruder ist zwei Jahre älter als ich."
+  },
+  "w0087": {
+    "exampleEs": "Mi hija menor todavía va al jardín de infancia.",
+    "exampleDe": "Meine jüngere Tochter geht noch in den Kindergarten."
+  },
+  "w0088": {
+    "exampleEs": "El esfuerzo de los bomberos fue enorme.",
+    "exampleDe": "Die Anstrengung der Feuerwehrleute war enorm."
+  },
+  "w0089": {
+    "exampleEs": "El presupuesto para el viaje es mínimo.",
+    "exampleDe": "Das Budget für die Reise ist minimal."
+  },
+  "w0090": {
+    "exampleEs": "La velocidad máxima en esta calle es de treinta kilómetros por hora.",
+    "exampleDe": "Die Höchstgeschwindigkeit in dieser Straße beträgt dreißig Kilometer pro Stunde."
+  },
+  "w0091": {
+    "exampleEs": "El precio total del viaje es de mil euros.",
+    "exampleDe": "Der Gesamtpreis der Reise beträgt tausend Euro."
+  },
+  "w0092": {
+    "exampleEs": "La suma de cinco y tres da ocho.",
+    "exampleDe": "Die Summe aus fünf und drei ergibt acht."
+  },
+  "w0093": {
+    "exampleEs": "En clase de matemáticas hemos practicado la resta.",
+    "exampleDe": "Im Mathematikunterricht haben wir die Subtraktion geübt."
+  },
+  "w0094": {
+    "exampleEs": "La media de las notas es bastante alta.",
+    "exampleDe": "Der Durchschnitt der Noten ist ziemlich hoch."
+  },
+  "w0095": {
+    "exampleEs": "Un alto porcentaje de los clientes vuelve a comprar.",
+    "exampleDe": "Ein hoher Prozentsatz der Kunden kauft erneut."
+  },
+  "w0096": {
+    "exampleEs": "Esta es la primera vez que visito Sevilla.",
+    "exampleDe": "Das ist das erste Mal, dass ich Sevilla besuche."
+  },
+  "w0097": {
+    "exampleEs": "Te lo he repetido tres veces y sigues sin escuchar.",
+    "exampleDe": "Ich habe es dir dreimal gesagt und du hörst immer noch nicht zu."
+  },
+  "w0098": {
+    "exampleEs": "Vamos a esperar un rato en la cafetería.",
+    "exampleDe": "Wir warten eine Weile im Café."
+  },
+  "w0099": {
+    "exampleEs": "Espera un momento, ya voy contigo.",
+    "exampleDe": "Warte einen Moment, ich komme gleich mit."
+  },
+  "w0100": {
+    "exampleEs": "En un instante el cielo se volvió negro.",
+    "exampleDe": "In einem Augenblick wurde der Himmel schwarz."
+  },
+  "w0101": {
+    "exampleEs": "La época de los romanos dejó muchos monumentos.",
+    "exampleDe": "Die Epoche der Römer hinterließ viele Denkmäler."
+  },
+  "w0102": {
+    "exampleEs": "El periodo de inscripción termina el viernes.",
+    "exampleDe": "Der Anmeldezeitraum endet am Freitag."
+  },
+  "w0103": {
+    "exampleEs": "A su edad es normal olvidar algunas cosas.",
+    "exampleDe": "In seinem Alter ist es normal, manches zu vergessen."
+  },
+  "w0104": {
+    "exampleEs": "El año pasado viajamos a Argentina.",
+    "exampleDe": "Letztes Jahr reisten wir nach Argentinien."
+  },
+  "w0105": {
+    "exampleEs": "El próximo mes empiezo un trabajo nuevo.",
+    "exampleDe": "Nächsten Monat beginne ich einen neuen Job."
+  },
+  "w0106": {
+    "exampleEs": "Esta semana tengo mucho trabajo en la oficina.",
+    "exampleDe": "Diese Woche habe ich viel Arbeit im Büro."
+  },
+  "w0107": {
+    "exampleEs": "Hoy es un día muy especial para mí.",
+    "exampleDe": "Heute ist ein ganz besonderer Tag für mich."
+  },
+  "w0108": {
+    "exampleEs": "La película dura casi dos horas.",
+    "exampleDe": "Der Film dauert fast zwei Stunden."
+  },
+  "w0109": {
+    "exampleEs": "El tren llega dentro de diez minutos.",
+    "exampleDe": "Der Zug kommt in zehn Minuten an."
+  },
+  "w0110": {
+    "exampleEs": "Espera solo un segundo, por favor.",
+    "exampleDe": "Warte bitte nur eine Sekunde."
+  },
+  "w0111": {
+    "exampleEs": "Mañana tengo una cita con el dentista.",
+    "exampleDe": "Morgen habe ich einen Termin beim Zahnarzt."
+  },
+  "w0112": {
+    "exampleEs": "Por la tarde vamos al parque con los niños.",
+    "exampleDe": "Am Nachmittag gehen wir mit den Kindern in den Park."
+  },
+  "w0113": {
+    "exampleEs": "La noche está muy tranquila en el pueblo.",
+    "exampleDe": "Die Nacht ist sehr ruhig im Dorf."
+  },
+  "w0114": {
+    "exampleEs": "Llegamos a casa de madrugada, cuando todavía estaba oscuro.",
+    "exampleDe": "Wir kamen früh am Morgen nach Hause, als es noch dunkel war."
+  },
+  "w0115": {
+    "exampleEs": "A mediodía cerramos la tienda para comer.",
+    "exampleDe": "Mittags schließen wir den Laden zum Essen."
+  },
+  "w0116": {
+    "exampleEs": "El concierto terminó pasada la medianoche.",
+    "exampleDe": "Das Konzert endete nach Mitternacht."
+  },
+  "w0117": {
+    "exampleEs": "Ayer vi a tu hermano en el supermercado.",
+    "exampleDe": "Gestern habe ich deinen Bruder im Supermarkt gesehen."
+  },
+  "w0118": {
+    "exampleEs": "Hoy hace un tiempo estupendo para pasear.",
+    "exampleDe": "Heute ist es herrliches Wetter zum Spazieren."
+  },
+  "w0119": {
+    "exampleEs": "No conviene vivir siempre en el pasado.",
+    "exampleDe": "Man sollte nicht immer in der Vergangenheit leben."
+  },
+  "w0120": {
+    "exampleEs": "En el futuro quiero vivir cerca del mar.",
+    "exampleDe": "In der Zukunft möchte ich in der Nähe des Meeres wohnen."
+  },
+  "w0121": {
+    "exampleEs": "Al principio no conocía a nadie en la ciudad.",
+    "exampleDe": "Am Anfang kannte ich niemanden in der Stadt."
+  },
+  "w0122": {
+    "exampleEs": "El final de la película me sorprendió muchísimo.",
+    "exampleDe": "Das Ende des Films hat mich sehr überrascht."
+  },
+  "w0123": {
+    "exampleEs": "El inicio del curso ha sido muy tranquilo.",
+    "exampleDe": "Der Beginn des Kurses war sehr ruhig."
+  },
+  "w0124": {
+    "exampleEs": "La fiesta llegó a su fin demasiado pronto.",
+    "exampleDe": "Die Feier fand allzu schnell ihr Ende."
+  },
+  "w0125": {
+    "exampleEs": "No había estado antes en España.",
+    "exampleDe": "Ich war vorher noch nicht in Spanien."
+  },
+  "w0126": {
+    "exampleEs": "Después hablamos tranquilamente del viaje.",
+    "exampleDe": "Danach sprachen wir in Ruhe über die Reise."
+  },
+  "w0127": {
+    "exampleEs": "Durante las vacaciones leí tres novelas.",
+    "exampleDe": "Während der Ferien las ich drei Romane."
+  },
+  "w0128": {
+    "exampleEs": "Mientras yo cocino, ella pone la mesa.",
+    "exampleDe": "Während ich koche, deckt sie den Tisch."
+  },
+  "w0129": {
+    "exampleEs": "Siempre llega tarde a las reuniones.",
+    "exampleDe": "Er kommt immer zu spät zu den Besprechungen."
+  },
+  "w0130": {
+    "exampleEs": "Nunca he probado la comida japonesa.",
+    "exampleDe": "Ich habe noch nie japanisches Essen probiert."
+  },
+  "w0131": {
+    "exampleEs": "Jamás olvidaré aquel viaje a las montañas.",
+    "exampleDe": "Niemals werde ich jene Reise in die Berge vergessen."
+  },
+  "w0132": {
+    "exampleEs": "A veces me levanto antes del amanecer.",
+    "exampleDe": "Manchmal stehe ich vor Sonnenaufgang auf."
+  },
+  "w0133": {
+    "exampleEs": "Frecuentemente visitamos a nuestros abuelos los domingos.",
+    "exampleDe": "Häufig besuchen wir unsere Großeltern sonntags."
+  },
+  "w0134": {
+    "exampleEs": "Rara vez veo la televisión por la noche.",
+    "exampleDe": "Selten sehe ich abends fern."
+  },
+  "w0135": {
+    "exampleEs": "Pronto recibirás noticias nuestras.",
+    "exampleDe": "Bald wirst du von uns hören."
+  },
+  "w0136": {
+    "exampleEs": "Llegaste demasiado tarde a la estación.",
+    "exampleDe": "Du bist zu spät am Bahnhof angekommen."
+  },
+  "w0137": {
+    "exampleEs": "Mañana tengo que levantarme muy temprano.",
+    "exampleDe": "Morgen muss ich sehr früh aufstehen."
+  },
+  "w0138": {
+    "exampleEs": "El tren ya ha llegado a la estación.",
+    "exampleDe": "Der Zug ist schon am Bahnhof angekommen."
+  },
+  "w0139": {
+    "exampleEs": "Todavía falta mucho para el examen.",
+    "exampleDe": "Bis zur Prüfung ist es noch lange hin."
+  },
+  "w0140": {
+    "exampleEs": "Aún no he recibido tu respuesta.",
+    "exampleDe": "Ich habe deine Antwort noch nicht erhalten."
+  },
+  "w0141": {
+    "exampleEs": "Casi he terminado el trabajo de hoy.",
+    "exampleDe": "Ich bin mit der heutigen Arbeit fast fertig."
+  },
+  "w0142": {
+    "exampleEs": "El trayecto dura aproximadamente dos horas.",
+    "exampleDe": "Die Fahrt dauert ungefähr zwei Stunden."
+  },
+  "w0143": {
+    "exampleEs": "Necesito saber exactamente cuándo llega el tren.",
+    "exampleDe": "Ich muss genau wissen, wann der Zug ankommt."
+  },
+  "w0144": {
+    "exampleEs": "Solo necesito cinco minutos más, por favor.",
+    "exampleDe": "Ich brauche nur noch fünf Minuten, bitte."
+  },
+  "w0145": {
+    "exampleEs": "Solamente quería agradecerte toda tu ayuda.",
+    "exampleDe": "Ich wollte mich lediglich für deine ganze Hilfe bedanken."
+  },
+  "w0146": {
+    "exampleEs": "Yo también prefiero viajar en tren.",
+    "exampleDe": "Ich reise auch lieber mit dem Zug."
+  },
+  "w0147": {
+    "exampleEs": "No me gusta el café y a ella tampoco.",
+    "exampleDe": "Mir schmeckt der Kaffee nicht, und ihr auch nicht."
+  },
+  "w0148": {
+    "exampleEs": "Es barato y, además, está muy cerca.",
+    "exampleDe": "Es ist günstig und außerdem ganz in der Nähe."
+  },
+  "w0149": {
+    "exampleEs": "Incluso mi abuela sabe usar el móvil.",
+    "exampleDe": "Sogar meine Großmutter kann das Handy bedienen."
+  },
+  "w0150": {
+    "exampleEs": "Todos vinieron a la fiesta excepto Pablo.",
+    "exampleDe": "Alle kamen zur Feier außer Pablo."
+  },
+  "w0151": {
+    "exampleEs": "La tienda abre todos los días salvo el domingo.",
+    "exampleDe": "Der Laden ist jeden Tag geöffnet außer sonntags."
+  },
+  "w0152": {
+    "exampleEs": "El precio varía según la temporada.",
+    "exampleDe": "Der Preis variiert je nach Jahreszeit."
+  },
+  "w0153": {
+    "exampleEs": "Quizás mañana llueva en la costa.",
+    "exampleDe": "Vielleicht regnet es morgen an der Küste."
+  },
+  "w0154": {
+    "exampleEs": "Tal vez podamos vernos la próxima semana.",
+    "exampleDe": "Vielleicht können wir uns nächste Woche sehen."
+  },
+  "w0155": {
+    "exampleEs": "¿Acaso no me oyes cuando te hablo?",
+    "exampleDe": "Hörst du mich etwa nicht, wenn ich mit dir spreche?"
+  },
+  "w0156": {
+    "exampleEs": "Sí, me encantaría venir a tu boda.",
+    "exampleDe": "Ja, ich würde sehr gern zu deiner Hochzeit kommen."
+  },
+  "w0157": {
+    "exampleEs": "No, todavía no he visto esa película.",
+    "exampleDe": "Nein, diesen Film habe ich noch nicht gesehen."
+  },
+  "w0158": {
+    "exampleEs": "Claro que puedes usar mi ordenador.",
+    "exampleDe": "Klar kannst du meinen Computer benutzen."
+  },
+  "w0159": {
+    "exampleEs": "Vale, nos vemos mañana a las cinco.",
+    "exampleDe": "Okay, wir sehen uns morgen um fünf."
+  },
+  "w0160": {
+    "exampleEs": "Bueno, entonces quedamos en la puerta del cine.",
+    "exampleDe": "Gut, dann treffen wir uns am Kinoeingang."
+  },
+  "w0161": {
+    "exampleEs": "Ella lleva una blusa blanca muy elegante.",
+    "exampleDe": "Sie trägt eine sehr elegante weiße Bluse."
+  },
+  "w0162": {
+    "exampleEs": "El gato negro duerme encima del sofá.",
+    "exampleDe": "Die schwarze Katze schläft auf dem Sofa."
+  },
+  "w0163": {
+    "exampleEs": "Me gusta el vestido rojo que llevas hoy.",
+    "exampleDe": "Mir gefällt das rote Kleid, das du heute trägst."
+  },
+  "w0164": {
+    "exampleEs": "El cielo está muy azul esta mañana.",
+    "exampleDe": "Der Himmel ist heute Morgen sehr blau."
+  },
+  "w0165": {
+    "exampleEs": "Los árboles del parque están muy verdes en primavera.",
+    "exampleDe": "Die Bäume im Park sind im Frühling sehr grün."
+  },
+  "w0166": {
+    "exampleEs": "El sol amarillo se esconde detrás de las montañas.",
+    "exampleDe": "Die gelbe Sonne verschwindet hinter den Bergen."
+  },
+  "w0167": {
+    "exampleEs": "El sofá naranja ilumina todo el salón.",
+    "exampleDe": "Das orange Sofa hellt das ganze Wohnzimmer auf."
+  },
+  "w0168": {
+    "exampleEs": "Lleva una chaqueta morada que le sienta genial.",
+    "exampleDe": "Sie trägt eine violette Jacke, die ihr super steht."
+  },
+  "w0169": {
+    "exampleEs": "Las flores violetas crecen junto al camino.",
+    "exampleDe": "Die violetten Blumen wachsen am Wegesrand."
+  },
+  "w0170": {
+    "exampleEs": "Las paredes de su habitación son de color rosa.",
+    "exampleDe": "Die Wände ihres Zimmers sind rosa."
+  },
+  "w0171": {
+    "exampleEs": "El cielo gris anuncia lluvia para esta tarde.",
+    "exampleDe": "Der graue Himmel kündigt für heute Nachmittag Regen an."
+  },
+  "w0172": {
+    "exampleEs": "Los zapatos marrones combinan bien con el cinturón.",
+    "exampleDe": "Die braunen Schuhe passen gut zum Gürtel."
+  },
+  "w0173": {
+    "exampleEs": "El abrigo beige es perfecto para el otoño.",
+    "exampleDe": "Der beige Mantel ist perfekt für den Herbst."
+  },
+  "w0174": {
+    "exampleEs": "El marco dorado del espejo es muy antiguo.",
+    "exampleDe": "Der goldene Rahmen des Spiegels ist sehr alt."
+  },
+  "w0175": {
+    "exampleEs": "El anillo plateado era de su abuela.",
+    "exampleDe": "Der silberne Ring gehörte seiner Großmutter."
+  },
+  "w0176": {
+    "exampleEs": "El salón es muy claro gracias a las ventanas grandes.",
+    "exampleDe": "Das Wohnzimmer ist dank der großen Fenster sehr hell."
+  },
+  "w0177": {
+    "exampleEs": "El pasillo está demasiado oscuro sin luz.",
+    "exampleDe": "Der Flur ist ohne Licht zu dunkel."
+  },
+  "w0178": {
+    "exampleEs": "El suelo brillante refleja toda la luz del sol.",
+    "exampleDe": "Der glänzende Boden spiegelt das ganze Sonnenlicht wider."
+  },
+  "w0179": {
+    "exampleEs": "Prefiero un papel mate para las fotos.",
+    "exampleDe": "Für die Fotos bevorzuge ich mattes Papier."
+  },
+  "w0180": {
+    "exampleEs": "Estás muy pálido; ¿te sientes bien?",
+    "exampleDe": "Du bist sehr blass; fühlst du dich wohl?"
+  },
+  "w0181": {
+    "exampleEs": "El azul intenso del mar me fascina.",
+    "exampleDe": "Das intensive Blau des Meeres fasziniert mich."
+  },
+  "w0182": {
+    "exampleEs": "La botella de vidrio transparente está vacía.",
+    "exampleDe": "Die transparente Glasflasche ist leer."
+  },
+  "w0183": {
+    "exampleEs": "El cristal opaco impide ver el interior.",
+    "exampleDe": "Das undurchsichtige Glas verhindert den Blick ins Innere."
+  },
+  "w0184": {
+    "exampleEs": "Compré una alfombra multicolor para el pasillo.",
+    "exampleDe": "Ich habe einen mehrfarbigen Teppich für den Flur gekauft."
+  },
+  "w0185": {
+    "exampleEs": "Ella llevaba un vestido celeste muy bonito.",
+    "exampleDe": "Sie trug ein sehr schönes himmelblaues Kleid."
+  },
+  "w0186": {
+    "exampleEs": "El agua de la laguna tiene un color turquesa.",
+    "exampleDe": "Das Wasser der Lagune hat eine türkise Farbe."
+  },
+  "w0187": {
+    "exampleEs": "El equipo juega con camisetas de color granate.",
+    "exampleDe": "Die Mannschaft spielt in granatroten Trikots."
+  },
+  "w0188": {
+    "exampleEs": "La pared del baño está pintada de color salmón.",
+    "exampleDe": "Die Badezimmerwand ist lachsfarben gestrichen."
+  },
+  "w0189": {
+    "exampleEs": "Las flores de color lavanda huelen muy bien.",
+    "exampleDe": "Die lavendelfarbenen Blumen duften sehr gut."
+  },
+  "w0190": {
+    "exampleEs": "El vestido de color marfil le quedaba precioso.",
+    "exampleDe": "Das elfenbeinfarbene Kleid stand ihr wunderschön."
+  },
+  "w0191": {
+    "exampleEs": "Las paredes de color coral dan alegría a la habitación.",
+    "exampleDe": "Die korallenroten Wände machen das Zimmer fröhlich."
+  },
+  "w0192": {
+    "exampleEs": "Los pantalones de color añil están de moda.",
+    "exampleDe": "Die indigoblauen Hosen sind in Mode."
+  },
+  "w0193": {
+    "exampleEs": "Las casas de color ocre dominan el pueblo.",
+    "exampleDe": "Ockerfarbene Häuser prägen das Dorf."
+  },
+  "w0194": {
+    "exampleEs": "La reina vestía un manto de color púrpura.",
+    "exampleDe": "Die Königin trug einen purpurfarbenen Mantel."
+  },
+  "w0195": {
+    "exampleEs": "Toda mi familia se reúne los domingos para comer.",
+    "exampleDe": "Meine ganze Familie kommt sonntags zum Essen zusammen."
+  },
+  "w0196": {
+    "exampleEs": "Mi padre me enseñó a montar en bicicleta.",
+    "exampleDe": "Mein Vater hat mir das Fahrradfahren beigebracht."
+  },
+  "w0197": {
+    "exampleEs": "El domingo llamo siempre a mi madre.",
+    "exampleDe": "Sonntags rufe ich immer meine Mutter an."
+  },
+  "w0198": {
+    "exampleEs": "Su hijo mayor estudia medicina en Valencia.",
+    "exampleDe": "Ihr ältester Sohn studiert Medizin in Valencia."
+  },
+  "w0199": {
+    "exampleEs": "La hija de Lucía cumple cuatro años hoy.",
+    "exampleDe": "Lucías Tochter wird heute vier Jahre alt."
+  },
+  "w0200": {
+    "exampleEs": "Mi hermano pequeño es muy gracioso.",
+    "exampleDe": "Mein kleiner Bruder ist sehr witzig."
+  },
+  "w0201": {
+    "exampleEs": "Mi hermana trabaja como enfermera en el hospital.",
+    "exampleDe": "Meine Schwester arbeitet als Krankenschwester im Krankenhaus."
+  },
+  "w0202": {
+    "exampleEs": "Mi abuelo cuenta historias de la guerra.",
+    "exampleDe": "Mein Großvater erzählt Geschichten aus dem Krieg."
+  },
+  "w0203": {
+    "exampleEs": "La abuela prepara una sopa riquísima los domingos.",
+    "exampleDe": "Die Großmutter kocht sonntags eine köstliche Suppe."
+  },
+  "w0204": {
+    "exampleEs": "Su nieto le ayuda a cuidar el jardín.",
+    "exampleDe": "Sein Enkel hilft ihm, den Garten zu pflegen."
+  },
+  "w0205": {
+    "exampleEs": "Mi nieta aprendió a nadar este verano.",
+    "exampleDe": "Meine Enkelin hat diesen Sommer schwimmen gelernt."
+  },
+  "w0206": {
+    "exampleEs": "Mi bisabuelo nació en una aldea asturiana.",
+    "exampleDe": "Mein Urgroßvater wurde in einem asturischen Dorf geboren."
+  },
+  "w0207": {
+    "exampleEs": "La bisabuela de Marta cumplió cien años.",
+    "exampleDe": "Martas Urgroßmutter wurde hundert Jahre alt."
+  },
+  "w0208": {
+    "exampleEs": "Mi tío vive en el campo con sus perros.",
+    "exampleDe": "Mein Onkel lebt auf dem Land mit seinen Hunden."
+  },
+  "w0209": {
+    "exampleEs": "Mi tía siempre trae chocolate cuando nos visita.",
+    "exampleDe": "Meine Tante bringt uns immer Schokolade mit, wenn sie zu Besuch kommt."
+  },
+  "w0210": {
+    "exampleEs": "Mi primo y yo jugamos al fútbol los sábados.",
+    "exampleDe": "Mein Cousin und ich spielen samstags Fußball."
+  },
+  "w0211": {
+    "exampleEs": "Mi prima ha encontrado trabajo en Bruselas.",
+    "exampleDe": "Meine Cousine hat in Brüssel Arbeit gefunden."
+  },
+  "w0212": {
+    "exampleEs": "Mi sobrino tiene solo seis meses.",
+    "exampleDe": "Mein Neffe ist erst sechs Monate alt."
+  },
+  "w0213": {
+    "exampleEs": "Mi sobrina empieza la universidad en septiembre.",
+    "exampleDe": "Meine Nichte beginnt im September mit dem Studium."
+  },
+  "w0214": {
+    "exampleEs": "Su esposo la espera con un ramo de flores.",
+    "exampleDe": "Ihr Ehemann wartet mit einem Blumenstrauß auf sie."
+  },
+  "w0215": {
+    "exampleEs": "Su esposa dirige una pequeña panadería.",
+    "exampleDe": "Seine Ehefrau leitet eine kleine Bäckerei."
+  },
+  "w0216": {
+    "exampleEs": "Mi marido cocina mucho mejor que yo.",
+    "exampleDe": "Mein Ehemann kocht viel besser als ich."
+  },
+  "w0217": {
+    "exampleEs": "Aquella mujer trabaja en la biblioteca del barrio.",
+    "exampleDe": "Jene Frau arbeitet in der Stadtteilbibliothek."
+  },
+  "w0218": {
+    "exampleEs": "Mi pareja y yo llevamos cinco años juntos.",
+    "exampleDe": "Mein Partner und ich sind seit fünf Jahren zusammen."
+  },
+  "w0219": {
+    "exampleEs": "Su novio le regaló un anillo de compromiso.",
+    "exampleDe": "Ihr Freund schenkte ihr einen Verlobungsring."
+  },
+  "w0220": {
+    "exampleEs": "La novia llevaba un vestido blanco precioso.",
+    "exampleDe": "Die Braut trug ein wunderschönes weißes Kleid."
+  },
+  "w0221": {
+    "exampleEs": "Mi mejor amigo se mudó a otra ciudad.",
+    "exampleDe": "Mein bester Freund ist in eine andere Stadt gezogen."
+  },
+  "w0222": {
+    "exampleEs": "Quedé con una amiga para tomar café.",
+    "exampleDe": "Ich habe mich mit einer Freundin auf einen Kaffee getroffen."
+  },
+  "w0223": {
+    "exampleEs": "El vecino del tercero siempre saluda al entrar.",
+    "exampleDe": "Der Nachbar aus dem dritten Stock grüßt immer beim Reinkommen."
+  },
+  "w0224": {
+    "exampleEs": "Mi vecina me riega las plantas cuando viajo.",
+    "exampleDe": "Meine Nachbarin gießt meine Pflanzen, wenn ich verreise."
+  },
+  "w0225": {
+    "exampleEs": "El niño juega en la arena con un cubo.",
+    "exampleDe": "Der Junge spielt mit einem Eimer im Sand."
+  },
+  "w0226": {
+    "exampleEs": "La niña lee un cuento antes de dormir.",
+    "exampleDe": "Das Mädchen liest vor dem Schlafengehen eine Geschichte."
+  },
+  "w0227": {
+    "exampleEs": "El bebé duerme plácidamente en su cuna.",
+    "exampleDe": "Das Baby schläft friedlich in seinem Bettchen."
+  },
+  "w0228": {
+    "exampleEs": "Un adulto debe acompañar a los niños en la piscina.",
+    "exampleDe": "Ein Erwachsener muss die Kinder im Schwimmbad begleiten."
+  },
+  "w0229": {
+    "exampleEs": "Un anciano nos pidió ayuda con las bolsas.",
+    "exampleDe": "Ein alter Mann bat uns um Hilfe mit den Taschen."
+  },
+  "w0230": {
+    "exampleEs": "El joven toca muy bien la guitarra.",
+    "exampleDe": "Der junge Mann spielt sehr gut Gitarre."
+  },
+  "w0231": {
+    "exampleEs": "Los adolescentes suelen pasar mucho tiempo con el móvil.",
+    "exampleDe": "Jugendliche verbringen oft viel Zeit mit dem Handy."
+  },
+  "w0232": {
+    "exampleEs": "Ese hombre alto es el director del hotel.",
+    "exampleDe": "Jener große Mann ist der Direktor des Hotels."
+  },
+  "w0233": {
+    "exampleEs": "Toda persona merece ser tratada con respeto.",
+    "exampleDe": "Jede Person verdient es, mit Respekt behandelt zu werden."
+  },
+  "w0234": {
+    "exampleEs": "Había mucha gente en la feria del pueblo.",
+    "exampleDe": "Auf dem Dorffest waren viele Leute."
+  },
+  "w0235": {
+    "exampleEs": "El ser humano necesita agua para sobrevivir.",
+    "exampleDe": "Der Mensch braucht Wasser zum Überleben."
+  },
+  "w0236": {
+    "exampleEs": "Cualquier ciudadano puede pedir información en el ayuntamiento.",
+    "exampleDe": "Jeder Bürger kann im Rathaus um Auskunft bitten."
+  },
+  "w0237": {
+    "exampleEs": "Un extranjero preguntó por la estación de autobuses.",
+    "exampleDe": "Ein Ausländer fragte nach dem Busbahnhof."
+  },
+  "w0238": {
+    "exampleEs": "Un desconocido me devolvió la cartera en la calle.",
+    "exampleDe": "Ein Unbekannter gab mir auf der Straße die Geldbörse zurück."
+  },
+  "w0239": {
+    "exampleEs": "Me encontré con un conocido del colegio.",
+    "exampleDe": "Ich traf einen Bekannten aus der Schulzeit."
+  },
+  "w0240": {
+    "exampleEs": "Mi compañero de trabajo me ayuda con los informes.",
+    "exampleDe": "Mein Arbeitskollege hilft mir bei den Berichten."
+  },
+  "w0241": {
+    "exampleEs": "Mi compañera de equipo presentó el proyecto.",
+    "exampleDe": "Meine Teamkollegin stellte das Projekt vor."
+  },
+  "w0242": {
+    "exampleEs": "Un colega me cubrió el turno del viernes.",
+    "exampleDe": "Ein Kollege übernahm am Freitag meine Schicht."
+  },
+  "w0243": {
+    "exampleEs": "Mi jefe me felicitó por el buen trabajo.",
+    "exampleDe": "Mein Chef lobte mich für die gute Arbeit."
+  },
+  "w0244": {
+    "exampleEs": "La jefa organiza la reunión de los lunes.",
+    "exampleDe": "Die Chefin organisiert die Montagsbesprechung."
+  },
+  "w0245": {
+    "exampleEs": "Cada empleado recibe un correo con las novedades.",
+    "exampleDe": "Jeder Angestellte erhält eine E-Mail mit den Neuigkeiten."
+  },
+  "w0246": {
+    "exampleEs": "La empleada de la tienda fue muy amable.",
+    "exampleDe": "Die Angestellte im Laden war sehr freundlich."
+  },
+  "w0247": {
+    "exampleEs": "Un cliente pidió la cuenta y se marchó.",
+    "exampleDe": "Ein Kunde verlangte die Rechnung und ging."
+  },
+  "w0248": {
+    "exampleEs": "El profesor de historia explica muy bien la lección.",
+    "exampleDe": "Der Geschichtslehrer erklärt den Stoff sehr gut."
+  },
+  "w0249": {
+    "exampleEs": "Mi profesora de español es argentina.",
+    "exampleDe": "Meine Spanischlehrerin ist Argentinierin."
+  },
+  "w0250": {
+    "exampleEs": "Como estudiante, comparto piso con dos personas.",
+    "exampleDe": "Als Student teile ich mir mit zwei Personen eine Wohnung."
+  },
+  "w0251": {
+    "exampleEs": "Cada alumno debe traer su cuaderno a clase.",
+    "exampleDe": "Jeder Schüler muss sein Heft zum Unterricht mitbringen."
+  },
+  "w0252": {
+    "exampleEs": "La alumna nueva se sentó en primera fila.",
+    "exampleDe": "Die neue Schülerin setzte sich in die erste Reihe."
+  },
+  "w0253": {
+    "exampleEs": "Mi médico me recomienda caminar todos los días.",
+    "exampleDe": "Mein Arzt empfiehlt mir, jeden Tag zu Fuß zu gehen."
+  },
+  "w0254": {
+    "exampleEs": "La médica del pueblo atiende también los sábados.",
+    "exampleDe": "Die Ärztin des Dorfes hat auch samstags Sprechstunde."
+  },
+  "w0255": {
+    "exampleEs": "El enfermero midió la tensión al paciente.",
+    "exampleDe": "Der Krankenpfleger maß dem Patienten den Blutdruck."
+  },
+  "w0256": {
+    "exampleEs": "La enfermera me puso una inyección en el brazo.",
+    "exampleDe": "Die Krankenschwester gab mir eine Spritze in den Arm."
+  },
+  "w0257": {
+    "exampleEs": "Un policía nos ayudó a cruzar la calle.",
+    "exampleDe": "Ein Polizist half uns, die Straße zu überqueren."
+  },
+  "w0258": {
+    "exampleEs": "El bombero subió la escalera muy rápido.",
+    "exampleDe": "Der Feuerwehrmann stieg sehr schnell die Leiter hinauf."
+  },
+  "w0259": {
+    "exampleEs": "Una bombera salvó a un gato del árbol.",
+    "exampleDe": "Eine Feuerwehrfrau rettete eine Katze vom Baum."
+  },
+  "w0260": {
+    "exampleEs": "El conductor del autobús nos avisó del desvío.",
+    "exampleDe": "Der Busfahrer wies uns auf die Umleitung hin."
+  },
+  "w0261": {
+    "exampleEs": "La conductora del taxi conocía todos los atajos.",
+    "exampleDe": "Die Taxifahrerin kannte alle Abkürzungen."
+  },
+  "w0262": {
+    "exampleEs": "El cocinero prepara la paella en una sartén enorme.",
+    "exampleDe": "Der Koch bereitet die Paella in einer riesigen Pfanne zu."
+  },
+  "w0263": {
+    "exampleEs": "La cocinera del restaurante ganó un premio.",
+    "exampleDe": "Die Köchin des Restaurants gewann einen Preis."
+  },
+  "w0264": {
+    "exampleEs": "El panadero madruga mucho para hacer el pan.",
+    "exampleDe": "Der Bäcker steht sehr früh auf, um das Brot zu backen."
+  },
+  "w0265": {
+    "exampleEs": "La panadera nos guardó el último pan.",
+    "exampleDe": "Die Bäckerin hob uns das letzte Brot auf."
+  },
+  "w0266": {
+    "exampleEs": "El carnicero me recomendó la carne de ternera.",
+    "exampleDe": "Der Metzger empfahl mir das Kalbfleisch."
+  },
+  "w0267": {
+    "exampleEs": "La carnicera corta la carne con mucha precisión.",
+    "exampleDe": "Die Metzgerin schneidet das Fleisch mit großer Präzision."
+  },
+  "w0268": {
+    "exampleEs": "El dependiente me mostró varias chaquetas.",
+    "exampleDe": "Der Verkäufer zeigte mir mehrere Jacken."
+  },
+  "w0269": {
+    "exampleEs": "La dependienta envolvió el regalo con mucho cuidado.",
+    "exampleDe": "Die Verkäuferin verpackte das Geschenk sehr sorgfältig."
+  },
+  "w0270": {
+    "exampleEs": "El camarero nos trajo la carta en seguida.",
+    "exampleDe": "Der Kellner brachte uns sofort die Speisekarte."
+  },
+  "w0271": {
+    "exampleEs": "La camarera limpia la mesa con un paño.",
+    "exampleDe": "Die Kellnerin wischt den Tisch mit einem Tuch ab."
+  },
+  "w0272": {
+    "exampleEs": "Mi peluquero me corta el pelo muy bien.",
+    "exampleDe": "Mein Friseur schneidet mir die Haare sehr gut."
+  },
+  "w0273": {
+    "exampleEs": "La peluquera me tiñó el pelo de castaño.",
+    "exampleDe": "Die Friseurin färbte mir die Haare kastanienbraun."
+  },
+  "w0274": {
+    "exampleEs": "El fontanero arregló la fuga del baño.",
+    "exampleDe": "Der Klempner reparierte das Leck im Badezimmer."
+  },
+  "w0275": {
+    "exampleEs": "La fontanera instaló un grifo nuevo en la cocina.",
+    "exampleDe": "Die Klempnerin montierte einen neuen Wasserhahn in der Küche."
+  },
+  "w0276": {
+    "exampleEs": "El electricista revisó todos los enchufes de la casa.",
+    "exampleDe": "Der Elektriker überprüfte alle Steckdosen im Haus."
+  },
+  "w0277": {
+    "exampleEs": "El mecánico cambió los frenos de mi coche.",
+    "exampleDe": "Der Mechaniker wechselte die Bremsen meines Autos."
+  },
+  "w0278": {
+    "exampleEs": "La mecánica encontró el fallo del motor.",
+    "exampleDe": "Die Mechanikerin fand den Fehler im Motor."
+  },
+  "w0279": {
+    "exampleEs": "Mi abogado me explicó el contrato antes de firmar.",
+    "exampleDe": "Mein Anwalt erklärte mir den Vertrag vor der Unterschrift."
+  },
+  "w0280": {
+    "exampleEs": "La abogada defendió a su cliente en el juicio.",
+    "exampleDe": "Die Anwältin verteidigte ihren Mandanten vor Gericht."
+  },
+  "w0281": {
+    "exampleEs": "El ingeniero diseñó el puente sobre el río.",
+    "exampleDe": "Der Ingenieur entwarf die Brücke über den Fluss."
+  },
+  "w0282": {
+    "exampleEs": "La ingeniera trabaja en una empresa de energía.",
+    "exampleDe": "Die Ingenieurin arbeitet in einem Energieunternehmen."
+  },
+  "w0283": {
+    "exampleEs": "El arquitecto dibujó los planos de la casa.",
+    "exampleDe": "Der Architekt zeichnete die Pläne für das Haus."
+  },
+  "w0284": {
+    "exampleEs": "La arquitecta renovó el centro cultural del pueblo.",
+    "exampleDe": "Die Architektin sanierte das Kulturzentrum des Dorfes."
+  },
+  "w0285": {
+    "exampleEs": "La periodista entrevistó al entrenador después del partido.",
+    "exampleDe": "Die Journalistin interviewte den Trainer nach dem Spiel."
+  },
+  "w0286": {
+    "exampleEs": "El escritor presentó su nueva novela en la feria.",
+    "exampleDe": "Der Schriftsteller stellte seinen neuen Roman auf der Messe vor."
+  },
+  "w0287": {
+    "exampleEs": "La escritora vive en una casa junto al mar.",
+    "exampleDe": "Die Schriftstellerin wohnt in einem Haus am Meer."
+  },
+  "w0288": {
+    "exampleEs": "El artista pinta retratos en la plaza del pueblo.",
+    "exampleDe": "Der Künstler malt Porträts auf dem Dorfplatz."
+  },
+  "w0289": {
+    "exampleEs": "El músico tocó el violín durante toda la noche.",
+    "exampleDe": "Der Musiker spielte die ganze Nacht Geige."
+  },
+  "w0290": {
+    "exampleEs": "Ella es música y toca el piano en un bar del centro.",
+    "exampleDe": "Sie ist Musikerin und spielt in einer Bar im Zentrum Klavier."
+  },
+  "w0291": {
+    "exampleEs": "El actor aprendió su papel en una semana.",
+    "exampleDe": "Der Schauspieler lernte seine Rolle in einer Woche."
+  },
+  "w0292": {
+    "exampleEs": "La actriz ganó el premio a la mejor interpretación.",
+    "exampleDe": "Die Schauspielerin gewann den Preis für die beste Darstellung."
+  },
+  "w0293": {
+    "exampleEs": "Es un deportista muy disciplinado y entrena cada día.",
+    "exampleDe": "Er ist ein sehr disziplinierter Sportler und trainiert jeden Tag."
+  },
+  "w0294": {
+    "exampleEs": "El entrenador cambió la táctica en el descanso.",
+    "exampleDe": "Der Trainer änderte die Taktik in der Halbzeitpause."
+  },
+  "w0295": {
+    "exampleEs": "La entrenadora animaba a sus jugadoras desde la banda.",
+    "exampleDe": "Die Trainerin feuerte ihre Spielerinnen von der Seitenlinie aus an."
+  }
+}

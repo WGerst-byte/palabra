@@ -1,0 +1,356 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+
+import {
+  buildOptions,
+  buildSession,
+  chooseExercise,
+  requeueAfterMiss,
+  selectDirection,
+  sessionCardLimit,
+} from '../js/core/selection.js';
+import { reviewWord } from '../js/core/srs.js';
+import { getAcceptedAnswers } from '../js/core/matching.js';
+
+const TODAY = '2026-12-21';
+const TOPICS = ['Tierwelt', 'Küche', 'Reisen', 'Alltag', 'Natur', 'Kultur'];
+const words = Array.from({ length: 42 }, (_, index) => ({
+  id: `w${String(index + 1).padStart(2, '0')}`,
+  es: `es${index + 1}`,
+  de: `de${index + 1}`,
+  topic: TOPICS[index % TOPICS.length],
+}));
+
+function makeReview(wordId, overrides = {}) {
+  return {
+    wordId,
+    direction: 'es-de',
+    ease: 2.5,
+    interval: 1,
+    due: TODAY,
+    reps: 1,
+    lapses: 0,
+    lastRating: 'good',
+    mastery: 0.5,
+    firstSeenAt: '2026-12-01',
+    lastReviewedAt: '2026-12-01',
+    directions: {
+      'es-de': { seen: 1, correct: 1 },
+      'de-es': { seen: 0, correct: 0 },
+    },
+    ...overrides,
+  };
+}
+
+function settings(overrides = {}) {
+  return {
+    dailyGoal: 20,
+    sessionMinutes: 10,
+    newWordsPerDay: 10,
+    showHints: true,
+    audioEnabled: true,
+    accentTolerance: true,
+    typoTolerance: true,
+    direction: 'mixed',
+    answerMode: 'mixed',
+    theme: 'system',
+    ...overrides,
+  };
+}
+
+test('Kartengrenze folgt der Einheitendauer', () => {
+  assert.equal(sessionCardLimit({ sessionMinutes: 5 }), 6);
+  assert.equal(sessionCardLimit({ sessionMinutes: 10 }), 12);
+  assert.equal(sessionCardLimit({ sessionMinutes: 15 }), 18);
+  assert.equal(sessionCardLimit({ sessionMinutes: 30 }), 30);
+  assert.equal(sessionCardLimit({}), 12);
+});
+
+test('Richtung: neu zuerst erkennen, dann abwechselnd und nach Schwäche', () => {
+  assert.equal(selectDirection(null, 'mixed'), 'es-de');
+  assert.equal(selectDirection(null, 'de-es'), 'de-es');
+
+  const first = reviewWord(null, 'good', { wordId: 'w01', today: TODAY, direction: 'es-de' });
+  assert.equal(selectDirection(first, 'mixed'), 'de-es');
+  assert.equal(selectDirection(first, 'es-de'), 'es-de');
+  assert.equal(selectDirection(first, 'de-es'), 'de-es');
+
+  const bothSeen = makeReview('w01', {
+    direction: 'de-es',
+    directions: {
+      'es-de': { seen: 1, correct: 1 },
+      'de-es': { seen: 1, correct: 1 },
+    },
+  });
+  assert.equal(selectDirection(bothSeen, 'mixed'), 'es-de', 'bei Gleichstand wird gewechselt');
+  const weakerProduction = makeReview('w01', {
+    direction: 'es-de',
+    directions: {
+      'es-de': { seen: 2, correct: 2 },
+      'de-es': { seen: 2, correct: 0 },
+    },
+  });
+  assert.equal(selectDirection(weakerProduction, 'mixed'), 'de-es');
+  const weakerRecognition = makeReview('w01', {
+    direction: 'de-es',
+    directions: {
+      'es-de': { seen: 2, correct: 0 },
+      'de-es': { seen: 2, correct: 2 },
+    },
+  });
+  assert.equal(selectDirection(weakerRecognition, 'mixed'), 'es-de');
+});
+
+test('Übungsform: neue Wörter immer als Auswahl, danach adaptiv', () => {
+  assert.equal(chooseExercise({ review: null, direction: 'es-de', settings: settings() }), 'choice');
+  assert.equal(
+    chooseExercise({ review: null, direction: 'de-es', settings: settings({ answerMode: 'typing' }) }),
+    'typing',
+  );
+  assert.equal(
+    chooseExercise({ review: null, direction: 'es-de', settings: settings({ answerMode: 'choice' }) }),
+    'choice',
+  );
+
+  const firstReview = reviewWord(null, 'good', { wordId: 'w01', today: TODAY, direction: 'es-de' });
+  assert.equal(
+    chooseExercise({ review: firstReview, direction: 'de-es', settings: settings(), random: () => 0 }),
+    'choice',
+    'erste Begegnung in einer Richtung bleibt Auswahl',
+  );
+  assert.equal(
+    chooseExercise({ review: firstReview, direction: 'es-de', settings: settings(), random: () => 0 }),
+    'typing',
+  );
+  assert.equal(
+    chooseExercise({ review: firstReview, direction: 'es-de', settings: settings(), random: () => 0.999 }),
+    'choice',
+  );
+
+  const strong = makeReview('w01', {
+    mastery: 0.9,
+    directions: {
+      'es-de': { seen: 4, correct: 4 },
+      'de-es': { seen: 4, correct: 4 },
+    },
+  });
+  assert.equal(
+    chooseExercise({ review: strong, direction: 'de-es', settings: settings(), random: () => 0.2 }),
+    'typing',
+  );
+  assert.equal(
+    chooseExercise({ review: strong, direction: 'de-es', settings: settings(), random: () => 0.95 }),
+    'choice',
+  );
+});
+
+test('Standardplan: begrenzt neue Wörter auf das Tageskontingent und mischt Themen', () => {
+  const before = JSON.stringify(words);
+  const plan = buildSession({ words, reviews: {}, settings: settings(), today: TODAY });
+  assert.equal(plan.items.length, 10, '10 neue Wörter erlaubt; 12 Karten wären möglich');
+  assert.equal(plan.meta.newSelected, 10);
+  assert.equal(plan.meta.dueSelected, 0);
+  assert.equal(plan.meta.newAllowance, 10);
+  assert.equal(new Set(plan.items.map((item) => item.wordId)).size, plan.items.length);
+  assert.ok(plan.items.every((item) => item.isNew && item.reason === 'new' && item.direction === 'es-de'));
+  assert.equal(JSON.stringify(words), before, 'Wortliste bleibt unverändert');
+
+  for (let i = 1; i < plan.items.length; i += 1) {
+    assert.notEqual(plan.items[i].topic, plan.items[i - 1].topic, 'Themen sollen sich abwechseln');
+  }
+});
+
+test('Tageskontingent berücksichtigt heute eingeführte Wörter', () => {
+  const reviews = {};
+  for (let i = 1; i <= 7; i += 1) {
+    reviews[`w${String(i).padStart(2, '0')}`] = makeReview(`w${String(i).padStart(2, '0')}`, {
+      firstSeenAt: TODAY,
+      due: '2026-12-25',
+    });
+  }
+  const plan = buildSession({ words, reviews, settings: settings(), today: TODAY });
+  assert.equal(plan.meta.introducedToday, 7);
+  assert.equal(plan.meta.newAllowance, 3);
+  assert.equal(plan.items.length, 3);
+  assert.equal(plan.meta.newSelected, 3);
+  assert.ok(plan.items.every((item) => item.isNew && !reviews[item.wordId]));
+
+  const noNew = buildSession({
+    words,
+    reviews,
+    settings: settings({ newWordsPerDay: 7 }),
+    today: TODAY,
+  });
+  assert.equal(noNew.items.length, 0);
+  assert.equal(noNew.meta.newAllowance, 0);
+});
+
+test('Fällige Karten haben Vorrang und werden auf das Einheitenlimit begrenzt', () => {
+  const reviews = {};
+  for (let i = 1; i <= 40; i += 1) {
+    const id = `w${String(i).padStart(2, '0')}`;
+    reviews[id] = makeReview(id, {
+      due: `2026-12-${String(Math.max(1, i - 20)).padStart(2, '0')}`,
+      mastery: i <= 5 ? 0.2 : 0.7,
+    });
+  }
+  const plan = buildSession({
+    words,
+    reviews,
+    settings: settings({ newWordsPerDay: 10 }),
+    today: TODAY,
+  });
+  assert.equal(plan.items.length, 12);
+  assert.equal(plan.meta.dueSelected, 12);
+  assert.equal(plan.meta.newSelected, 0, 'volle Einheit ist mit Wiederholungen gefüllt');
+  assert.ok(plan.items.every((item) => item.reason === 'due' && !item.isNew));
+  const ids = plan.items.map((item) => item.wordId);
+  assert.ok(ids.every((id) => reviews[id]));
+  assert.equal(new Set(ids).size, ids.length);
+  for (let i = 1; i < plan.items.length; i += 1) {
+    assert.notEqual(plan.items[i].topic, plan.items[i - 1].topic);
+  }
+});
+
+test('Mischung aus fälligen und neuen Karten sowie feste Richtung', () => {
+  const reviews = {};
+  for (const id of ['w01', 'w02', 'w03']) {
+    reviews[id] = makeReview(id);
+  }
+  const plan = buildSession({
+    words,
+    reviews,
+    settings: settings({ direction: 'de-es', answerMode: 'choice' }),
+    today: TODAY,
+  });
+  assert.equal(plan.items.length, 12);
+  assert.equal(plan.meta.dueSelected, 3);
+  assert.equal(plan.meta.newSelected, 9);
+  assert.equal(plan.items.filter((item) => item.reason === 'due').length, 3);
+  assert.equal(plan.items.filter((item) => item.reason === 'new').length, 9);
+  assert.ok(plan.items.every((item) => item.direction === 'de-es'));
+  assert.equal(new Set(plan.items.map((item) => item.wordId)).size, 12);
+  assert.ok(plan.items.some((item) => item.reason === 'new'));
+  assert.ok(plan.items.some((item) => item.reason === 'due'));
+});
+
+test('keine neuen Wörter und keine Fälligkeiten ergibt eine leere Einheit', () => {
+  const plan = buildSession({
+    words,
+    reviews: {},
+    settings: settings({ newWordsPerDay: 0 }),
+    today: TODAY,
+  });
+  assert.equal(plan.items.length, 0);
+  assert.equal(plan.meta.dueAvailable, 0);
+  assert.equal(plan.meta.newAllowance, 0);
+  assert.equal(plan.items.length, 0);
+});
+
+test('Richtung bestehender fälliger Karten folgt dem Übungsstand', () => {
+  const id = 'w01';
+  const reviews = {
+    [id]: makeReview(id, {
+      directions: {
+        'es-de': { seen: 2, correct: 2 },
+        'de-es': { seen: 2, correct: 0 },
+      },
+    }),
+  };
+  const plan = buildSession({
+    words,
+    reviews,
+    settings: settings({ newWordsPerDay: 0 }),
+    today: TODAY,
+  });
+  assert.equal(plan.items.length, 1);
+  assert.equal(plan.items[0].direction, 'de-es');
+  assert.equal(plan.items[0].overdueDays, 0);
+});
+
+test('requeueAfterMiss fügt die Karte unverändert später wieder ein', () => {
+  const queue = [
+    { wordId: 'a', retryCount: 0 },
+    { wordId: 'b', retryCount: 0 },
+    { wordId: 'c', retryCount: 0 },
+    { wordId: 'd', retryCount: 0 },
+    { wordId: 'e', retryCount: 0 },
+  ];
+  const snapshot = JSON.stringify(queue);
+  const next = requeueAfterMiss(queue, 1, queue[1], { gap: 2 });
+  assert.equal(JSON.stringify(queue), snapshot, 'Original bleibt unverändert');
+  assert.deepEqual(next.map((item) => item.wordId), ['a', 'b', 'c', 'd', 'b', 'e']);
+  assert.equal(next[4].retryCount, 1);
+  assert.equal(next[4].isRetry, true);
+  assert.equal(next[1].retryCount, 0, 'Originalkarte wird nicht mutiert');
+  const atEnd = requeueAfterMiss(queue, 1, queue[1], { gap: 99 });
+  assert.deepEqual(atEnd.map((item) => item.wordId), ['a', 'b', 'c', 'd', 'e', 'b']);
+});
+
+const optionWords = [
+  { id: 'o1', es: 'casa', de: 'Haus', topic: 'Wohnen' },
+  { id: 'o2', es: 'mesa', de: 'Tisch', topic: 'Wohnen' },
+  { id: 'o3', es: 'silla', de: 'Stuhl', topic: 'Wohnen' },
+  { id: 'o4', es: 'ventana', de: 'Fenster', topic: 'Wohnen' },
+  { id: 'o5', es: 'perro', de: 'Hund', topic: 'Tiere' },
+  { id: 'o6', es: 'gato', de: 'Katze', topic: 'Tiere' },
+  { id: 'o7', es: 'tarde', de: 'Nachmittag', topic: 'Zeit' },
+  { id: 'o8', es: 'tarde', de: 'spät', topic: 'Zeit' },
+  { id: 'o9', es: 'ser', de: 'sein', topic: 'Verben' },
+  { id: 'o10', es: 'estar', de: 'sein/sich befinden', topic: 'Verben' },
+  { id: 'o11', es: 'comer', de: 'essen', topic: 'Verben' },
+  { id: 'o12', es: 'beber', de: 'trinken', topic: 'Verben' },
+];
+
+test('Multiple Choice: vier eindeutige Optionen, sinnvolle Ablenker', () => {
+  const options = buildOptions({
+    word: optionWords[0],
+    direction: 'es-de',
+    words: optionWords,
+    random: () => 0.1,
+  });
+  assert.equal(options.length, 4);
+  assert.equal(options.filter((option) => option.isCorrect).length, 1);
+  assert.equal(options.find((option) => option.isCorrect).text, 'Haus');
+  assert.equal(new Set(options.map((option) => option.text)).size, 4);
+  const wrongTopics = options.filter((option) => !option.isCorrect && ['Tisch', 'Stuhl', 'Fenster'].includes(option.text));
+  assert.equal(wrongTopics.length, 2, 'zwei Ablenker aus demselben Thema');
+  assert.ok(options.every((option) => typeof option.text === 'string' && option.text.length > 0));
+});
+
+test('Multiple Choice schließt gültige Alternativübersetzungen als Ablenker aus', () => {
+  const esDe = buildOptions({ word: optionWords[6], direction: 'es-de', words: optionWords, random: () => 0.2 });
+  assert.equal(esDe.find((option) => option.isCorrect).text, 'Nachmittag');
+  assert.ok(!esDe.some((option) => option.text === 'spät'), 'spät ist ebenfalls richtig → kein Ablenker');
+  const acceptedDe = getAcceptedAnswers(optionWords[6], 'es-de', optionWords);
+  assert.ok(acceptedDe.includes('spät'));
+
+  const deEs = buildOptions({ word: optionWords[8], direction: 'de-es', words: optionWords, random: () => 0.2 });
+  assert.equal(deEs.find((option) => option.isCorrect).text, 'ser');
+  assert.ok(!deEs.some((option) => option.text === 'estar'), 'estar ist ebenfalls richtig → kein Ablenker');
+  assert.equal(deEs.length, 4);
+  assert.equal(new Set(deEs.map((option) => option.text)).size, 4);
+});
+
+test('Multiple Choice verkraftet sehr kleine Decks und liefert nur gültige Optionen', () => {
+  const tiny = [optionWords[0]];
+  const options = buildOptions({ word: tiny[0], direction: 'es-de', words: tiny, random: () => 0.5 });
+  assert.equal(options.length, 1);
+  assert.equal(options[0].text, 'Haus');
+  assert.equal(options[0].isCorrect, true);
+
+  const two = [optionWords[0], optionWords[1]];
+  const twoOptions = buildOptions({ word: two[0], direction: 'es-de', words: two });
+  assert.equal(twoOptions.length, 2);
+  assert.equal(twoOptions.filter((option) => option.isCorrect).length, 1);
+});
+
+test('buildOptions mutiert weder Wörter noch Einstellungen', () => {
+  const before = JSON.stringify(optionWords);
+  const cfg = settings({ answerMode: 'mixed', direction: 'mixed' });
+  const cfgBefore = JSON.stringify(cfg);
+  buildOptions({ word: optionWords[2], direction: 'de-es', words: optionWords });
+  buildSession({ words: optionWords, reviews: {}, settings: cfg, today: TODAY });
+  assert.equal(JSON.stringify(optionWords), before);
+  assert.equal(JSON.stringify(cfg), cfgBefore);
+});

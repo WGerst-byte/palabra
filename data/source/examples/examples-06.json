@@ -1,0 +1,774 @@
+{
+  "w1269": {
+    "exampleEs": "El tiempo estuvo muy malo durante todo el viaje.",
+    "exampleDe": "Das Wetter war während der ganzen Reise sehr schlecht."
+  },
+  "w1270": {
+    "exampleEs": "Mi hermana vive en una casa muy grande.",
+    "exampleDe": "Meine Schwester wohnt in einem sehr großen Haus."
+  },
+  "w1271": {
+    "exampleEs": "Compré una mesa pequeña para el balcón.",
+    "exampleDe": "Ich kaufte einen kleinen Tisch für den Balkon."
+  },
+  "w1272": {
+    "exampleEs": "El edificio alto tiene veinte pisos.",
+    "exampleDe": "Das hohe Gebäude hat zwanzig Stockwerke."
+  },
+  "w1273": {
+    "exampleEs": "La silla baja es perfecta para los niños.",
+    "exampleDe": "Der niedrige Stuhl ist perfekt für die Kinder."
+  },
+  "w1274": {
+    "exampleEs": "Ella tiene el pelo largo y negro.",
+    "exampleDe": "Sie hat langes schwarzes Haar."
+  },
+  "w1275": {
+    "exampleEs": "El camino corto pasa por el bosque.",
+    "exampleDe": "Der kurze Weg führt durch den Wald."
+  },
+  "w1276": {
+    "exampleEs": "El río es muy ancho en esta zona.",
+    "exampleDe": "Der Fluss ist in dieser Gegend sehr breit."
+  },
+  "w1277": {
+    "exampleEs": "La calle estrecha está cerrada al tráfico.",
+    "exampleDe": "Die enge Straße ist für den Verkehr gesperrt."
+  },
+  "w1278": {
+    "exampleEs": "Necesito un abrigo grueso para el invierno.",
+    "exampleDe": "Ich brauche einen dicken Mantel für den Winter."
+  },
+  "w1279": {
+    "exampleEs": "El libro es delgado y cabe en el bolso.",
+    "exampleDe": "Das Buch ist dünn und passt in die Tasche."
+  },
+  "w1280": {
+    "exampleEs": "El gato gordo duerme junto a la ventana.",
+    "exampleDe": "Die dicke Katze schläft neben dem Fenster."
+  },
+  "w1281": {
+    "exampleEs": "El perro flaco necesita comida y cuidados.",
+    "exampleDe": "Der magere Hund braucht Futter und Pflege."
+  },
+  "w1282": {
+    "exampleEs": "El tren rápido llega a Madrid en dos horas.",
+    "exampleDe": "Der schnelle Zug kommt in zwei Stunden in Madrid an."
+  },
+  "w1283": {
+    "exampleEs": "El ordenador lento tarda mucho en arrancar.",
+    "exampleDe": "Der langsame Computer braucht lange zum Hochfahren."
+  },
+  "w1284": {
+    "exampleEs": "Mi vecina joven estudia medicina en la universidad.",
+    "exampleDe": "Meine junge Nachbarin studiert Medizin an der Universität."
+  },
+  "w1285": {
+    "exampleEs": "Mi abuelo guarda un reloj antiguo en un cajón.",
+    "exampleDe": "Mein Großvater bewahrt eine alte Uhr in einer Schublade auf."
+  },
+  "w1286": {
+    "exampleEs": "Tienen una casa bonita con un jardín lleno de flores.",
+    "exampleDe": "Sie haben ein hübsches Haus mit einem Garten voller Blumen."
+  },
+  "w1287": {
+    "exampleEs": "El edificio feo está junto a la estación.",
+    "exampleDe": "Das hässliche Gebäude steht neben dem Bahnhof."
+  },
+  "w1288": {
+    "exampleEs": "El camarero guapo tiene una sonrisa amable.",
+    "exampleDe": "Der gutaussehende Kellner hat ein freundliches Lächeln."
+  },
+  "w1289": {
+    "exampleEs": "La mujer guapa trabaja en la biblioteca.",
+    "exampleDe": "Die gutaussehende Frau arbeitet in der Bibliothek."
+  },
+  "w1290": {
+    "exampleEs": "El cachorro lindo juega con una pelota.",
+    "exampleDe": "Der niedliche Welpe spielt mit einem Ball."
+  },
+  "w1291": {
+    "exampleEs": "Mi jefe simpático siempre nos ayuda.",
+    "exampleDe": "Mein sympathischer Chef hilft uns immer."
+  },
+  "w1292": {
+    "exampleEs": "El vecino antipático nunca saluda en la escalera.",
+    "exampleDe": "Der unsympathische Nachbar grüßt im Treppenhaus nie."
+  },
+  "w1293": {
+    "exampleEs": "La recepcionista amable nos ayudó con las maletas.",
+    "exampleDe": "Die freundliche Rezeptionistin half uns mit den Koffern."
+  },
+  "w1294": {
+    "exampleEs": "El hombre cruel maltrata a los animales.",
+    "exampleDe": "Der grausame Mann misshandelt Tiere."
+  },
+  "w1295": {
+    "exampleEs": "Mi tío generoso paga la cena de todos.",
+    "exampleDe": "Mein großzügiger Onkel bezahlt das Abendessen für alle."
+  },
+  "w1296": {
+    "exampleEs": "No seas egoísta y comparte el postre.",
+    "exampleDe": "Sei nicht egoistisch und teile den Nachtisch."
+  },
+  "w1297": {
+    "exampleEs": "Un testigo honesto siempre dice la verdad.",
+    "exampleDe": "Ein ehrlicher Zeuge sagt immer die Wahrheit."
+  },
+  "w1298": {
+    "exampleEs": "El testigo mentiroso cambió su versión varias veces.",
+    "exampleDe": "Der verlogene Zeuge änderte seine Aussage mehrmals."
+  },
+  "w1299": {
+    "exampleEs": "El bombero valiente entró en la casa en llamas.",
+    "exampleDe": "Der mutige Feuerwehrmann betrat das brennende Haus."
+  },
+  "w1300": {
+    "exampleEs": "El ladrón cobarde huyó sin mirar atrás.",
+    "exampleDe": "Der feige Dieb floh, ohne zurückzublicken."
+  },
+  "w1301": {
+    "exampleEs": "El barrio tranquilo tiene pocos coches por la noche.",
+    "exampleDe": "Das ruhige Viertel hat nachts nur wenige Autos."
+  },
+  "w1302": {
+    "exampleEs": "El niño nervioso no deja de mover los pies.",
+    "exampleDe": "Der nervöse Junge hört nicht auf, mit den Füßen zu wippen."
+  },
+  "w1303": {
+    "exampleEs": "Los niños felices juegan en el parque.",
+    "exampleDe": "Die glücklichen Kinder spielen im Park."
+  },
+  "w1304": {
+    "exampleEs": "Ella está triste porque su perro está enfermo.",
+    "exampleDe": "Sie ist traurig, weil ihr Hund krank ist."
+  },
+  "w1305": {
+    "exampleEs": "La música alegre anima toda la fiesta.",
+    "exampleDe": "Die fröhliche Musik bringt Schwung in die ganze Feier."
+  },
+  "w1306": {
+    "exampleEs": "Estoy contento con el resultado de mi examen.",
+    "exampleDe": "Ich bin mit dem Ergebnis meiner Prüfung zufrieden."
+  },
+  "w1307": {
+    "exampleEs": "El cliente enfadado habló muy alto con la dependienta.",
+    "exampleDe": "Der wütende Kunde sprach sehr laut mit der Verkäuferin."
+  },
+  "w1308": {
+    "exampleEs": "Mi madre está enojada porque llegué tarde.",
+    "exampleDe": "Meine Mutter ist verärgert, weil ich zu spät kam."
+  },
+  "w1309": {
+    "exampleEs": "Estoy sorprendido porque no esperaba ese regalo.",
+    "exampleDe": "Ich bin überrascht, weil ich dieses Geschenk nicht erwartet habe."
+  },
+  "w1310": {
+    "exampleEs": "El perro asustado se escondió debajo de la cama.",
+    "exampleDe": "Der verängstigte Hund versteckte sich unter dem Bett."
+  },
+  "w1311": {
+    "exampleEs": "Los excursionistas hambrientos buscaban un restaurante abierto.",
+    "exampleDe": "Die hungrigen Wanderer suchten ein offenes Restaurant."
+  },
+  "w1312": {
+    "exampleEs": "El corredor sediento bebió dos botellas de agua.",
+    "exampleDe": "Der durstige Läufer trank zwei Flaschen Wasser."
+  },
+  "w1313": {
+    "exampleEs": "Mi hermano ordenado coloca cada libro en su estante.",
+    "exampleDe": "Mein ordentlicher Bruder stellt jedes Buch in sein Regal."
+  },
+  "w1314": {
+    "exampleEs": "El cuarto desordenado está lleno de ropa tirada.",
+    "exampleDe": "Das unordentliche Zimmer ist voller herumliegender Kleidung."
+  },
+  "w1315": {
+    "exampleEs": "Este ejercicio de gramática es fácil para nosotros.",
+    "exampleDe": "Diese Grammatikübung ist für uns einfach."
+  },
+  "w1316": {
+    "exampleEs": "Aprender a nadar fue difícil al principio.",
+    "exampleDe": "Schwimmen zu lernen war am Anfang schwierig."
+  },
+  "w1317": {
+    "exampleEs": "El agua clara del río deja ver las piedras.",
+    "exampleDe": "Das klare Wasser des Flusses lässt die Steine erkennen."
+  },
+  "w1318": {
+    "exampleEs": "El cristal opaco no deja ver el interior.",
+    "exampleDe": "Durch das matte Glas kann man das Innere nicht sehen."
+  },
+  "w1319": {
+    "exampleEs": "El café está demasiado caliente para beberlo ahora.",
+    "exampleDe": "Der Kaffee ist zu heiß, um ihn jetzt zu trinken."
+  },
+  "w1320": {
+    "exampleEs": "El agua fría del pozo es muy refrescante.",
+    "exampleDe": "Das kalte Wasser aus dem Brunnen ist sehr erfrischend."
+  },
+  "w1321": {
+    "exampleEs": "El clima templado de la isla atrae a los turistas.",
+    "exampleDe": "Das milde Klima der Insel zieht Touristen an."
+  },
+  "w1322": {
+    "exampleEs": "La toalla sigue húmeda después de dos horas.",
+    "exampleDe": "Das Handtuch ist nach zwei Stunden noch feucht."
+  },
+  "w1323": {
+    "exampleEs": "El suelo seco cruje bajo nuestras botas.",
+    "exampleDe": "Der trockene Boden knirscht unter unseren Stiefeln."
+  },
+  "w1324": {
+    "exampleEs": "El suelo está mojado porque acaba de llover.",
+    "exampleDe": "Der Boden ist nass, weil es gerade geregnet hat."
+  },
+  "w1325": {
+    "exampleEs": "Noviembre fue un mes muy lluvioso en Galicia.",
+    "exampleDe": "Der November war in Galicien ein sehr regnerischer Monat."
+  },
+  "w1326": {
+    "exampleEs": "Pasamos la tarde en una terraza soleada.",
+    "exampleDe": "Wir verbrachten den Nachmittag auf einer sonnigen Terrasse."
+  },
+  "w1327": {
+    "exampleEs": "El cielo está nublado y quizá llueva esta tarde.",
+    "exampleDe": "Der Himmel ist bewölkt und vielleicht regnet es heute Nachmittag."
+  },
+  "w1328": {
+    "exampleEs": "La costa ventosa es ideal para hacer surf.",
+    "exampleDe": "Die windige Küste ist ideal zum Surfen."
+  },
+  "w1329": {
+    "exampleEs": "El tiempo tormentoso nos obligó a quedarnos en casa.",
+    "exampleDe": "Das stürmische Wetter zwang uns, zu Hause zu bleiben."
+  },
+  "w1330": {
+    "exampleEs": "Este restaurante es caro, pero la comida es excelente.",
+    "exampleDe": "Dieses Restaurant ist teuer, aber das Essen ist ausgezeichnet."
+  },
+  "w1331": {
+    "exampleEs": "Encontré un hostal barato cerca de la estación.",
+    "exampleDe": "Ich fand eine billige Herberge in der Nähe des Bahnhofs."
+  },
+  "w1332": {
+    "exampleEs": "La entrada al museo es gratis los domingos.",
+    "exampleDe": "Der Eintritt ins Museum ist sonntags kostenlos."
+  },
+  "w1333": {
+    "exampleEs": "El autobús venía lleno y no pude subir.",
+    "exampleDe": "Der Bus war voll und ich konnte nicht einsteigen."
+  },
+  "w1334": {
+    "exampleEs": "La botella está vacía, así que pedimos otra.",
+    "exampleDe": "Die Flasche ist leer, also bestellen wir noch eine."
+  },
+  "w1335": {
+    "exampleEs": "La farmacia está abierta hasta las diez.",
+    "exampleDe": "Die Apotheke ist bis zehn Uhr geöffnet."
+  },
+  "w1336": {
+    "exampleEs": "Los lunes el museo permanece cerrado.",
+    "exampleDe": "Montags bleibt das Museum geschlossen."
+  },
+  "w1337": {
+    "exampleEs": "Mi casa está muy cerca de la playa.",
+    "exampleDe": "Mein Haus ist sehr nah am Strand."
+  },
+  "w1338": {
+    "exampleEs": "La estación está lejos, así que tomaremos un taxi.",
+    "exampleDe": "Der Bahnhof ist weit weg, also nehmen wir ein Taxi."
+  },
+  "w1339": {
+    "exampleEs": "Vivimos en un pueblo cercano a la capital.",
+    "exampleDe": "Wir wohnen in einem Ort nahe der Hauptstadt."
+  },
+  "w1340": {
+    "exampleEs": "Visitó países lejanos durante su juventud.",
+    "exampleDe": "In seiner Jugend besuchte er ferne Länder."
+  },
+  "w1341": {
+    "exampleEs": "El regalo está dentro de la caja azul.",
+    "exampleDe": "Das Geschenk ist in der blauen Kiste."
+  },
+  "w1342": {
+    "exampleEs": "Los niños juegan fuera mientras cocinamos.",
+    "exampleDe": "Die Kinder spielen draußen, während wir kochen."
+  },
+  "w1343": {
+    "exampleEs": "El libro está arriba, en el último estante.",
+    "exampleDe": "Das Buch ist oben, im obersten Regal."
+  },
+  "w1344": {
+    "exampleEs": "Las llaves están abajo, en la entrada.",
+    "exampleDe": "Die Schlüssel sind unten, im Eingangsbereich."
+  },
+  "w1345": {
+    "exampleEs": "El coche azul está delante de la casa.",
+    "exampleDe": "Das blaue Auto steht vor dem Haus."
+  },
+  "w1346": {
+    "exampleEs": "El jardín está detrás del edificio antiguo.",
+    "exampleDe": "Der Garten liegt hinter dem alten Gebäude."
+  },
+  "w1347": {
+    "exampleEs": "Mi hermano escribe con la mano izquierda porque es zurdo.",
+    "exampleDe": "Mein Bruder schreibt mit der linken Hand, weil er Linkshänder ist."
+  },
+  "w1348": {
+    "exampleEs": "El bolsillo derecho de mi pantalón está roto.",
+    "exampleDe": "Die rechte Hosentasche ist eingerissen."
+  },
+  "w1349": {
+    "exampleEs": "Vivimos en un barrio central y bien comunicado.",
+    "exampleDe": "Wir wohnen in einem zentralen Viertel mit guter Anbindung."
+  },
+  "w1350": {
+    "exampleEs": "La puerta lateral solo se usa en caso de emergencia.",
+    "exampleDe": "Die Seitentür wird nur im Notfall benutzt."
+  },
+  "w1351": {
+    "exampleEs": "El dolor interior no se ve desde fuera.",
+    "exampleDe": "Der innere Schmerz ist von außen nicht sichtbar."
+  },
+  "w1352": {
+    "exampleEs": "La parte exterior de la maleta está llena de pegatinas.",
+    "exampleDe": "Die Außenseite des Koffers ist voller Aufkleber."
+  },
+  "w1353": {
+    "exampleEs": "El transporte público funciona hasta medianoche.",
+    "exampleDe": "Der öffentliche Verkehr fährt bis Mitternacht."
+  },
+  "w1354": {
+    "exampleEs": "La fiesta fue privada y solo asistieron amigos.",
+    "exampleDe": "Die Feier war privat, und es kamen nur Freunde."
+  },
+  "w1355": {
+    "exampleEs": "Cada estudiante debe traer su propio diccionario.",
+    "exampleDe": "Jeder Student muss sein eigenes Wörterbuch mitbringen."
+  },
+  "w1356": {
+    "exampleEs": "No toques las cosas ajenas sin pedir permiso.",
+    "exampleDe": "Fass fremde Sachen nicht ohne Erlaubnis an."
+  },
+  "w1357": {
+    "exampleEs": "Cada persona es diferente y merece respeto.",
+    "exampleDe": "Jeder Mensch ist anders und verdient Respekt."
+  },
+  "w1358": {
+    "exampleEs": "Los dos gemelos llevan camisetas iguales.",
+    "exampleDe": "Die beiden Zwillinge tragen gleiche T-Shirts."
+  },
+  "w1359": {
+    "exampleEs": "Tu chaqueta es parecida a la mía.",
+    "exampleDe": "Deine Jacke ist meiner ähnlich."
+  },
+  "w1360": {
+    "exampleEs": "Los dos hoteles ofrecen servicios muy distintos.",
+    "exampleDe": "Die beiden Hotels bieten sehr unterschiedliche Services."
+  },
+  "w1361": {
+    "exampleEs": "Es la única alumna que aprobó el examen.",
+    "exampleDe": "Sie ist die einzige Schülerin, die die Prüfung bestanden hat."
+  },
+  "w1362": {
+    "exampleEs": "Trabajé todo el día en la biblioteca.",
+    "exampleDe": "Ich arbeitete den ganzen Tag in der Bibliothek."
+  },
+  "w1363": {
+    "exampleEs": "Tenemos suficiente comida para tres días.",
+    "exampleDe": "Wir haben ausreichend Essen für drei Tage."
+  },
+  "w1364": {
+    "exampleEs": "Es necesario reservar mesa antes del viernes.",
+    "exampleDe": "Es ist notwendig, den Tisch vor Freitag zu reservieren."
+  },
+  "w1365": {
+    "exampleEs": "Es importante revisar el texto antes de enviarlo.",
+    "exampleDe": "Es ist wichtig, den Text vor dem Absenden zu prüfen."
+  },
+  "w1366": {
+    "exampleEs": "El documental sobre el mar es muy interesante.",
+    "exampleDe": "Die Dokumentation über das Meer ist sehr interessant."
+  },
+  "w1367": {
+    "exampleEs": "La conferencia fue aburrida y duró demasiado.",
+    "exampleDe": "Der Vortrag war langweilig und dauerte zu lange."
+  },
+  "w1368": {
+    "exampleEs": "El espectáculo fue divertido y reímos mucho.",
+    "exampleDe": "Die Show war lustig und wir lachten viel."
+  },
+  "w1369": {
+    "exampleEs": "Mi compañero gracioso imita a los profesores.",
+    "exampleDe": "Mein witziger Mitschüler imitiert die Lehrer."
+  },
+  "w1370": {
+    "exampleEs": "El médico se puso serio al ver los resultados.",
+    "exampleDe": "Der Arzt wurde ernst, als er die Ergebnisse sah."
+  },
+  "w1371": {
+    "exampleEs": "La invitación formal exige responder antes del lunes.",
+    "exampleDe": "Die formelle Einladung erfordert eine Antwort bis Montag."
+  },
+  "w1372": {
+    "exampleEs": "El niño educado da las gracias en la tienda.",
+    "exampleDe": "Der höfliche Junge bedankt sich im Laden."
+  },
+  "w1373": {
+    "exampleEs": "El camarero maleducado ignoró nuestra mesa.",
+    "exampleDe": "Der unhöfliche Kellner ignorierte unseren Tisch."
+  },
+  "w1374": {
+    "exampleEs": "El profesor paciente explica el ejercicio otra vez.",
+    "exampleDe": "Der geduldige Lehrer erklärt die Übung noch einmal."
+  },
+  "w1375": {
+    "exampleEs": "Los pasajeros impacientes miran el reloj del andén.",
+    "exampleDe": "Die ungeduldigen Fahrgäste schauen auf die Uhr am Bahnsteig."
+  },
+  "w1376": {
+    "exampleEs": "La estudiante trabajadora repasa sus apuntes cada noche.",
+    "exampleDe": "Die fleißige Studentin wiederholt ihre Notizen jede Nacht."
+  },
+  "w1377": {
+    "exampleEs": "El estudiante perezoso deja todo para mañana.",
+    "exampleDe": "Der faule Student schiebt alles auf morgen."
+  },
+  "w1378": {
+    "exampleEs": "La niña inteligente resuelve el acertijo enseguida.",
+    "exampleDe": "Das intelligente Mädchen löst das Rätsel sofort."
+  },
+  "w1379": {
+    "exampleEs": "Fue tonto confiar en sus promesas.",
+    "exampleDe": "Es war dumm, seinen Versprechen zu vertrauen."
+  },
+  "w1380": {
+    "exampleEs": "El niño listo encontró la solución más corta.",
+    "exampleDe": "Der kluge Junge fand die kürzeste Lösung."
+  },
+  "w1381": {
+    "exampleEs": "La costurera hábil hace vestidos en una tarde.",
+    "exampleDe": "Die geschickte Schneiderin näht Kleider in einem Nachmittag."
+  },
+  "w1382": {
+    "exampleEs": "El chico torpe derramó el café sobre la mesa.",
+    "exampleDe": "Der ungeschickte Junge verschüttete den Kaffee auf dem Tisch."
+  },
+  "w1383": {
+    "exampleEs": "La diseñadora creativa dibuja carteles con formas nuevas.",
+    "exampleDe": "Die kreative Designerin entwirft Plakate mit neuen Formen."
+  },
+  "w1384": {
+    "exampleEs": "Esta mochila práctica tiene muchos bolsillos.",
+    "exampleDe": "Dieser praktische Rucksack hat viele Taschen."
+  },
+  "w1385": {
+    "exampleEs": "El curso teórico precede a las clases prácticas.",
+    "exampleDe": "Der theoretische Kurs kommt vor den praktischen Stunden."
+  },
+  "w1386": {
+    "exampleEs": "El documental muestra la vida real de los pescadores.",
+    "exampleDe": "Die Dokumentation zeigt das wirkliche Leben der Fischer."
+  },
+  "w1387": {
+    "exampleEs": "El billete falso fue descubierto en el banco.",
+    "exampleDe": "Die gefälschte Banknote wurde in der Bank entdeckt."
+  },
+  "w1388": {
+    "exampleEs": "Ese es su nombre verdadero, no un apodo.",
+    "exampleDe": "Das ist sein wahrer Name und kein Spitzname."
+  },
+  "w1389": {
+    "exampleEs": "Es posible cambiar la fecha del vuelo.",
+    "exampleDe": "Es ist möglich, das Flugdatum zu ändern."
+  },
+  "w1390": {
+    "exampleEs": "Es imposible terminar todo el trabajo hoy.",
+    "exampleDe": "Es ist unmöglich, die ganze Arbeit heute zu erledigen."
+  },
+  "w1391": {
+    "exampleEs": "Es probable que llueva durante el partido.",
+    "exampleDe": "Es ist wahrscheinlich, dass es während des Spiels regnet."
+  },
+  "w1392": {
+    "exampleEs": "Es improbable que nieve en esta ciudad costera.",
+    "exampleDe": "Es ist unwahrscheinlich, dass es in dieser Küstenstadt schneit."
+  },
+  "w1393": {
+    "exampleEs": "Estoy seguro de que aprobaré el examen final.",
+    "exampleDe": "Ich bin sicher, dass ich die Abschlussprüfung bestehen werde."
+  },
+  "w1394": {
+    "exampleEs": "Es peligroso nadar en este río.",
+    "exampleDe": "Es ist gefährlich, in diesem Fluss zu schwimmen."
+  },
+  "w1395": {
+    "exampleEs": "El mapa de bolsillo es muy útil en la montaña.",
+    "exampleDe": "Die Taschenkarte ist in den Bergen sehr nützlich."
+  },
+  "w1396": {
+    "exampleEs": "Ese paraguas roto es inútil contra la lluvia.",
+    "exampleDe": "Dieser kaputte Regenschirm ist bei Regen nutzlos."
+  },
+  "w1397": {
+    "exampleEs": "El asiento incómodo no me deja dormir.",
+    "exampleDe": "Der unbequeme Sitz lässt mich nicht schlafen."
+  },
+  "w1398": {
+    "exampleEs": "La mochila ligera no pesa casi nada.",
+    "exampleDe": "Der leichte Rucksack wiegt fast nichts."
+  },
+  "w1399": {
+    "exampleEs": "Esta bolsa es pesada porque está llena de libros.",
+    "exampleDe": "Diese Tasche ist schwer, weil sie voller Bücher ist."
+  },
+  "w1400": {
+    "exampleEs": "El pan está duro después de dos días.",
+    "exampleDe": "Das Brot ist nach zwei Tagen hart."
+  },
+  "w1401": {
+    "exampleEs": "El colchón blando me da dolor de espalda.",
+    "exampleDe": "Die weiche Matratze verursacht mir Rückenschmerzen."
+  },
+  "w1402": {
+    "exampleEs": "La brisa suave entra por la ventana abierta.",
+    "exampleDe": "Die sanfte Brise kommt durch das offene Fenster."
+  },
+  "w1403": {
+    "exampleEs": "El jersey áspero pica al contacto con la piel.",
+    "exampleDe": "Der raue Pullover kratzt auf der Haut."
+  },
+  "w1404": {
+    "exampleEs": "La superficie lisa del mármol brilla al sol.",
+    "exampleDe": "Die glatte Marmoroberfläche glänzt in der Sonne."
+  },
+  "w1405": {
+    "exampleEs": "La corteza rugosa del árbol atrapa la lluvia.",
+    "exampleDe": "Die raue Rinde des Baumes fängt den Regen auf."
+  },
+  "w1406": {
+    "exampleEs": "La mesa redonda del salón es de madera.",
+    "exampleDe": "Der runde Tisch im Wohnzimmer ist aus Holz."
+  },
+  "w1407": {
+    "exampleEs": "La ventana cuadrada da mucha luz a la cocina.",
+    "exampleDe": "Das quadratische Fenster lässt viel Licht in die Küche."
+  },
+  "w1408": {
+    "exampleEs": "El tejado triangular se ve desde toda la plaza.",
+    "exampleDe": "Das dreieckige Dach sieht man vom ganzen Platz aus."
+  },
+  "w1409": {
+    "exampleEs": "El camino recto llega directamente al pueblo.",
+    "exampleDe": "Der gerade Weg führt direkt zum Dorf."
+  },
+  "w1410": {
+    "exampleEs": "El mango curvo encaja bien en la mano.",
+    "exampleDe": "Der gekrümmte Griff passt gut in die Hand."
+  },
+  "w1411": {
+    "exampleEs": "El terreno plano es ideal para cultivar trigo.",
+    "exampleDe": "Das flache Gelände ist ideal für den Weizenanbau."
+  },
+  "w1412": {
+    "exampleEs": "El lago profundo tiene agua muy azul.",
+    "exampleDe": "Der tiefe See hat sehr blaues Wasser."
+  },
+  "w1413": {
+    "exampleEs": "Una persona superficial solo se fija en las apariencias.",
+    "exampleDe": "Eine oberflächliche Person achtet nur auf Äußerlichkeiten."
+  },
+  "w1414": {
+    "exampleEs": "Las lluvias frecuentes llenan el embalse.",
+    "exampleDe": "Die häufigen Regenfälle füllen den Stausee."
+  },
+  "w1415": {
+    "exampleEs": "Es raro ver nieve en esta ciudad.",
+    "exampleDe": "Es ist selten, in dieser Stadt Schnee zu sehen."
+  },
+  "w1416": {
+    "exampleEs": "Es común tomar café después de comer.",
+    "exampleDe": "Es ist üblich, nach dem Essen Kaffee zu trinken."
+  },
+  "w1417": {
+    "exampleEs": "Guardo un regalo especial para su cumpleaños.",
+    "exampleDe": "Ich habe ein besonderes Geschenk für ihren Geburtstag aufgehoben."
+  },
+  "w1418": {
+    "exampleEs": "Es normal sentirse cansado después del viaje.",
+    "exampleDe": "Es ist normal, sich nach der Reise müde zu fühlen."
+  },
+  "w1419": {
+    "exampleEs": "Oí un ruido extraño en el sótano.",
+    "exampleDe": "Ich hörte ein seltsames Geräusch im Keller."
+  },
+  "w1420": {
+    "exampleEs": "El parque nacional protege muchas especies de aves.",
+    "exampleDe": "Der Nationalpark schützt viele Vogelarten."
+  },
+  "w1421": {
+    "exampleEs": "El festival internacional reúne artistas de diez países.",
+    "exampleDe": "Das internationale Festival vereint Künstler aus zehn Ländern."
+  },
+  "w1422": {
+    "exampleEs": "Compré miel local en el mercado de la aldea.",
+    "exampleDe": "Ich kaufte lokalen Honig auf dem Dorfmarkt."
+  },
+  "w1423": {
+    "exampleEs": "El calentamiento global afecta a todos los continentes.",
+    "exampleDe": "Die globale Erwärmung betrifft alle Kontinente."
+  },
+  "w1424": {
+    "exampleEs": "La vida rural es más tranquila que la urbana.",
+    "exampleDe": "Das ländliche Leben ist ruhiger als das städtische."
+  },
+  "w1425": {
+    "exampleEs": "El ruido urbano no me deja dormir.",
+    "exampleDe": "Der städtische Lärm lässt mich nicht schlafen."
+  },
+  "w1426": {
+    "exampleEs": "El clima marítimo suaviza las temperaturas del litoral.",
+    "exampleDe": "Das maritime Klima mildert die Temperaturen an der Küste."
+  },
+  "w1427": {
+    "exampleEs": "La superficie terrestre está cubierta en gran parte por agua.",
+    "exampleDe": "Die Erdoberfläche ist größtenteils mit Wasser bedeckt."
+  },
+  "w1428": {
+    "exampleEs": "El vestido aéreo es perfecto para los días de calor.",
+    "exampleDe": "Das luftige Kleid ist perfekt für warme Tage."
+  },
+  "w1429": {
+    "exampleEs": "El cuerpo humano necesita agua para funcionar.",
+    "exampleDe": "Der menschliche Körper braucht Wasser zum Funktionieren."
+  },
+  "w1430": {
+    "exampleEs": "El instinto animal lo ayudó a sobrevivir en el bosque.",
+    "exampleDe": "Der tierische Instinkt half ihm, im Wald zu überleben."
+  },
+  "w1431": {
+    "exampleEs": "El aceite vegetal se usa para freír patatas.",
+    "exampleDe": "Pflanzliches Öl wird zum Braten von Kartoffeln verwendet."
+  },
+  "w1432": {
+    "exampleEs": "El paisaje natural de la isla atrae a muchos visitantes.",
+    "exampleDe": "Die natürliche Landschaft der Insel zieht viele Besucher an."
+  },
+  "w1433": {
+    "exampleEs": "Las flores artificiales no necesitan agua ni luz.",
+    "exampleDe": "Künstliche Blumen brauchen weder Wasser noch Licht."
+  },
+  "w1434": {
+    "exampleEs": "Este detergente ecológico no daña los ríos.",
+    "exampleDe": "Dieses ökologische Waschmittel schadet den Flüssen nicht."
+  },
+  "w1435": {
+    "exampleEs": "Usamos bolsas de tela como alternativa sostenible al plástico.",
+    "exampleDe": "Wir verwenden Stofftaschen als nachhaltige Alternative zu Plastik."
+  },
+  "w1436": {
+    "exampleEs": "El país atraviesa una grave crisis económica.",
+    "exampleDe": "Das Land durchlebt eine schwere wirtschaftliche Krise."
+  },
+  "w1437": {
+    "exampleEs": "La pobreza es un problema social que afecta a millones.",
+    "exampleDe": "Armut ist ein soziales Problem, das Millionen betrifft."
+  },
+  "w1438": {
+    "exampleEs": "El festival cultural reúne música, danza y teatro.",
+    "exampleDe": "Das Kulturfestival vereint Musik, Tanz und Theater."
+  },
+  "w1439": {
+    "exampleEs": "El debate político se centró en la educación.",
+    "exampleDe": "Die politische Debatte konzentrierte sich auf die Bildung."
+  },
+  "w1440": {
+    "exampleEs": "La familia religiosa asiste a misa todos los domingos.",
+    "exampleDe": "Die religiöse Familie geht jeden Sonntag zur Messe."
+  },
+  "w1441": {
+    "exampleEs": "Es legal grabar la conversación si participas en ella.",
+    "exampleDe": "Es ist legal, das Gespräch aufzuzeichnen, wenn man daran beteiligt ist."
+  },
+  "w1442": {
+    "exampleEs": "Es ilegal aparcar delante de la salida de emergencia.",
+    "exampleDe": "Es ist illegal, vor dem Notausgang zu parken."
+  },
+  "w1443": {
+    "exampleEs": "El juez tomó una decisión justa y razonable.",
+    "exampleDe": "Der Richter traf eine gerechte und vernünftige Entscheidung."
+  },
+  "w1444": {
+    "exampleEs": "Es injusto castigar a todo el grupo por un error.",
+    "exampleDe": "Es ist ungerecht, die ganze Gruppe für einen Fehler zu bestrafen."
+  },
+  "w1445": {
+    "exampleEs": "El pájaro escapó y ahora vuela libre.",
+    "exampleDe": "Der Vogel ist entkommen und fliegt jetzt frei."
+  },
+  "w1446": {
+    "exampleEs": "Juan está ocupado con un proyecto nuevo.",
+    "exampleDe": "Juan ist mit einem neuen Projekt beschäftigt."
+  },
+  "w1447": {
+    "exampleEs": "La habitación está disponible a partir del viernes.",
+    "exampleDe": "Das Zimmer ist ab Freitag verfügbar."
+  },
+  "w1448": {
+    "exampleEs": "El profesor está ausente por enfermedad esta semana.",
+    "exampleDe": "Der Lehrer ist diese Woche krankheitsbedingt abwesend."
+  },
+  "w1449": {
+    "exampleEs": "Todos los socios están presentes en la reunión.",
+    "exampleDe": "Alle Mitglieder sind bei der Versammlung anwesend."
+  },
+  "w1450": {
+    "exampleEs": "El anciano sigue vivo y lleno de energía.",
+    "exampleDe": "Der alte Mann ist noch am Leben und voller Energie."
+  },
+  "w1451": {
+    "exampleEs": "El árbol muerto se cayó durante la tormenta.",
+    "exampleDe": "Der tote Baum fiel während des Sturms um."
+  },
+  "w1452": {
+    "exampleEs": "La niña nacida en abril cumple hoy un año.",
+    "exampleDe": "Das im April geborene Mädchen wird heute ein Jahr alt."
+  },
+  "w1453": {
+    "exampleEs": "Mi prima está casada con un músico.",
+    "exampleDe": "Meine Cousine ist mit einem Musiker verheiratet."
+  },
+  "w1454": {
+    "exampleEs": "Mi tío soltero vive solo en el campo.",
+    "exampleDe": "Mein lediger Onkel lebt allein auf dem Land."
+  },
+  "w1455": {
+    "exampleEs": "Mi vecina divorciada se mudó a otra ciudad.",
+    "exampleDe": "Meine geschiedene Nachbarin zog in eine andere Stadt."
+  },
+  "w1456": {
+    "exampleEs": "El abuelo viudo cuida solo de sus nietos.",
+    "exampleDe": "Der verwitwete Großvater kümmert sich allein um seine Enkel."
+  },
+  "w1457": {
+    "exampleEs": "Mi padre está jubilado y viaja siempre que puede.",
+    "exampleDe": "Mein Vater ist im Ruhestand und reist, wann immer er kann."
+  },
+  "w1458": {
+    "exampleEs": "Los hijos adultos ya viven por su cuenta.",
+    "exampleDe": "Die erwachsenen Kinder leben bereits auf eigenen Beinen."
+  },
+  "w1459": {
+    "exampleEs": "Su voz infantil confunde a los clientes por teléfono.",
+    "exampleDe": "Ihre kindliche Stimme verwirrt die Kunden am Telefon."
+  },
+  "w1460": {
+    "exampleEs": "Su ropa juvenil llama la atención en la oficina.",
+    "exampleDe": "Seine jugendliche Kleidung fällt im Büro auf."
+  },
+  "w1461": {
+    "exampleEs": "El anciano vecino pasea despacio por el parque.",
+    "exampleDe": "Der alte Nachbar spaziert langsam durch den Park."
+  }
+}

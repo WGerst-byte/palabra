@@ -1,0 +1,1298 @@
+[
+  {
+    "id": "w1725",
+    "es": "yo",
+    "de": "ich",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1726",
+    "es": "tú",
+    "de": "du",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1727",
+    "es": "él",
+    "de": "er",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1728",
+    "es": "ella",
+    "de": "sie",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1729",
+    "es": "usted",
+    "de": "Sie",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1730",
+    "es": "nosotros",
+    "de": "wir",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1731",
+    "es": "nosotras",
+    "de": "wir",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1732",
+    "es": "vosotros",
+    "de": "ihr",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1733",
+    "es": "vosotras",
+    "de": "ihr",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1734",
+    "es": "ustedes",
+    "de": "Sie",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1735",
+    "es": "ellos",
+    "de": "sie",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1736",
+    "es": "ellas",
+    "de": "sie",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1737",
+    "es": "me",
+    "de": "mich/mir",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1738",
+    "es": "te",
+    "de": "dich/dir",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1739",
+    "es": "se",
+    "de": "sich",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1740",
+    "es": "nos",
+    "de": "uns",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1741",
+    "es": "os",
+    "de": "euch",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1742",
+    "es": "lo",
+    "de": "ihn/es",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1743",
+    "es": "la",
+    "de": "sie/es",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1744",
+    "es": "los",
+    "de": "sie",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1745",
+    "es": "las",
+    "de": "sie",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1746",
+    "es": "le",
+    "de": "ihm/ihr",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1747",
+    "es": "les",
+    "de": "ihnen",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1748",
+    "es": "mi",
+    "de": "mein",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1749",
+    "es": "mis",
+    "de": "meine",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1750",
+    "es": "tu",
+    "de": "dein",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1751",
+    "es": "tus",
+    "de": "deine",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1752",
+    "es": "su",
+    "de": "sein/ihr/Ihr",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1753",
+    "es": "sus",
+    "de": "seine/ihre/Ihre",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1754",
+    "es": "nuestro",
+    "de": "unser",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1755",
+    "es": "nuestra",
+    "de": "unsere",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1756",
+    "es": "nuestros",
+    "de": "unsere",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1757",
+    "es": "nuestras",
+    "de": "unsere",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1758",
+    "es": "vuestro",
+    "de": "euer",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1759",
+    "es": "vuestra",
+    "de": "eure",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1760",
+    "es": "mío",
+    "de": "mein",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1761",
+    "es": "mía",
+    "de": "meine",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1762",
+    "es": "tuyo",
+    "de": "dein",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1763",
+    "es": "tuya",
+    "de": "deine",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1764",
+    "es": "suyo",
+    "de": "sein/ihr",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1765",
+    "es": "suya",
+    "de": "seine/ihre",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1766",
+    "es": "este",
+    "de": "dieser",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1767",
+    "es": "esta",
+    "de": "diese",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1768",
+    "es": "esto",
+    "de": "dies",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1769",
+    "es": "estos",
+    "de": "diese",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1770",
+    "es": "estas",
+    "de": "diese",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1771",
+    "es": "ese",
+    "de": "jener",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1772",
+    "es": "esa",
+    "de": "jene",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1773",
+    "es": "eso",
+    "de": "das",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1774",
+    "es": "esos",
+    "de": "jene",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1775",
+    "es": "esas",
+    "de": "jene",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1776",
+    "es": "aquel",
+    "de": "jener",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1777",
+    "es": "aquella",
+    "de": "jene",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1778",
+    "es": "aquello",
+    "de": "jenes",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1779",
+    "es": "aquellos",
+    "de": "jene",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1780",
+    "es": "aquellas",
+    "de": "jene",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1781",
+    "es": "que",
+    "de": "dass/der",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1782",
+    "es": "quien",
+    "de": "wer",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1783",
+    "es": "quienes",
+    "de": "die",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1784",
+    "es": "cual",
+    "de": "welcher",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1785",
+    "es": "cuales",
+    "de": "welche",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1786",
+    "es": "cuyo",
+    "de": "dessen",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1787",
+    "es": "cuya",
+    "de": "deren",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1788",
+    "es": "donde",
+    "de": "wo",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1789",
+    "es": "adonde",
+    "de": "wohin",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1790",
+    "es": "cuando",
+    "de": "wenn/als",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1791",
+    "es": "como",
+    "de": "wie",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1792",
+    "es": "cuanto",
+    "de": "wie viel",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1793",
+    "es": "cuanta",
+    "de": "wie viel",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1794",
+    "es": "cuantos",
+    "de": "wie viele",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1795",
+    "es": "cuantas",
+    "de": "wie viele",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1796",
+    "es": "qué",
+    "de": "was",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1797",
+    "es": "quién",
+    "de": "wer",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1798",
+    "es": "cómo",
+    "de": "wie",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1799",
+    "es": "cuándo",
+    "de": "wann",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1800",
+    "es": "dónde",
+    "de": "wo",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1801",
+    "es": "cuánto",
+    "de": "wie viel",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1802",
+    "es": "por qué",
+    "de": "warum",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1803",
+    "es": "porque",
+    "de": "weil",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1804",
+    "es": "para que",
+    "de": "damit",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1805",
+    "es": "aunque",
+    "de": "obwohl",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1806",
+    "es": "si",
+    "de": "wenn",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1807",
+    "es": "no",
+    "de": "nicht",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1808",
+    "es": "pero",
+    "de": "aber",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1809",
+    "es": "sino",
+    "de": "sondern",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1810",
+    "es": "mas",
+    "de": "aber",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1811",
+    "es": "y",
+    "de": "und",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1812",
+    "es": "e",
+    "de": "und",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1813",
+    "es": "o",
+    "de": "oder",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1814",
+    "es": "u",
+    "de": "oder",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1815",
+    "es": "ni",
+    "de": "noch",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1816",
+    "es": "apenas",
+    "de": "kaum",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1817",
+    "es": "en cuanto",
+    "de": "sobald",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1818",
+    "es": "antes de que",
+    "de": "bevor",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1819",
+    "es": "después de que",
+    "de": "nachdem",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1820",
+    "es": "hasta que",
+    "de": "bis",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1821",
+    "es": "desde que",
+    "de": "seit",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1822",
+    "es": "a fin de que",
+    "de": "damit",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1823",
+    "es": "de modo que",
+    "de": "sodass",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1824",
+    "es": "así que",
+    "de": "also",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1825",
+    "es": "por lo tanto",
+    "de": "deshalb",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1826",
+    "es": "sin embargo",
+    "de": "jedoch",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1827",
+    "es": "no obstante",
+    "de": "nichtsdestotrotz",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1828",
+    "es": "encima",
+    "de": "oben/darüber",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1829",
+    "es": "debajo",
+    "de": "unten/darunter",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1830",
+    "es": "al lado",
+    "de": "daneben",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1831",
+    "es": "alrededor",
+    "de": "herum",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1832",
+    "es": "entre",
+    "de": "zwischen",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1833",
+    "es": "sobre",
+    "de": "auf/über",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1834",
+    "es": "bajo",
+    "de": "unter",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1835",
+    "es": "ante",
+    "de": "vor",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1836",
+    "es": "tras",
+    "de": "hinter",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1837",
+    "es": "hacia",
+    "de": "in Richtung",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1838",
+    "es": "hasta",
+    "de": "bis",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1839",
+    "es": "desde",
+    "de": "seit/von",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1840",
+    "es": "mediante",
+    "de": "mittels",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1841",
+    "es": "según",
+    "de": "gemäß",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1842",
+    "es": "sin",
+    "de": "ohne",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1843",
+    "es": "con",
+    "de": "mit",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1844",
+    "es": "contra",
+    "de": "gegen",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1845",
+    "es": "de",
+    "de": "von",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1846",
+    "es": "en",
+    "de": "in",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1847",
+    "es": "para",
+    "de": "für",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1848",
+    "es": "por",
+    "de": "durch/für",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1849",
+    "es": "a",
+    "de": "zu",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1850",
+    "es": "al",
+    "de": "zum",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1851",
+    "es": "del",
+    "de": "des/von dem",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1852",
+    "es": "el",
+    "de": "der",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1853",
+    "es": "la",
+    "de": "die",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1854",
+    "es": "los",
+    "de": "die",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1855",
+    "es": "las",
+    "de": "die",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1856",
+    "es": "un",
+    "de": "ein",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1857",
+    "es": "una",
+    "de": "eine",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1858",
+    "es": "unos",
+    "de": "einige",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1859",
+    "es": "unas",
+    "de": "einige",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1860",
+    "es": "alguno",
+    "de": "irgendein",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1861",
+    "es": "alguna",
+    "de": "irgendeine",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1862",
+    "es": "ninguna",
+    "de": "keine",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1863",
+    "es": "toda",
+    "de": "ganze",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1864",
+    "es": "todos",
+    "de": "alle",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1865",
+    "es": "todas",
+    "de": "alle",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1866",
+    "es": "mucha",
+    "de": "viel",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1867",
+    "es": "muchos",
+    "de": "viele",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1868",
+    "es": "muchas",
+    "de": "viele",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1869",
+    "es": "poca",
+    "de": "wenig",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1870",
+    "es": "pocos",
+    "de": "wenige",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1871",
+    "es": "pocas",
+    "de": "wenige",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1872",
+    "es": "demasiada",
+    "de": "zu viel",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1873",
+    "es": "varias",
+    "de": "mehrere",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1874",
+    "es": "otra",
+    "de": "andere",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1875",
+    "es": "otros",
+    "de": "andere",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1876",
+    "es": "otras",
+    "de": "andere",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1877",
+    "es": "misma",
+    "de": "dieselbe",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1878",
+    "es": "ambas",
+    "de": "beide",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1879",
+    "es": "cualquiera",
+    "de": "irgendeiner",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1880",
+    "es": "quienquiera",
+    "de": "wer auch immer",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1881",
+    "es": "dondequiera",
+    "de": "wo auch immer",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1882",
+    "es": "comoquiera",
+    "de": "wie auch immer",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1883",
+    "es": "cuandoquiera",
+    "de": "wann auch immer",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1884",
+    "es": "pues",
+    "de": "nun",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1885",
+    "es": "entonces",
+    "de": "dann",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1886",
+    "es": "luego",
+    "de": "später",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1887",
+    "es": "ahora",
+    "de": "jetzt",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1888",
+    "es": "pasado mañana",
+    "de": "übermorgen",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1889",
+    "es": "anteayer",
+    "de": "vorgestern",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1890",
+    "es": "anoche",
+    "de": "gestern Nacht",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1891",
+    "es": "esta mañana",
+    "de": "heute Morgen",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1892",
+    "es": "esta tarde",
+    "de": "heute Nachmittag",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1893",
+    "es": "esta noche",
+    "de": "heute Nacht",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1894",
+    "es": "actualmente",
+    "de": "derzeit",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1895",
+    "es": "antiguamente",
+    "de": "früher",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1896",
+    "es": "próximamente",
+    "de": "demnächst",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1897",
+    "es": "finalmente",
+    "de": "schließlich",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1898",
+    "es": "primeramente",
+    "de": "zuerst",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1899",
+    "es": "por último",
+    "de": "schließlich",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1900",
+    "es": "en primer lugar",
+    "de": "erstens",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1901",
+    "es": "en segundo lugar",
+    "de": "zweitens",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1902",
+    "es": "por un lado",
+    "de": "einerseits",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1903",
+    "es": "por otro lado",
+    "de": "andererseits",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1904",
+    "es": "en cambio",
+    "de": "dagegen",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1905",
+    "es": "por ejemplo",
+    "de": "zum Beispiel",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1906",
+    "es": "es decir",
+    "de": "das heißt",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1907",
+    "es": "o sea",
+    "de": "beziehungsweise",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1908",
+    "es": "en resumen",
+    "de": "zusammengefasst",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1909",
+    "es": "en general",
+    "de": "im Allgemeinen",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1910",
+    "es": "en particular",
+    "de": "insbesondere",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1911",
+    "es": "sobre todo",
+    "de": "vor allem",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1912",
+    "es": "principalmente",
+    "de": "hauptsächlich",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1913",
+    "es": "especialmente",
+    "de": "besonders",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1914",
+    "es": "únicamente",
+    "de": "ausschließlich",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1915",
+    "es": "simplemente",
+    "de": "einfach",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1916",
+    "es": "realmente",
+    "de": "wirklich",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1917",
+    "es": "verdaderamente",
+    "de": "wahrhaftig",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1918",
+    "es": "ciertamente",
+    "de": "gewiss",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1919",
+    "es": "probablemente",
+    "de": "wahrscheinlich",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1920",
+    "es": "posiblemente",
+    "de": "möglicherweise",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1921",
+    "es": "seguramente",
+    "de": "sicherlich",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1922",
+    "es": "quizá",
+    "de": "vielleicht",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1923",
+    "es": "de repente",
+    "de": "plötzlich",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1924",
+    "es": "poco a poco",
+    "de": "nach und nach",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1925",
+    "es": "a menudo",
+    "de": "oft",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1926",
+    "es": "de vez en cuando",
+    "de": "von Zeit zu Zeit",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1927",
+    "es": "cada vez más",
+    "de": "immer mehr",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1928",
+    "es": "cada vez menos",
+    "de": "immer weniger",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1929",
+    "es": "por supuesto",
+    "de": "natürlich",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1930",
+    "es": "sin duda",
+    "de": "ohne Zweifel",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1931",
+    "es": "de acuerdo",
+    "de": "einverstanden",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1932",
+    "es": "así",
+    "de": "so",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1933",
+    "es": "de esta manera",
+    "de": "auf diese Weise",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1934",
+    "es": "de esa manera",
+    "de": "auf jene Weise",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1935",
+    "es": "aquí",
+    "de": "hier",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1936",
+    "es": "ahí",
+    "de": "da",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1937",
+    "es": "allí",
+    "de": "dort",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1938",
+    "es": "acá",
+    "de": "hierher",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1939",
+    "es": "allá",
+    "de": "dorthin",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  },
+  {
+    "id": "w1940",
+    "es": "en medio",
+    "de": "in der Mitte",
+    "topic": "Pronomen, Präpositionen, Konjunktionen und Adverbien"
+  }
+]

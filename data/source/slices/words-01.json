@@ -1,0 +1,1772 @@
+[
+  {
+    "id": "w0001",
+    "es": "cero",
+    "de": "null",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0002",
+    "es": "uno",
+    "de": "eins",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0003",
+    "es": "dos",
+    "de": "zwei",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0004",
+    "es": "tres",
+    "de": "drei",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0005",
+    "es": "cuatro",
+    "de": "vier",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0006",
+    "es": "cinco",
+    "de": "fünf",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0007",
+    "es": "seis",
+    "de": "sechs",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0008",
+    "es": "siete",
+    "de": "sieben",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0009",
+    "es": "ocho",
+    "de": "acht",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0010",
+    "es": "nueve",
+    "de": "neun",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0011",
+    "es": "diez",
+    "de": "zehn",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0012",
+    "es": "once",
+    "de": "elf",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0013",
+    "es": "doce",
+    "de": "zwölf",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0014",
+    "es": "trece",
+    "de": "dreizehn",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0015",
+    "es": "catorce",
+    "de": "vierzehn",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0016",
+    "es": "quince",
+    "de": "fünfzehn",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0017",
+    "es": "dieciséis",
+    "de": "sechzehn",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0018",
+    "es": "diecisiete",
+    "de": "siebzehn",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0019",
+    "es": "dieciocho",
+    "de": "achtzehn",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0020",
+    "es": "diecinueve",
+    "de": "neunzehn",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0021",
+    "es": "veinte",
+    "de": "zwanzig",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0022",
+    "es": "veintiuno",
+    "de": "einundzwanzig",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0023",
+    "es": "veintidós",
+    "de": "zweiundzwanzig",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0024",
+    "es": "veintitrés",
+    "de": "dreiundzwanzig",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0025",
+    "es": "veinticuatro",
+    "de": "vierundzwanzig",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0026",
+    "es": "veinticinco",
+    "de": "fünfundzwanzig",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0027",
+    "es": "veintiséis",
+    "de": "sechsundzwanzig",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0028",
+    "es": "veintisiete",
+    "de": "siebenundzwanzig",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0029",
+    "es": "veintiocho",
+    "de": "achtundzwanzig",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0030",
+    "es": "veintinueve",
+    "de": "neunundzwanzig",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0031",
+    "es": "treinta",
+    "de": "dreißig",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0032",
+    "es": "cuarenta",
+    "de": "vierzig",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0033",
+    "es": "cincuenta",
+    "de": "fünfzig",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0034",
+    "es": "sesenta",
+    "de": "sechzig",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0035",
+    "es": "setenta",
+    "de": "siebzig",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0036",
+    "es": "ochenta",
+    "de": "achtzig",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0037",
+    "es": "noventa",
+    "de": "neunzig",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0038",
+    "es": "cien",
+    "de": "hundert",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0039",
+    "es": "ciento",
+    "de": "hundert",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0040",
+    "es": "doscientos",
+    "de": "zweihundert",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0041",
+    "es": "trescientos",
+    "de": "dreihundert",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0042",
+    "es": "cuatrocientos",
+    "de": "vierhundert",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0043",
+    "es": "quinientos",
+    "de": "fünfhundert",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0044",
+    "es": "seiscientos",
+    "de": "sechshundert",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0045",
+    "es": "setecientos",
+    "de": "siebenhundert",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0046",
+    "es": "ochocientos",
+    "de": "achthundert",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0047",
+    "es": "novecientos",
+    "de": "neunhundert",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0048",
+    "es": "mil",
+    "de": "tausend",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0049",
+    "es": "millón",
+    "de": "Million",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0050",
+    "es": "primero",
+    "de": "erster",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0051",
+    "es": "segundo",
+    "de": "zweiter",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0052",
+    "es": "tercero",
+    "de": "dritter",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0053",
+    "es": "cuarto",
+    "de": "vierter",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0054",
+    "es": "quinto",
+    "de": "fünfter",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0055",
+    "es": "sexto",
+    "de": "sechster",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0056",
+    "es": "séptimo",
+    "de": "siebter",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0057",
+    "es": "octavo",
+    "de": "achter",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0058",
+    "es": "noveno",
+    "de": "neunter",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0059",
+    "es": "décimo",
+    "de": "zehnter",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0060",
+    "es": "mitad",
+    "de": "Hälfte",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0061",
+    "es": "tercio",
+    "de": "Drittel",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0062",
+    "es": "doble",
+    "de": "doppelt",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0063",
+    "es": "triple",
+    "de": "dreifach",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0064",
+    "es": "par",
+    "de": "Paar",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0065",
+    "es": "docena",
+    "de": "Dutzend",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0066",
+    "es": "cantidad",
+    "de": "Menge",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0067",
+    "es": "número",
+    "de": "Zahl",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0068",
+    "es": "mucho",
+    "de": "viel",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0069",
+    "es": "poco",
+    "de": "wenig",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0070",
+    "es": "bastante",
+    "de": "genug",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0071",
+    "es": "demasiado",
+    "de": "zu viel",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0072",
+    "es": "más",
+    "de": "mehr",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0073",
+    "es": "menos",
+    "de": "weniger",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0074",
+    "es": "todo",
+    "de": "alles",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0075",
+    "es": "nada",
+    "de": "nichts",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0076",
+    "es": "algo",
+    "de": "etwas",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0077",
+    "es": "alguien",
+    "de": "jemand",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0078",
+    "es": "nadie",
+    "de": "niemand",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0079",
+    "es": "cada",
+    "de": "jeder",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0080",
+    "es": "varios",
+    "de": "mehrere",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0081",
+    "es": "algunos",
+    "de": "einige",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0082",
+    "es": "ninguno",
+    "de": "keiner",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0083",
+    "es": "otro",
+    "de": "anderer",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0084",
+    "es": "mismo",
+    "de": "derselbe",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0085",
+    "es": "ambos",
+    "de": "beide",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0086",
+    "es": "mayor",
+    "de": "größer/älter",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0087",
+    "es": "menor",
+    "de": "kleiner/jünger",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0088",
+    "es": "enorme",
+    "de": "enorm",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0089",
+    "es": "mínimo",
+    "de": "minimal",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0090",
+    "es": "máximo",
+    "de": "maximal",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0091",
+    "es": "total",
+    "de": "gesamt",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0092",
+    "es": "suma",
+    "de": "Summe",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0093",
+    "es": "resta",
+    "de": "Subtraktion",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0094",
+    "es": "media",
+    "de": "Durchschnitt",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0095",
+    "es": "porcentaje",
+    "de": "Prozentsatz",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0096",
+    "es": "vez",
+    "de": "Mal",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0097",
+    "es": "veces",
+    "de": "Male",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0098",
+    "es": "rato",
+    "de": "Weile",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0099",
+    "es": "momento",
+    "de": "Moment",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0100",
+    "es": "instante",
+    "de": "Augenblick",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0101",
+    "es": "época",
+    "de": "Epoche",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0102",
+    "es": "periodo",
+    "de": "Zeitraum",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0103",
+    "es": "edad",
+    "de": "Alter",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0104",
+    "es": "año",
+    "de": "Jahr",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0105",
+    "es": "mes",
+    "de": "Monat",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0106",
+    "es": "semana",
+    "de": "Woche",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0107",
+    "es": "día",
+    "de": "Tag",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0108",
+    "es": "hora",
+    "de": "Stunde",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0109",
+    "es": "minuto",
+    "de": "Minute",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0110",
+    "es": "segundo",
+    "de": "Sekunde",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0111",
+    "es": "mañana",
+    "de": "Morgen",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0112",
+    "es": "tarde",
+    "de": "Nachmittag",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0113",
+    "es": "noche",
+    "de": "Nacht",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0114",
+    "es": "madrugada",
+    "de": "früher Morgen",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0115",
+    "es": "mediodía",
+    "de": "Mittag",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0116",
+    "es": "medianoche",
+    "de": "Mitternacht",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0117",
+    "es": "ayer",
+    "de": "gestern",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0118",
+    "es": "hoy",
+    "de": "heute",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0119",
+    "es": "pasado",
+    "de": "Vergangenheit",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0120",
+    "es": "futuro",
+    "de": "Zukunft",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0121",
+    "es": "principio",
+    "de": "Anfang",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0122",
+    "es": "final",
+    "de": "Ende",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0123",
+    "es": "inicio",
+    "de": "Beginn",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0124",
+    "es": "fin",
+    "de": "Ende",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0125",
+    "es": "antes",
+    "de": "vorher",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0126",
+    "es": "después",
+    "de": "danach",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0127",
+    "es": "durante",
+    "de": "während",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0128",
+    "es": "mientras",
+    "de": "während",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0129",
+    "es": "siempre",
+    "de": "immer",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0130",
+    "es": "nunca",
+    "de": "nie",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0131",
+    "es": "jamás",
+    "de": "niemals",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0132",
+    "es": "a veces",
+    "de": "manchmal",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0133",
+    "es": "frecuentemente",
+    "de": "häufig",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0134",
+    "es": "rara vez",
+    "de": "selten",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0135",
+    "es": "pronto",
+    "de": "bald",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0136",
+    "es": "tarde",
+    "de": "spät",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0137",
+    "es": "temprano",
+    "de": "früh",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0138",
+    "es": "ya",
+    "de": "schon",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0139",
+    "es": "todavía",
+    "de": "noch",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0140",
+    "es": "aún",
+    "de": "noch",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0141",
+    "es": "casi",
+    "de": "fast",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0142",
+    "es": "aproximadamente",
+    "de": "ungefähr",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0143",
+    "es": "exactamente",
+    "de": "genau",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0144",
+    "es": "solo",
+    "de": "nur",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0145",
+    "es": "solamente",
+    "de": "lediglich",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0146",
+    "es": "también",
+    "de": "auch",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0147",
+    "es": "tampoco",
+    "de": "auch nicht",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0148",
+    "es": "además",
+    "de": "außerdem",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0149",
+    "es": "incluso",
+    "de": "sogar",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0150",
+    "es": "excepto",
+    "de": "außer",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0151",
+    "es": "salvo",
+    "de": "außer",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0152",
+    "es": "según",
+    "de": "je nach",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0153",
+    "es": "quizás",
+    "de": "vielleicht",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0154",
+    "es": "tal vez",
+    "de": "vielleicht",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0155",
+    "es": "acaso",
+    "de": "etwa",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0156",
+    "es": "sí",
+    "de": "ja",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0157",
+    "es": "no",
+    "de": "nein",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0158",
+    "es": "claro",
+    "de": "klar",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0159",
+    "es": "vale",
+    "de": "okay",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0160",
+    "es": "bueno",
+    "de": "gut",
+    "topic": "Zahlen, Mengen und Zeit"
+  },
+  {
+    "id": "w0161",
+    "es": "blanco",
+    "de": "weiß",
+    "topic": "Farben und Aussehen"
+  },
+  {
+    "id": "w0162",
+    "es": "negro",
+    "de": "schwarz",
+    "topic": "Farben und Aussehen"
+  },
+  {
+    "id": "w0163",
+    "es": "rojo",
+    "de": "rot",
+    "topic": "Farben und Aussehen"
+  },
+  {
+    "id": "w0164",
+    "es": "azul",
+    "de": "blau",
+    "topic": "Farben und Aussehen"
+  },
+  {
+    "id": "w0165",
+    "es": "verde",
+    "de": "grün",
+    "topic": "Farben und Aussehen"
+  },
+  {
+    "id": "w0166",
+    "es": "amarillo",
+    "de": "gelb",
+    "topic": "Farben und Aussehen"
+  },
+  {
+    "id": "w0167",
+    "es": "naranja",
+    "de": "orange",
+    "topic": "Farben und Aussehen"
+  },
+  {
+    "id": "w0168",
+    "es": "morado",
+    "de": "violett",
+    "topic": "Farben und Aussehen"
+  },
+  {
+    "id": "w0169",
+    "es": "violeta",
+    "de": "violett",
+    "topic": "Farben und Aussehen"
+  },
+  {
+    "id": "w0170",
+    "es": "rosa",
+    "de": "rosa",
+    "topic": "Farben und Aussehen"
+  },
+  {
+    "id": "w0171",
+    "es": "gris",
+    "de": "grau",
+    "topic": "Farben und Aussehen"
+  },
+  {
+    "id": "w0172",
+    "es": "marrón",
+    "de": "braun",
+    "topic": "Farben und Aussehen"
+  },
+  {
+    "id": "w0173",
+    "es": "beige",
+    "de": "beige",
+    "topic": "Farben und Aussehen"
+  },
+  {
+    "id": "w0174",
+    "es": "dorado",
+    "de": "golden",
+    "topic": "Farben und Aussehen"
+  },
+  {
+    "id": "w0175",
+    "es": "plateado",
+    "de": "silbern",
+    "topic": "Farben und Aussehen"
+  },
+  {
+    "id": "w0176",
+    "es": "claro",
+    "de": "hell",
+    "topic": "Farben und Aussehen"
+  },
+  {
+    "id": "w0177",
+    "es": "oscuro",
+    "de": "dunkel",
+    "topic": "Farben und Aussehen"
+  },
+  {
+    "id": "w0178",
+    "es": "brillante",
+    "de": "glänzend",
+    "topic": "Farben und Aussehen"
+  },
+  {
+    "id": "w0179",
+    "es": "mate",
+    "de": "matt",
+    "topic": "Farben und Aussehen"
+  },
+  {
+    "id": "w0180",
+    "es": "pálido",
+    "de": "blass",
+    "topic": "Farben und Aussehen"
+  },
+  {
+    "id": "w0181",
+    "es": "intenso",
+    "de": "intensiv",
+    "topic": "Farben und Aussehen"
+  },
+  {
+    "id": "w0182",
+    "es": "transparente",
+    "de": "transparent",
+    "topic": "Farben und Aussehen"
+  },
+  {
+    "id": "w0183",
+    "es": "opaco",
+    "de": "undurchsichtig",
+    "topic": "Farben und Aussehen"
+  },
+  {
+    "id": "w0184",
+    "es": "multicolor",
+    "de": "mehrfarbig",
+    "topic": "Farben und Aussehen"
+  },
+  {
+    "id": "w0185",
+    "es": "celeste",
+    "de": "himmelblau",
+    "topic": "Farben und Aussehen"
+  },
+  {
+    "id": "w0186",
+    "es": "turquesa",
+    "de": "türkis",
+    "topic": "Farben und Aussehen"
+  },
+  {
+    "id": "w0187",
+    "es": "granate",
+    "de": "granatrot",
+    "topic": "Farben und Aussehen"
+  },
+  {
+    "id": "w0188",
+    "es": "salmón",
+    "de": "lachs",
+    "topic": "Farben und Aussehen"
+  },
+  {
+    "id": "w0189",
+    "es": "lavanda",
+    "de": "lavendel",
+    "topic": "Farben und Aussehen"
+  },
+  {
+    "id": "w0190",
+    "es": "marfil",
+    "de": "elfenbein",
+    "topic": "Farben und Aussehen"
+  },
+  {
+    "id": "w0191",
+    "es": "coral",
+    "de": "korallenrot",
+    "topic": "Farben und Aussehen"
+  },
+  {
+    "id": "w0192",
+    "es": "añil",
+    "de": "indigoblau",
+    "topic": "Farben und Aussehen"
+  },
+  {
+    "id": "w0193",
+    "es": "ocre",
+    "de": "ocker",
+    "topic": "Farben und Aussehen"
+  },
+  {
+    "id": "w0194",
+    "es": "púrpura",
+    "de": "purpur",
+    "topic": "Farben und Aussehen"
+  },
+  {
+    "id": "w0195",
+    "es": "familia",
+    "de": "Familie",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0196",
+    "es": "padre",
+    "de": "Vater",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0197",
+    "es": "madre",
+    "de": "Mutter",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0198",
+    "es": "hijo",
+    "de": "Sohn",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0199",
+    "es": "hija",
+    "de": "Tochter",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0200",
+    "es": "hermano",
+    "de": "Bruder",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0201",
+    "es": "hermana",
+    "de": "Schwester",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0202",
+    "es": "abuelo",
+    "de": "Großvater",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0203",
+    "es": "abuela",
+    "de": "Großmutter",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0204",
+    "es": "nieto",
+    "de": "Enkel",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0205",
+    "es": "nieta",
+    "de": "Enkelin",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0206",
+    "es": "bisabuelo",
+    "de": "Urgroßvater",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0207",
+    "es": "bisabuela",
+    "de": "Urgroßmutter",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0208",
+    "es": "tío",
+    "de": "Onkel",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0209",
+    "es": "tía",
+    "de": "Tante",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0210",
+    "es": "primo",
+    "de": "Cousin",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0211",
+    "es": "prima",
+    "de": "Cousine",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0212",
+    "es": "sobrino",
+    "de": "Neffe",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0213",
+    "es": "sobrina",
+    "de": "Nichte",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0214",
+    "es": "esposo",
+    "de": "Ehemann",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0215",
+    "es": "esposa",
+    "de": "Ehefrau",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0216",
+    "es": "marido",
+    "de": "Ehemann",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0217",
+    "es": "mujer",
+    "de": "Frau",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0218",
+    "es": "pareja",
+    "de": "Partner/in",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0219",
+    "es": "novio",
+    "de": "Freund/Bräutigam",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0220",
+    "es": "novia",
+    "de": "Freundin/Braut",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0221",
+    "es": "amigo",
+    "de": "Freund",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0222",
+    "es": "amiga",
+    "de": "Freundin",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0223",
+    "es": "vecino",
+    "de": "Nachbar",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0224",
+    "es": "vecina",
+    "de": "Nachbarin",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0225",
+    "es": "niño",
+    "de": "Kind/Junge",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0226",
+    "es": "niña",
+    "de": "Mädchen",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0227",
+    "es": "bebé",
+    "de": "Baby",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0228",
+    "es": "adulto",
+    "de": "Erwachsener",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0229",
+    "es": "anciano",
+    "de": "alter Mensch",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0230",
+    "es": "joven",
+    "de": "junger Mensch",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0231",
+    "es": "adolescente",
+    "de": "Jugendlicher",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0232",
+    "es": "hombre",
+    "de": "Mann",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0233",
+    "es": "persona",
+    "de": "Person",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0234",
+    "es": "gente",
+    "de": "Leute",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0235",
+    "es": "humano",
+    "de": "Mensch",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0236",
+    "es": "ciudadano",
+    "de": "Bürger",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0237",
+    "es": "extranjero",
+    "de": "Ausländer",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0238",
+    "es": "desconocido",
+    "de": "Unbekannter",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0239",
+    "es": "conocido",
+    "de": "Bekannter",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0240",
+    "es": "compañero",
+    "de": "Kollege/Gefährte",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0241",
+    "es": "compañera",
+    "de": "Kollegin/Gefährtin",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0242",
+    "es": "colega",
+    "de": "Kollege",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0243",
+    "es": "jefe",
+    "de": "Chef",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0244",
+    "es": "jefa",
+    "de": "Chefin",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0245",
+    "es": "empleado",
+    "de": "Angestellter",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0246",
+    "es": "empleada",
+    "de": "Angestellte",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0247",
+    "es": "cliente",
+    "de": "Kunde",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0248",
+    "es": "profesor",
+    "de": "Lehrer",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0249",
+    "es": "profesora",
+    "de": "Lehrerin",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0250",
+    "es": "estudiante",
+    "de": "Student/in",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0251",
+    "es": "alumno",
+    "de": "Schüler",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0252",
+    "es": "alumna",
+    "de": "Schülerin",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0253",
+    "es": "médico",
+    "de": "Arzt",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0254",
+    "es": "médica",
+    "de": "Ärztin",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0255",
+    "es": "enfermero",
+    "de": "Krankenpfleger",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0256",
+    "es": "enfermera",
+    "de": "Krankenschwester",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0257",
+    "es": "policía",
+    "de": "Polizei/Polizist",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0258",
+    "es": "bombero",
+    "de": "Feuerwehrmann",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0259",
+    "es": "bombera",
+    "de": "Feuerwehrfrau",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0260",
+    "es": "conductor",
+    "de": "Fahrer",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0261",
+    "es": "conductora",
+    "de": "Fahrerin",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0262",
+    "es": "cocinero",
+    "de": "Koch",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0263",
+    "es": "cocinera",
+    "de": "Köchin",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0264",
+    "es": "panadero",
+    "de": "Bäcker",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0265",
+    "es": "panadera",
+    "de": "Bäckerin",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0266",
+    "es": "carnicero",
+    "de": "Metzger",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0267",
+    "es": "carnicera",
+    "de": "Metzgerin",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0268",
+    "es": "dependiente",
+    "de": "Verkäufer",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0269",
+    "es": "dependienta",
+    "de": "Verkäuferin",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0270",
+    "es": "camarero",
+    "de": "Kellner",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0271",
+    "es": "camarera",
+    "de": "Kellnerin",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0272",
+    "es": "peluquero",
+    "de": "Friseur",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0273",
+    "es": "peluquera",
+    "de": "Friseurin",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0274",
+    "es": "fontanero",
+    "de": "Klempner",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0275",
+    "es": "fontanera",
+    "de": "Klempnerin",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0276",
+    "es": "electricista",
+    "de": "Elektriker/in",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0277",
+    "es": "mecánico",
+    "de": "Mechaniker",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0278",
+    "es": "mecánica",
+    "de": "Mechanikerin",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0279",
+    "es": "abogado",
+    "de": "Anwalt",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0280",
+    "es": "abogada",
+    "de": "Anwältin",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0281",
+    "es": "ingeniero",
+    "de": "Ingenieur",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0282",
+    "es": "ingeniera",
+    "de": "Ingenieurin",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0283",
+    "es": "arquitecto",
+    "de": "Architekt",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0284",
+    "es": "arquitecta",
+    "de": "Architektin",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0285",
+    "es": "periodista",
+    "de": "Journalist/in",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0286",
+    "es": "escritor",
+    "de": "Schriftsteller",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0287",
+    "es": "escritora",
+    "de": "Schriftstellerin",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0288",
+    "es": "artista",
+    "de": "Künstler/in",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0289",
+    "es": "músico",
+    "de": "Musiker",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0290",
+    "es": "música",
+    "de": "Musikerin",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0291",
+    "es": "actor",
+    "de": "Schauspieler",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0292",
+    "es": "actriz",
+    "de": "Schauspielerin",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0293",
+    "es": "deportista",
+    "de": "Sportler/in",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0294",
+    "es": "entrenador",
+    "de": "Trainer",
+    "topic": "Familie und Personen"
+  },
+  {
+    "id": "w0295",
+    "es": "entrenadora",
+    "de": "Trainerin",
+    "topic": "Familie und Personen"
+  }
+]

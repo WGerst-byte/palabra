@@ -1,0 +1,878 @@
+{
+  "w0649": {
+    "exampleEs": "Nuestra casa tiene un jardín pequeño.",
+    "exampleDe": "Unser Haus hat einen kleinen Garten."
+  },
+  "w0650": {
+    "exampleEs": "Me siento muy feliz en mi hogar.",
+    "exampleDe": "Ich fühle mich in meinem Zuhause sehr wohl."
+  },
+  "w0651": {
+    "exampleEs": "Buscamos una vivienda asequible cerca del centro.",
+    "exampleDe": "Wir suchen eine bezahlbare Wohnung in der Nähe des Zentrums."
+  },
+  "w0652": {
+    "exampleEs": "Nuestro piso tiene dos dormitorios y un balcón.",
+    "exampleDe": "Unsere Wohnung hat zwei Schlafzimmer und einen Balkon."
+  },
+  "w0653": {
+    "exampleEs": "El apartamento está limpio y bien amueblado.",
+    "exampleDe": "Das Apartment ist sauber und gut möbliert."
+  },
+  "w0654": {
+    "exampleEs": "Mi habitación es pequeña, pero muy acogedora.",
+    "exampleDe": "Mein Zimmer ist klein, aber sehr gemütlich."
+  },
+  "w0655": {
+    "exampleEs": "El dormitorio principal tiene mucha luz natural.",
+    "exampleDe": "Das Hauptschlafzimmer hat viel Tageslicht."
+  },
+  "w0656": {
+    "exampleEs": "El concierto se celebró en una sala muy grande.",
+    "exampleDe": "Das Konzert fand in einem sehr großen Saal statt."
+  },
+  "w0657": {
+    "exampleEs": "Por la noche vemos la televisión en el salón.",
+    "exampleDe": "Abends sehen wir im Wohnzimmer fern."
+  },
+  "w0658": {
+    "exampleEs": "La familia cena junta en el comedor.",
+    "exampleDe": "Die Familie isst zusammen im Esszimmer zu Abend."
+  },
+  "w0659": {
+    "exampleEs": "El baño está al final del pasillo.",
+    "exampleDe": "Das Bad ist am Ende des Flurs."
+  },
+  "w0660": {
+    "exampleEs": "El aseo del restaurante estaba muy limpio.",
+    "exampleDe": "Die Toilette des Restaurants war sehr sauber."
+  },
+  "w0661": {
+    "exampleEs": "El pasillo conduce a las habitaciones.",
+    "exampleDe": "Der Flur führt zu den Zimmern."
+  },
+  "w0662": {
+    "exampleEs": "Te espero junto a la entrada del edificio.",
+    "exampleDe": "Ich warte neben dem Eingang des Gebäudes auf dich."
+  },
+  "w0663": {
+    "exampleEs": "El recibidor de la oficina es amplio y luminoso.",
+    "exampleDe": "Der Empfangsraum des Büros ist geräumig und hell."
+  },
+  "w0664": {
+    "exampleEs": "La escalera del edificio tiene muchos escalones.",
+    "exampleDe": "Die Treppe des Gebäudes hat viele Stufen."
+  },
+  "w0665": {
+    "exampleEs": "El ascensor no funciona y vivo en el quinto.",
+    "exampleDe": "Der Aufzug ist kaputt und ich wohne im fünften Stock."
+  },
+  "w0666": {
+    "exampleEs": "Desayunamos en la terraza cuando hace buen tiempo.",
+    "exampleDe": "Wir frühstücken auf der Terrasse, wenn das Wetter schön ist."
+  },
+  "w0667": {
+    "exampleEs": "Desde el balcón se ve el mar.",
+    "exampleDe": "Vom Balkon aus sieht man das Meer."
+  },
+  "w0668": {
+    "exampleEs": "Mi abuela cuida las flores de su jardín.",
+    "exampleDe": "Meine Großmutter pflegt die Blumen in ihrem Garten."
+  },
+  "w0669": {
+    "exampleEs": "Los niños juegan en el patio de la escuela.",
+    "exampleDe": "Die Kinder spielen auf dem Schulhof."
+  },
+  "w0670": {
+    "exampleEs": "El garaje es lo bastante grande para dos coches.",
+    "exampleDe": "Die Garage ist groß genug für zwei Autos."
+  },
+  "w0671": {
+    "exampleEs": "Guardamos las maletas viejas en el sótano.",
+    "exampleDe": "Wir bewahren die alten Koffer im Keller auf."
+  },
+  "w0672": {
+    "exampleEs": "El ático tiene dos habitaciones y un baño.",
+    "exampleDe": "Das Dachgeschoss hat zwei Zimmer und ein Bad."
+  },
+  "w0673": {
+    "exampleEs": "La lluvia golpeaba el tejado toda la noche.",
+    "exampleDe": "Der Regen trommelte die ganze Nacht auf das Dach."
+  },
+  "w0674": {
+    "exampleEs": "El techo de la cocina es blanco.",
+    "exampleDe": "Die Decke der Küche ist weiß."
+  },
+  "w0675": {
+    "exampleEs": "La pared del salón está pintada de azul.",
+    "exampleDe": "Die Wand im Wohnzimmer ist blau gestrichen."
+  },
+  "w0676": {
+    "exampleEs": "El suelo de la cocina está muy sucio.",
+    "exampleDe": "Der Boden der Küche ist sehr schmutzig."
+  },
+  "w0677": {
+    "exampleEs": "Por favor, cierra la puerta al salir.",
+    "exampleDe": "Bitte schließe die Tür, wenn du gehst."
+  },
+  "w0678": {
+    "exampleEs": "Abre la ventana, que hace mucho calor.",
+    "exampleDe": "Öffne das Fenster, es ist sehr heiß."
+  },
+  "w0679": {
+    "exampleEs": "La pelota rompió el cristal de la ventana.",
+    "exampleDe": "Der Ball zerbrach das Glas des Fensters."
+  },
+  "w0680": {
+    "exampleEs": "Bajé la persiana para dormir mejor.",
+    "exampleDe": "Ich ließ den Rollladen herunter, um besser zu schlafen."
+  },
+  "w0681": {
+    "exampleEs": "La cortina del salón es de color azul.",
+    "exampleDe": "Der Vorhang im Wohnzimmer ist blau."
+  },
+  "w0682": {
+    "exampleEs": "Hay una alfombra roja delante del sofá.",
+    "exampleDe": "Vor dem Sofa liegt ein roter Teppich."
+  },
+  "w0683": {
+    "exampleEs": "Este mueble antiguo era de mi abuelo.",
+    "exampleDe": "Dieses alte Möbelstück gehörte meinem Großvater."
+  },
+  "w0684": {
+    "exampleEs": "Pon los platos en la mesa, por favor.",
+    "exampleDe": "Stell die Teller bitte auf den Tisch."
+  },
+  "w0685": {
+    "exampleEs": "Esta silla es cómoda para trabajar.",
+    "exampleDe": "Dieser Stuhl ist bequem zum Arbeiten."
+  },
+  "w0686": {
+    "exampleEs": "El gato duerme en el sofá del salón.",
+    "exampleDe": "Die Katze schläft auf dem Sofa im Wohnzimmer."
+  },
+  "w0687": {
+    "exampleEs": "Mi padre lee el periódico en su sillón favorito.",
+    "exampleDe": "Mein Vater liest die Zeitung in seinem Lieblingssessel."
+  },
+  "w0688": {
+    "exampleEs": "Hago la cama todas las mañanas.",
+    "exampleDe": "Ich mache jeden Morgen das Bett."
+  },
+  "w0689": {
+    "exampleEs": "Guarda la ropa limpia en el armario.",
+    "exampleDe": "Räum die saubere Kleidung in den Schrank."
+  },
+  "w0690": {
+    "exampleEs": "Los libros están ordenados en la estantería.",
+    "exampleDe": "Die Bücher sind ordentlich im Regal angeordnet."
+  },
+  "w0691": {
+    "exampleEs": "Tengo el ordenador sobre el escritorio.",
+    "exampleDe": "Ich habe den Computer auf dem Schreibtisch stehen."
+  },
+  "w0692": {
+    "exampleEs": "Guardo los calcetines en la cómoda del dormitorio.",
+    "exampleDe": "Ich bewahre die Socken in der Kommode im Schlafzimmer auf."
+  },
+  "w0693": {
+    "exampleEs": "Me miro en el espejo antes de salir.",
+    "exampleDe": "Ich schaue in den Spiegel, bevor ich ausgehe."
+  },
+  "w0694": {
+    "exampleEs": "La lámpara del salón da poca luz.",
+    "exampleDe": "Die Lampe im Wohnzimmer spendet wenig Licht."
+  },
+  "w0695": {
+    "exampleEs": "Apaga la luz cuando salgas de casa.",
+    "exampleDe": "Mach das Licht aus, wenn du das Haus verlässt."
+  },
+  "w0696": {
+    "exampleEs": "La bombilla del pasillo se ha fundido.",
+    "exampleDe": "Die Glühbirne im Flur ist durchgebrannt."
+  },
+  "w0697": {
+    "exampleEs": "No hay ningún enchufe cerca de la cama.",
+    "exampleDe": "In der Nähe des Bettes gibt es keine Steckdose."
+  },
+  "w0698": {
+    "exampleEs": "No encuentro el interruptor de la cocina.",
+    "exampleDe": "Ich finde den Schalter in der Küche nicht."
+  },
+  "w0699": {
+    "exampleEs": "Este cable conecta el ordenador con la impresora.",
+    "exampleDe": "Dieses Kabel verbindet den Computer mit dem Drucker."
+  },
+  "w0700": {
+    "exampleEs": "La antena de la televisión está en el tejado.",
+    "exampleDe": "Die Fernsehantenne ist auf dem Dach."
+  },
+  "w0701": {
+    "exampleEs": "Escuchamos la radio mientras desayunamos.",
+    "exampleDe": "Wir hören Radio, während wir frühstücken."
+  },
+  "w0702": {
+    "exampleEs": "La televisión nueva tiene una pantalla enorme.",
+    "exampleDe": "Der neue Fernseher hat einen riesigen Bildschirm."
+  },
+  "w0703": {
+    "exampleEs": "Mi ordenador es muy lento desde ayer.",
+    "exampleDe": "Mein Computer ist seit gestern sehr langsam."
+  },
+  "w0704": {
+    "exampleEs": "La impresora no tiene tinta suficiente.",
+    "exampleDe": "Der Drucker hat nicht genug Tinte."
+  },
+  "w0705": {
+    "exampleEs": "El teléfono de la cocina no para de sonar.",
+    "exampleDe": "Das Telefon in der Küche klingelt ununterbrochen."
+  },
+  "w0706": {
+    "exampleEs": "Se me olvidó el móvil en casa.",
+    "exampleDe": "Ich habe mein Handy zu Hause vergessen."
+  },
+  "w0707": {
+    "exampleEs": "El mando necesita una batería nueva.",
+    "exampleDe": "Die Fernbedienung braucht eine neue Batterie."
+  },
+  "w0708": {
+    "exampleEs": "He perdido la llave del garaje.",
+    "exampleDe": "Ich habe den Garagenschlüssel verloren."
+  },
+  "w0709": {
+    "exampleEs": "La cerradura de la puerta está estropeada.",
+    "exampleDe": "Das Schloss der Tür ist kaputt."
+  },
+  "w0710": {
+    "exampleEs": "El timbre de la entrada no funciona.",
+    "exampleDe": "Die Klingel am Eingang funktioniert nicht."
+  },
+  "w0711": {
+    "exampleEs": "Hay que sacar la basura esta noche.",
+    "exampleDe": "Wir müssen heute Abend den Müll rausbringen."
+  },
+  "w0712": {
+    "exampleEs": "Llena el cubo con agua caliente.",
+    "exampleDe": "Fülle den Eimer mit heißem Wasser."
+  },
+  "w0713": {
+    "exampleEs": "La escoba está detrás de la puerta.",
+    "exampleDe": "Der Besen steht hinter der Tür."
+  },
+  "w0714": {
+    "exampleEs": "Paso la aspiradora por la alfombra.",
+    "exampleDe": "Ich sauge den Teppich mit dem Staubsauger."
+  },
+  "w0715": {
+    "exampleEs": "La plancha de vapor está demasiado caliente.",
+    "exampleDe": "Das Dampfbügeleisen ist zu heiß."
+  },
+  "w0716": {
+    "exampleEs": "La lavadora nueva gasta muy poca agua.",
+    "exampleDe": "Die neue Waschmaschine verbraucht sehr wenig Wasser."
+  },
+  "w0717": {
+    "exampleEs": "La secadora deja la ropa muy suave.",
+    "exampleDe": "Der Trockner macht die Wäsche sehr weich."
+  },
+  "w0718": {
+    "exampleEs": "Guarda la leche en la nevera.",
+    "exampleDe": "Stell die Milch in den Kühlschrank."
+  },
+  "w0719": {
+    "exampleEs": "Guardé la carne en el congelador.",
+    "exampleDe": "Ich habe das Fleisch in den Gefrierschrank gelegt."
+  },
+  "w0720": {
+    "exampleEs": "El pastel lleva media hora en el horno.",
+    "exampleDe": "Der Kuchen ist seit einer halben Stunde im Backofen."
+  },
+  "w0721": {
+    "exampleEs": "Calenté la sopa en el microondas.",
+    "exampleDe": "Ich habe die Suppe in der Mikrowelle aufgewärmt."
+  },
+  "w0722": {
+    "exampleEs": "Limpio la vitrocerámica después de cocinar.",
+    "exampleDe": "Ich putze den Glaskeramikherd nach dem Kochen."
+  },
+  "w0723": {
+    "exampleEs": "Los platos sucios están en el fregadero.",
+    "exampleDe": "Das schmutzige Geschirr steht in der Spüle."
+  },
+  "w0724": {
+    "exampleEs": "El grifo de la cocina gotea sin parar.",
+    "exampleDe": "Der Wasserhahn in der Küche tropft ununterbrochen."
+  },
+  "w0725": {
+    "exampleEs": "Me gusta leer en la bañera.",
+    "exampleDe": "Ich lese gern in der Badewanne."
+  },
+  "w0726": {
+    "exampleEs": "La ducha nueva tiene muy buena presión.",
+    "exampleDe": "Die neue Dusche hat einen sehr guten Wasserdruck."
+  },
+  "w0727": {
+    "exampleEs": "El lavabo del baño está muy limpio.",
+    "exampleDe": "Das Waschbecken im Badezimmer ist sehr sauber."
+  },
+  "w0728": {
+    "exampleEs": "No tires papel al inodoro, por favor.",
+    "exampleDe": "Wirf bitte kein Papier in die Toilette."
+  },
+  "w0729": {
+    "exampleEs": "No queda papel higiénico en el baño.",
+    "exampleDe": "Im Badezimmer ist kein Toilettenpapier mehr."
+  },
+  "w0730": {
+    "exampleEs": "Coge una toalla limpia del armario.",
+    "exampleDe": "Nimm ein sauberes Handtuch aus dem Schrank."
+  },
+  "w0731": {
+    "exampleEs": "Lávate las manos con jabón, por favor.",
+    "exampleDe": "Wasch dir bitte die Hände mit Seife."
+  },
+  "w0732": {
+    "exampleEs": "Este champú huele a coco y a flores.",
+    "exampleDe": "Dieses Shampoo riecht nach Kokos und Blumen."
+  },
+  "w0733": {
+    "exampleEs": "Uso un cepillo suave para el pelo.",
+    "exampleDe": "Ich benutze eine weiche Bürste für die Haare."
+  },
+  "w0734": {
+    "exampleEs": "Se acabó la pasta de dientes otra vez.",
+    "exampleDe": "Die Zahnpasta ist schon wieder leer."
+  },
+  "w0735": {
+    "exampleEs": "El peine está en el cajón del baño.",
+    "exampleDe": "Der Kamm ist in der Badezimmerschublade."
+  },
+  "w0736": {
+    "exampleEs": "El secador es demasiado ruidoso.",
+    "exampleDe": "Der Föhn ist zu laut."
+  },
+  "w0737": {
+    "exampleEs": "Cambio el cepillo de dientes cada tres meses.",
+    "exampleDe": "Ich wechsle die Zahnbürste alle drei Monate."
+  },
+  "w0738": {
+    "exampleEs": "Limpia la mesa con una esponja húmeda.",
+    "exampleDe": "Wisch den Tisch mit einem feuchten Schwamm ab."
+  },
+  "w0739": {
+    "exampleEs": "La ropa todavía huele a detergente.",
+    "exampleDe": "Die Wäsche riecht noch nach Waschmittel."
+  },
+  "w0740": {
+    "exampleEs": "Limpio el baño todos los sábados.",
+    "exampleDe": "Ich putze das Badezimmer jeden Samstag."
+  },
+  "w0741": {
+    "exampleEs": "Tengo que ordenar mi habitación antes de cenar.",
+    "exampleDe": "Ich muss mein Zimmer vor dem Abendessen aufräumen."
+  },
+  "w0742": {
+    "exampleEs": "Decoramos el salón con flores y velas.",
+    "exampleDe": "Wir dekorieren das Wohnzimmer mit Blumen und Kerzen."
+  },
+  "w0743": {
+    "exampleEs": "La pareja amuebló el piso con piezas antiguas.",
+    "exampleDe": "Das Paar möblierte die Wohnung mit antiken Stücken."
+  },
+  "w0744": {
+    "exampleEs": "Queremos alquilar un piso cerca del trabajo.",
+    "exampleDe": "Wir wollen eine Wohnung in der Nähe der Arbeit mieten."
+  },
+  "w0745": {
+    "exampleEs": "Nos mudamos a otra ciudad en septiembre.",
+    "exampleDe": "Wir ziehen im September in eine andere Stadt."
+  },
+  "w0746": {
+    "exampleEs": "Me gustaría vivir cerca del mar.",
+    "exampleDe": "Ich würde gern am Meer leben."
+  },
+  "w0747": {
+    "exampleEs": "Pocas familias habitan esas casas antiguas.",
+    "exampleDe": "Nur wenige Familien bewohnen diese alten Häuser."
+  },
+  "w0748": {
+    "exampleEs": "El profesor entró en el aula y saludó.",
+    "exampleDe": "Der Lehrer trat in das Klassenzimmer ein und grüßte."
+  },
+  "w0749": {
+    "exampleEs": "Los niños salieron al patio a jugar.",
+    "exampleDe": "Die Kinder gingen zum Spielen in den Hof hinaus."
+  },
+  "w0750": {
+    "exampleEs": "Subió las escaleras despacio hasta el tercer piso.",
+    "exampleDe": "Langsam ging er die Treppe bis in den dritten Stock hinauf."
+  },
+  "w0751": {
+    "exampleEs": "Bajé las escaleras corriendo porque llegaba tarde.",
+    "exampleDe": "Ich rannte die Treppe hinunter, weil ich spät dran war."
+  },
+  "w0752": {
+    "exampleEs": "¿Puedes abrir la ventana un momento?",
+    "exampleDe": "Kannst du das Fenster kurz öffnen?"
+  },
+  "w0753": {
+    "exampleEs": "Cierra la ventana antes de dormir.",
+    "exampleDe": "Schließe das Fenster vor dem Schlafengehen."
+  },
+  "w0754": {
+    "exampleEs": "Enciende la luz del salón, que está muy oscuro.",
+    "exampleDe": "Schalte das Licht im Wohnzimmer ein, es ist sehr dunkel."
+  },
+  "w0755": {
+    "exampleEs": "Apaga el ordenador antes de acostarte.",
+    "exampleDe": "Schalte den Computer aus, bevor du ins Bett gehst."
+  },
+  "w0756": {
+    "exampleEs": "Madrid es una ciudad muy animada por la noche.",
+    "exampleDe": "Madrid ist nachts eine sehr lebendige Stadt."
+  },
+  "w0757": {
+    "exampleEs": "Mis abuelos viven en un pueblo tranquilo.",
+    "exampleDe": "Meine Großeltern leben in einem ruhigen Dorf."
+  },
+  "w0758": {
+    "exampleEs": "La aldea tiene solo veinte casas de piedra.",
+    "exampleDe": "Das kleine Dorf hat nur zwanzig Steinhäuser."
+  },
+  "w0759": {
+    "exampleEs": "El barrio nuevo tiene parques y tiendas.",
+    "exampleDe": "Das neue Viertel hat Parks und Geschäfte."
+  },
+  "w0760": {
+    "exampleEs": "Vivo en una calle muy estrecha y ruidosa.",
+    "exampleDe": "Ich wohne in einer sehr engen und lauten Straße."
+  },
+  "w0761": {
+    "exampleEs": "Paseamos por una avenida llena de árboles.",
+    "exampleDe": "Wir spazieren durch eine Allee voller Bäume."
+  },
+  "w0762": {
+    "exampleEs": "Los niños juegan en la plaza del barrio.",
+    "exampleDe": "Die Kinder spielen auf dem Platz im Viertel."
+  },
+  "w0763": {
+    "exampleEs": "Corremos por el parque cada mañana.",
+    "exampleDe": "Wir laufen jeden Morgen durch den Park."
+  },
+  "w0764": {
+    "exampleEs": "El mercado abre los sábados por la mañana.",
+    "exampleDe": "Der Markt ist samstags morgens geöffnet."
+  },
+  "w0765": {
+    "exampleEs": "El supermercado cierra a las nueve de la noche.",
+    "exampleDe": "Der Supermarkt schließt um neun Uhr abends."
+  },
+  "w0766": {
+    "exampleEs": "Esa tienda vende ropa hecha a mano.",
+    "exampleDe": "Dieses Geschäft verkauft handgefertigte Kleidung."
+  },
+  "w0767": {
+    "exampleEs": "El centro comercial está lleno los sábados.",
+    "exampleDe": "Das Einkaufszentrum ist samstags voll."
+  },
+  "w0768": {
+    "exampleEs": "Compré las pastillas en la farmacia de la esquina.",
+    "exampleDe": "Ich kaufte die Tabletten in der Apotheke an der Ecke."
+  },
+  "w0769": {
+    "exampleEs": "Los niños van a la escuela en autobús.",
+    "exampleDe": "Die Kinder fahren mit dem Bus zur Schule."
+  },
+  "w0770": {
+    "exampleEs": "Mi colegio está cerca de la plaza.",
+    "exampleDe": "Meine Schule ist in der Nähe des Platzes."
+  },
+  "w0771": {
+    "exampleEs": "En el instituto estudio inglés y matemáticas.",
+    "exampleDe": "Auf dem Gymnasium lerne ich Englisch und Mathematik."
+  },
+  "w0772": {
+    "exampleEs": "Estudia Medicina en la Universidad de Salamanca.",
+    "exampleDe": "Sie studiert Medizin an der Universität von Salamanca."
+  },
+  "w0773": {
+    "exampleEs": "La biblioteca municipal abre hasta las ocho.",
+    "exampleDe": "Die Stadtbibliothek ist bis acht Uhr geöffnet."
+  },
+  "w0774": {
+    "exampleEs": "El museo abre de martes a domingo.",
+    "exampleDe": "Das Museum ist von Dienstag bis Sonntag geöffnet."
+  },
+  "w0775": {
+    "exampleEs": "Fuimos al teatro a ver una comedia.",
+    "exampleDe": "Wir gingen ins Theater, um eine Komödie zu sehen."
+  },
+  "w0776": {
+    "exampleEs": "¿Vamos al cine esta noche?",
+    "exampleDe": "Gehen wir heute Abend ins Kino?"
+  },
+  "w0777": {
+    "exampleEs": "Reservamos una mesa en el restaurante italiano.",
+    "exampleDe": "Wir reservieren einen Tisch im italienischen Restaurant."
+  },
+  "w0778": {
+    "exampleEs": "El bar de la esquina sirve tapas deliciosas.",
+    "exampleDe": "Die Bar an der Ecke serviert köstliche Tapas."
+  },
+  "w0779": {
+    "exampleEs": "Desayunamos en una cafetería junto a la estación.",
+    "exampleDe": "Wir frühstücken in einem Café neben dem Bahnhof."
+  },
+  "w0780": {
+    "exampleEs": "El hotel tiene una piscina en la azotea.",
+    "exampleDe": "Das Hotel hat einen Pool auf dem Dach."
+  },
+  "w0781": {
+    "exampleEs": "Pasamos la noche en un albergue juvenil.",
+    "exampleDe": "Wir übernachteten in einer Jugendherberge."
+  },
+  "w0782": {
+    "exampleEs": "El tren sale de la estación a las ocho.",
+    "exampleDe": "Der Zug fährt um acht Uhr vom Bahnhof ab."
+  },
+  "w0783": {
+    "exampleEs": "Tuvimos que llegar al aeropuerto muy temprano.",
+    "exampleDe": "Wir mussten sehr früh am Flughafen sein."
+  },
+  "w0784": {
+    "exampleEs": "Los barcos pesqueros vuelven al puerto por la tarde.",
+    "exampleDe": "Die Fischerboote kehren am Nachmittag in den Hafen zurück."
+  },
+  "w0785": {
+    "exampleEs": "La parada del autobús está frente a mi casa.",
+    "exampleDe": "Die Bushaltestelle ist gegenüber von meinem Haus."
+  },
+  "w0786": {
+    "exampleEs": "Voy al trabajo en metro cada día.",
+    "exampleDe": "Ich fahre jeden Tag mit der U-Bahn zur Arbeit."
+  },
+  "w0787": {
+    "exampleEs": "El autobús número doce pasa cada diez minutos.",
+    "exampleDe": "Der Bus Nummer zwölf fährt alle zehn Minuten."
+  },
+  "w0788": {
+    "exampleEs": "El tren de las siete llega con retraso.",
+    "exampleDe": "Der Zug um sieben Uhr kommt verspätet an."
+  },
+  "w0789": {
+    "exampleEs": "El tranvía pasa por delante de la catedral.",
+    "exampleDe": "Die Straßenbahn fährt an der Kathedrale vorbei."
+  },
+  "w0790": {
+    "exampleEs": "Pedimos un taxi para ir al aeropuerto.",
+    "exampleDe": "Wir bestellen ein Taxi, um zum Flughafen zu fahren."
+  },
+  "w0791": {
+    "exampleEs": "Lavamos el coche todos los domingos.",
+    "exampleDe": "Wir waschen jeden Sonntag das Auto."
+  },
+  "w0792": {
+    "exampleEs": "Mi hermano va al trabajo en moto.",
+    "exampleDe": "Mein Bruder fährt mit dem Motorrad zur Arbeit."
+  },
+  "w0793": {
+    "exampleEs": "Mi bicicleta tiene una rueda pinchada.",
+    "exampleDe": "Mein Fahrrad hat einen platten Reifen."
+  },
+  "w0794": {
+    "exampleEs": "Mi hijo va al colegio en patinete.",
+    "exampleDe": "Mein Sohn fährt mit dem Roller zur Schule."
+  },
+  "w0795": {
+    "exampleEs": "El camión transporta naranjas hasta el puerto.",
+    "exampleDe": "Der Lastwagen bringt Orangen zum Hafen."
+  },
+  "w0796": {
+    "exampleEs": "La furgoneta blanca lleva paquetes al almacén.",
+    "exampleDe": "Der weiße Lieferwagen bringt Pakete zum Lager."
+  },
+  "w0797": {
+    "exampleEs": "El barco cruza el océano en cinco días.",
+    "exampleDe": "Das Schiff überquert den Ozean in fünf Tagen."
+  },
+  "w0798": {
+    "exampleEs": "El avión aterrizó sin problemas en Madrid.",
+    "exampleDe": "Das Flugzeug landete problemlos in Madrid."
+  },
+  "w0799": {
+    "exampleEs": "Un helicóptero aterrizó en el campo de fútbol.",
+    "exampleDe": "Ein Hubschrauber landete auf dem Fußballplatz."
+  },
+  "w0800": {
+    "exampleEs": "La carretera atraviesa el valle y llega hasta el pueblo.",
+    "exampleDe": "Die Landstraße durchquert das Tal und führt bis zum Dorf."
+  },
+  "w0801": {
+    "exampleEs": "La autopista tiene mucho tráfico los viernes.",
+    "exampleDe": "Auf der Autobahn ist freitags viel Verkehr."
+  },
+  "w0802": {
+    "exampleEs": "Este camino lleva directamente a la playa.",
+    "exampleDe": "Dieser Weg führt direkt zum Strand."
+  },
+  "w0803": {
+    "exampleEs": "El sendero sube por el bosque hasta la cima.",
+    "exampleDe": "Der Pfad führt durch den Wald hinauf bis zum Gipfel."
+  },
+  "w0804": {
+    "exampleEs": "El puente nuevo cruza el río por el centro.",
+    "exampleDe": "Die neue Brücke überquert den Fluss im Zentrum."
+  },
+  "w0805": {
+    "exampleEs": "Atravesamos el túnel en menos de un minuto.",
+    "exampleDe": "Wir durchquerten den Tunnel in weniger als einer Minute."
+  },
+  "w0806": {
+    "exampleEs": "Espera a que el semáforo se ponga verde.",
+    "exampleDe": "Warte, bis die Ampel grün wird."
+  },
+  "w0807": {
+    "exampleEs": "La señal prohíbe girar a la derecha.",
+    "exampleDe": "Das Schild verbietet das Rechtsabbiegen."
+  },
+  "w0808": {
+    "exampleEs": "Los peatones deben caminar por la acera.",
+    "exampleDe": "Fußgänger müssen auf dem Bürgersteig gehen."
+  },
+  "w0809": {
+    "exampleEs": "El aparcamiento del centro está siempre lleno.",
+    "exampleDe": "Der Parkplatz im Zentrum ist immer voll."
+  },
+  "w0810": {
+    "exampleEs": "Paramos en la gasolinera para llenar el depósito.",
+    "exampleDe": "Wir hielten an der Tankstelle, um zu tanken."
+  },
+  "w0811": {
+    "exampleEs": "Llevé el coche al taller porque hacía ruido.",
+    "exampleDe": "Ich brachte das Auto in die Werkstatt, weil es Geräusche machte."
+  },
+  "w0812": {
+    "exampleEs": "Tengo que ir al banco a cambiar dinero.",
+    "exampleDe": "Ich muss zur Bank gehen, um Geld zu wechseln."
+  },
+  "w0813": {
+    "exampleEs": "El cajero de la esquina no acepta mi tarjeta.",
+    "exampleDe": "Der Geldautomat an der Ecke nimmt meine Karte nicht an."
+  },
+  "w0814": {
+    "exampleEs": "Llevé el paquete a Correos esta mañana.",
+    "exampleDe": "Ich brachte das Paket heute Morgen zur Post."
+  },
+  "w0815": {
+    "exampleEs": "El ayuntamiento está en la plaza principal.",
+    "exampleDe": "Das Rathaus steht am Hauptplatz."
+  },
+  "w0816": {
+    "exampleEs": "La iglesia antigua tiene una torre muy alta.",
+    "exampleDe": "Die alte Kirche hat einen sehr hohen Turm."
+  },
+  "w0817": {
+    "exampleEs": "La mezquita de Córdoba atrae a muchos visitantes.",
+    "exampleDe": "Die Moschee von Córdoba zieht viele Besucher an."
+  },
+  "w0818": {
+    "exampleEs": "Visitamos una sinagoga antigua durante el viaje.",
+    "exampleDe": "Während der Reise besuchten wir eine alte Synagoge."
+  },
+  "w0819": {
+    "exampleEs": "El cementerio está en las afueras del pueblo.",
+    "exampleDe": "Der Friedhof liegt außerhalb des Dorfes."
+  },
+  "w0820": {
+    "exampleEs": "El estadio se llenó para el partido final.",
+    "exampleDe": "Das Stadion füllte sich für das Endspiel."
+  },
+  "w0821": {
+    "exampleEs": "La piscina municipal cierra a las ocho.",
+    "exampleDe": "Das städtische Schwimmbad schließt um acht."
+  },
+  "w0822": {
+    "exampleEs": "Voy al gimnasio tres veces por semana.",
+    "exampleDe": "Ich gehe dreimal pro Woche ins Fitnessstudio."
+  },
+  "w0823": {
+    "exampleEs": "Los niños se divierten en el parque infantil.",
+    "exampleDe": "Die Kinder haben Spaß auf dem Spielplatz."
+  },
+  "w0824": {
+    "exampleEs": "Quedamos junto a la fuente de la plaza.",
+    "exampleDe": "Wir treffen uns am Brunnen auf dem Platz."
+  },
+  "w0825": {
+    "exampleEs": "Erigieron un monumento en honor al poeta.",
+    "exampleDe": "Zu Ehren des Dichters errichteten sie ein Denkmal."
+  },
+  "w0826": {
+    "exampleEs": "El castillo medieval se alza sobre la colina.",
+    "exampleDe": "Die mittelalterliche Burg erhebt sich auf dem Hügel."
+  },
+  "w0827": {
+    "exampleEs": "La muralla antigua rodea todo el casco histórico.",
+    "exampleDe": "Die alte Stadtmauer umgibt die gesamte Altstadt."
+  },
+  "w0828": {
+    "exampleEs": "La torre de la catedral domina la ciudad.",
+    "exampleDe": "Der Turm der Kathedrale überragt die Stadt."
+  },
+  "w0829": {
+    "exampleEs": "El faro guía a los barcos durante la noche.",
+    "exampleDe": "Der Leuchtturm weist den Schiffen nachts den Weg."
+  },
+  "w0830": {
+    "exampleEs": "Pasamos toda la tarde en la playa.",
+    "exampleDe": "Wir verbrachten den ganzen Nachmittag am Strand."
+  },
+  "w0831": {
+    "exampleEs": "Caminamos por el paseo marítimo al atardecer.",
+    "exampleDe": "Wir gingen bei Sonnenuntergang die Strandpromenade entlang."
+  },
+  "w0832": {
+    "exampleEs": "El río atraviesa la ciudad de norte a sur.",
+    "exampleDe": "Der Fluss durchquert die Stadt von Norden nach Süden."
+  },
+  "w0833": {
+    "exampleEs": "Nos gusta nadar en el lago en verano.",
+    "exampleDe": "Im Sommer schwimmen wir gern im See."
+  },
+  "w0834": {
+    "exampleEs": "La montaña está cubierta de nieve en invierno.",
+    "exampleDe": "Der Berg ist im Winter mit Schnee bedeckt."
+  },
+  "w0835": {
+    "exampleEs": "Desde la colina se domina todo el valle.",
+    "exampleDe": "Vom Hügel aus überblickt man das ganze Tal."
+  },
+  "w0836": {
+    "exampleEs": "El valle está rodeado de montañas altas.",
+    "exampleDe": "Das Tal ist von hohen Bergen umgeben."
+  },
+  "w0837": {
+    "exampleEs": "Mucha gente va al bosque a recoger setas.",
+    "exampleDe": "Viele Leute gehen in den Wald, um Pilze zu sammeln."
+  },
+  "w0838": {
+    "exampleEs": "Mis padres tienen una casa en el campo.",
+    "exampleDe": "Meine Eltern haben ein Haus auf dem Land."
+  },
+  "w0839": {
+    "exampleEs": "Los niños dieron de comer a las gallinas en la granja.",
+    "exampleDe": "Die Kinder fütterten auf dem Bauernhof die Hühner."
+  },
+  "w0840": {
+    "exampleEs": "El polígono industrial está a las afueras de la ciudad.",
+    "exampleDe": "Das Gewerbegebiet liegt am Stadtrand."
+  },
+  "w0841": {
+    "exampleEs": "Cruzamos la frontera con el pasaporte en la mano.",
+    "exampleDe": "Wir überquerten die Grenze mit dem Reisepass in der Hand."
+  },
+  "w0842": {
+    "exampleEs": "La aduana revisó nuestro equipaje con cuidado.",
+    "exampleDe": "Der Zoll kontrollierte unser Gepäck sorgfältig."
+  },
+  "w0843": {
+    "exampleEs": "¿Me escribes tu dirección completa, por favor?",
+    "exampleDe": "Schreibst du mir bitte deine vollständige Adresse?"
+  },
+  "w0844": {
+    "exampleEs": "Consultamos el mapa para encontrar el museo.",
+    "exampleDe": "Wir schauten auf der Karte nach, um das Museum zu finden."
+  },
+  "w0845": {
+    "exampleEs": "El plano de la ciudad marca todas las líneas de metro.",
+    "exampleDe": "Der Stadtplan zeigt alle U-Bahn-Linien."
+  },
+  "w0846": {
+    "exampleEs": "Compré un billete de tren para Sevilla.",
+    "exampleDe": "Ich kaufte eine Fahrkarte für den Zug nach Sevilla."
+  },
+  "w0847": {
+    "exampleEs": "Pago el billete de autobús con tarjeta.",
+    "exampleDe": "Ich bezahle die Busfahrkarte mit Karte."
+  },
+  "w0848": {
+    "exampleEs": "El transporte público de esta ciudad es excelente.",
+    "exampleDe": "Der öffentliche Verkehr in dieser Stadt ist ausgezeichnet."
+  },
+  "w0849": {
+    "exampleEs": "Nuestro viaje a Galicia duró una semana.",
+    "exampleDe": "Unsere Reise nach Galicien dauerte eine Woche."
+  },
+  "w0850": {
+    "exampleEs": "Me encanta viajar en tren por Europa.",
+    "exampleDe": "Ich reise sehr gern mit dem Zug durch Europa."
+  },
+  "w0851": {
+    "exampleEs": "Mi tía conduce con mucha prudencia.",
+    "exampleDe": "Meine Tante fährt sehr vorsichtig."
+  },
+  "w0852": {
+    "exampleEs": "No se puede aparcar delante de la farmacia.",
+    "exampleDe": "Vor der Apotheke darf man nicht parken."
+  },
+  "w0853": {
+    "exampleEs": "Me gusta caminar junto al río por la mañana.",
+    "exampleDe": "Ich gehe morgens gern am Fluss entlang."
+  },
+  "w0854": {
+    "exampleEs": "Corro media hora cada mañana antes del desayuno.",
+    "exampleDe": "Ich laufe jeden Morgen eine halbe Stunde vor dem Frühstück."
+  },
+  "w0855": {
+    "exampleEs": "Esperamos el autobús desde hace veinte minutos.",
+    "exampleDe": "Wir warten seit zwanzig Minuten auf den Bus."
+  },
+  "w0856": {
+    "exampleEs": "El tren llegó a la estación con retraso.",
+    "exampleDe": "Der Zug kam verspätet am Bahnhof an."
+  },
+  "w0857": {
+    "exampleEs": "¿Salimos a cenar esta noche?",
+    "exampleDe": "Gehen wir heute Abend zum Essen aus?"
+  },
+  "w0858": {
+    "exampleEs": "Partimos hacia Madrid mañana a primera hora.",
+    "exampleDe": "Wir reisen morgen in aller Frühe nach Madrid ab."
+  },
+  "w0859": {
+    "exampleEs": "Volvemos a casa después de las vacaciones.",
+    "exampleDe": "Nach dem Urlaub kehren wir nach Hause zurück."
+  },
+  "w0860": {
+    "exampleEs": "Voy al mercado con mi vecina.",
+    "exampleDe": "Ich gehe mit meiner Nachbarin zum Markt."
+  },
+  "w0861": {
+    "exampleEs": "¿Vienes a la fiesta con nosotros?",
+    "exampleDe": "Kommst du mit uns zur Feier?"
+  },
+  "w0862": {
+    "exampleEs": "Cruza la calle cuando el semáforo esté verde.",
+    "exampleDe": "Überquere die Straße, wenn die Ampel grün ist."
+  },
+  "w0863": {
+    "exampleEs": "Gira a la derecha después del semáforo.",
+    "exampleDe": "Biege nach der Ampel rechts ab."
+  },
+  "w0864": {
+    "exampleEs": "Sigue recto durante dos calles y luego gira a la izquierda.",
+    "exampleDe": "Gehe zwei Straßen geradeaus weiter und biege dann links ab."
+  },
+  "w0865": {
+    "exampleEs": "El autobús paró junto a la escuela.",
+    "exampleDe": "Der Bus hielt neben der Schule an."
+  },
+  "w0866": {
+    "exampleEs": "Subimos al tren justo antes de que cerraran las puertas.",
+    "exampleDe": "Wir stiegen in den Zug ein, kurz bevor sich die Türen schlossen."
+  },
+  "w0867": {
+    "exampleEs": "Bajamos del autobús en la última parada.",
+    "exampleDe": "Wir stiegen an der letzten Haltestelle aus dem Bus aus."
+  }
+}

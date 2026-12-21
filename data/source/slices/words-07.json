@@ -1,0 +1,1580 @@
+[
+  {
+    "id": "w1462",
+    "es": "ser",
+    "de": "sein",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1463",
+    "es": "estar",
+    "de": "sein/sich befinden",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1464",
+    "es": "haber",
+    "de": "haben/es geben",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1465",
+    "es": "tener",
+    "de": "haben",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1466",
+    "es": "hacer",
+    "de": "machen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1467",
+    "es": "decir",
+    "de": "sagen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1468",
+    "es": "oír",
+    "de": "hören",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1469",
+    "es": "escuchar",
+    "de": "zuhören",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1470",
+    "es": "hablar",
+    "de": "sprechen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1471",
+    "es": "callar",
+    "de": "schweigen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1472",
+    "es": "aprender",
+    "de": "lernen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1473",
+    "es": "enseñar",
+    "de": "lehren",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1474",
+    "es": "estudiar",
+    "de": "studieren",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1475",
+    "es": "trabajar",
+    "de": "arbeiten",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1476",
+    "es": "descansar",
+    "de": "ausruhen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1477",
+    "es": "jugar",
+    "de": "spielen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1478",
+    "es": "nadar",
+    "de": "schwimmen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1479",
+    "es": "saltar",
+    "de": "springen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1480",
+    "es": "dormir",
+    "de": "schlafen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1481",
+    "es": "despertar",
+    "de": "aufwachen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1482",
+    "es": "levantar",
+    "de": "aufstehen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1483",
+    "es": "sentar",
+    "de": "setzen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1484",
+    "es": "acostar",
+    "de": "ins Bett legen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1485",
+    "es": "poner",
+    "de": "legen/stellen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1486",
+    "es": "llevar",
+    "de": "tragen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1487",
+    "es": "traer",
+    "de": "bringen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1488",
+    "es": "deber",
+    "de": "müssen/schulden",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1489",
+    "es": "poder",
+    "de": "können",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1490",
+    "es": "querer",
+    "de": "wollen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1491",
+    "es": "saber",
+    "de": "wissen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1492",
+    "es": "conocer",
+    "de": "kennen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1493",
+    "es": "pensar",
+    "de": "denken",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1494",
+    "es": "creer",
+    "de": "glauben",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1495",
+    "es": "recordar",
+    "de": "erinnern",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1496",
+    "es": "olvidar",
+    "de": "vergessen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1497",
+    "es": "entender",
+    "de": "verstehen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1498",
+    "es": "comprender",
+    "de": "begreifen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1499",
+    "es": "preguntar",
+    "de": "fragen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1500",
+    "es": "responder",
+    "de": "antworten",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1501",
+    "es": "contestar",
+    "de": "antworten",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1502",
+    "es": "llamar",
+    "de": "rufen/anrufen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1503",
+    "es": "charlar",
+    "de": "plaudern",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1504",
+    "es": "discutir",
+    "de": "diskutieren",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1505",
+    "es": "pelear",
+    "de": "streiten",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1506",
+    "es": "ayudar",
+    "de": "helfen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1507",
+    "es": "cuidar",
+    "de": "pflegen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1508",
+    "es": "proteger",
+    "de": "schützen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1509",
+    "es": "defender",
+    "de": "verteidigen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1510",
+    "es": "atacar",
+    "de": "angreifen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1511",
+    "es": "huir",
+    "de": "fliehen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1512",
+    "es": "escapar",
+    "de": "entkommen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1513",
+    "es": "buscar",
+    "de": "suchen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1514",
+    "es": "encontrar",
+    "de": "finden",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1515",
+    "es": "perder",
+    "de": "verlieren",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1516",
+    "es": "ganar",
+    "de": "gewinnen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1517",
+    "es": "conseguir",
+    "de": "erreichen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1518",
+    "es": "lograr",
+    "de": "schaffen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1519",
+    "es": "intentar",
+    "de": "versuchen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1520",
+    "es": "empezar",
+    "de": "beginnen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1521",
+    "es": "comenzar",
+    "de": "anfangen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1522",
+    "es": "terminar",
+    "de": "beenden",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1523",
+    "es": "acabar",
+    "de": "enden",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1524",
+    "es": "continuar",
+    "de": "fortsetzen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1525",
+    "es": "seguir",
+    "de": "folgen/weitermachen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1526",
+    "es": "detener",
+    "de": "stoppen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1527",
+    "es": "cambiar",
+    "de": "ändern",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1528",
+    "es": "mover",
+    "de": "bewegen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1529",
+    "es": "girar",
+    "de": "drehen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1530",
+    "es": "regresar",
+    "de": "zurückkommen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1531",
+    "es": "pasar",
+    "de": "vorbeigehen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1532",
+    "es": "quedarse",
+    "de": "bleiben",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1533",
+    "es": "morir",
+    "de": "sterben",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1534",
+    "es": "nacer",
+    "de": "geboren werden",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1535",
+    "es": "crecer",
+    "de": "wachsen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1536",
+    "es": "envejecer",
+    "de": "altern",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1537",
+    "es": "casarse",
+    "de": "heiraten",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1538",
+    "es": "divorciarse",
+    "de": "sich scheiden lassen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1539",
+    "es": "enamorarse",
+    "de": "sich verlieben",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1540",
+    "es": "amar",
+    "de": "lieben",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1541",
+    "es": "odiar",
+    "de": "hassen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1542",
+    "es": "gustar",
+    "de": "gefallen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1543",
+    "es": "encantar",
+    "de": "begeistern",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1544",
+    "es": "interesar",
+    "de": "interessieren",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1545",
+    "es": "molestar",
+    "de": "stören",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1546",
+    "es": "doler",
+    "de": "wehtun",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1547",
+    "es": "cansar",
+    "de": "ermüden",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1548",
+    "es": "aburrir",
+    "de": "langweilen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1549",
+    "es": "divertir",
+    "de": "unterhalten",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1550",
+    "es": "reír",
+    "de": "lachen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1551",
+    "es": "llorar",
+    "de": "weinen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1552",
+    "es": "sonreír",
+    "de": "lächeln",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1553",
+    "es": "saludar",
+    "de": "grüßen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1554",
+    "es": "despedir",
+    "de": "verabschieden",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1555",
+    "es": "presentar",
+    "de": "vorstellen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1556",
+    "es": "visitar",
+    "de": "besuchen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1557",
+    "es": "recibir",
+    "de": "empfangen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1558",
+    "es": "aceptar",
+    "de": "annehmen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1559",
+    "es": "rechazar",
+    "de": "ablehnen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1560",
+    "es": "permitir",
+    "de": "erlauben",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1561",
+    "es": "prohibir",
+    "de": "verbieten",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1562",
+    "es": "obligar",
+    "de": "zwingen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1563",
+    "es": "dejar",
+    "de": "lassen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1564",
+    "es": "prestar",
+    "de": "leihen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1565",
+    "es": "pedir",
+    "de": "bitten/bestellen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1566",
+    "es": "dar",
+    "de": "geben",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1567",
+    "es": "enviar",
+    "de": "senden",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1568",
+    "es": "mandar",
+    "de": "schicken",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1569",
+    "es": "guardar",
+    "de": "aufbewahren",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1570",
+    "es": "conservar",
+    "de": "erhalten",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1571",
+    "es": "tirar",
+    "de": "wegwerfen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1572",
+    "es": "romper",
+    "de": "zerbrechen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1573",
+    "es": "arreglar",
+    "de": "reparieren",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1574",
+    "es": "reparar",
+    "de": "reparieren",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1575",
+    "es": "construir",
+    "de": "bauen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1576",
+    "es": "destruir",
+    "de": "zerstören",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1577",
+    "es": "crear",
+    "de": "erschaffen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1578",
+    "es": "inventar",
+    "de": "erfinden",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1579",
+    "es": "diseñar",
+    "de": "entwerfen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1580",
+    "es": "imprimir",
+    "de": "drucken",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1581",
+    "es": "copiar",
+    "de": "kopieren",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1582",
+    "es": "pegar",
+    "de": "kleben",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1583",
+    "es": "cortar",
+    "de": "schneiden",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1584",
+    "es": "secar",
+    "de": "trocknen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1585",
+    "es": "ordenar",
+    "de": "ordnen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1586",
+    "es": "llenar",
+    "de": "füllen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1587",
+    "es": "vaciar",
+    "de": "leeren",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1588",
+    "es": "conectar",
+    "de": "verbinden",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1589",
+    "es": "desconectar",
+    "de": "trennen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1590",
+    "es": "funcionar",
+    "de": "funktionieren",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1591",
+    "es": "fallar",
+    "de": "versagen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1592",
+    "es": "medir",
+    "de": "messen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1593",
+    "es": "pesar",
+    "de": "wiegen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1594",
+    "es": "contar",
+    "de": "zählen/erzählen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1595",
+    "es": "calcular",
+    "de": "berechnen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1596",
+    "es": "sumar",
+    "de": "addieren",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1597",
+    "es": "restar",
+    "de": "subtrahieren",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1598",
+    "es": "multiplicar",
+    "de": "multiplizieren",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1599",
+    "es": "dividir",
+    "de": "teilen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1600",
+    "es": "comparar",
+    "de": "vergleichen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1601",
+    "es": "elegir",
+    "de": "wählen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1602",
+    "es": "escoger",
+    "de": "auswählen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1603",
+    "es": "decidir",
+    "de": "entscheiden",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1604",
+    "es": "resolver",
+    "de": "lösen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1605",
+    "es": "solucionar",
+    "de": "lösen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1606",
+    "es": "explicar",
+    "de": "erklären",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1607",
+    "es": "describir",
+    "de": "beschreiben",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1608",
+    "es": "narrar",
+    "de": "erzählen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1609",
+    "es": "traducir",
+    "de": "übersetzen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1610",
+    "es": "corregir",
+    "de": "korrigieren",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1611",
+    "es": "repetir",
+    "de": "wiederholen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1612",
+    "es": "practicar",
+    "de": "üben",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1613",
+    "es": "mejorar",
+    "de": "verbessern",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1614",
+    "es": "empeorar",
+    "de": "verschlechtern",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1615",
+    "es": "aumentar",
+    "de": "erhöhen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1616",
+    "es": "disminuir",
+    "de": "verringern",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1617",
+    "es": "reducir",
+    "de": "reduzieren",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1618",
+    "es": "mantener",
+    "de": "erhalten",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1619",
+    "es": "sostener",
+    "de": "stützen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1620",
+    "es": "apoyar",
+    "de": "unterstützen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1621",
+    "es": "colaborar",
+    "de": "zusammenarbeiten",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1622",
+    "es": "participar",
+    "de": "teilnehmen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1623",
+    "es": "organizar",
+    "de": "organisieren",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1624",
+    "es": "planificar",
+    "de": "planen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1625",
+    "es": "preparar",
+    "de": "vorbereiten",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1626",
+    "es": "celebrar",
+    "de": "feiern",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1627",
+    "es": "festejar",
+    "de": "feiern",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1628",
+    "es": "agradecer",
+    "de": "danken",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1629",
+    "es": "perdonar",
+    "de": "verzeihen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1630",
+    "es": "disculpar",
+    "de": "entschuldigen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1631",
+    "es": "prometer",
+    "de": "versprechen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1632",
+    "es": "cumplir",
+    "de": "erfüllen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1633",
+    "es": "mentir",
+    "de": "lügen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1634",
+    "es": "engañar",
+    "de": "täuschen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1635",
+    "es": "robar",
+    "de": "stehlen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1636",
+    "es": "matar",
+    "de": "töten",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1637",
+    "es": "curar",
+    "de": "heilen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1638",
+    "es": "sanar",
+    "de": "gesunden",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1639",
+    "es": "salvar",
+    "de": "retten",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1640",
+    "es": "rescatar",
+    "de": "retten",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1641",
+    "es": "acompañar",
+    "de": "begleiten",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1642",
+    "es": "perseguir",
+    "de": "verfolgen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1643",
+    "es": "alcanzar",
+    "de": "erreichen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1644",
+    "es": "superar",
+    "de": "überwinden",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1645",
+    "es": "competir",
+    "de": "konkurrieren",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1646",
+    "es": "empatar",
+    "de": "unentschieden spielen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1647",
+    "es": "apostar",
+    "de": "wetten",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1648",
+    "es": "arriesgar",
+    "de": "riskieren",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1649",
+    "es": "esforzarse",
+    "de": "sich anstrengen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1650",
+    "es": "rendirse",
+    "de": "aufgeben",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1651",
+    "es": "relajarse",
+    "de": "entspannen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1652",
+    "es": "disfrutar",
+    "de": "genießen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1653",
+    "es": "divertirse",
+    "de": "sich amüsieren",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1654",
+    "es": "aburrirse",
+    "de": "sich langweilen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1655",
+    "es": "enfadarse",
+    "de": "sich ärgern",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1656",
+    "es": "alegrarse",
+    "de": "sich freuen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1657",
+    "es": "sorprenderse",
+    "de": "sich wundern",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1658",
+    "es": "asustarse",
+    "de": "sich erschrecken",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1659",
+    "es": "preocuparse",
+    "de": "sich sorgen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1660",
+    "es": "tranquilizarse",
+    "de": "sich beruhigen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1661",
+    "es": "acostumbrarse",
+    "de": "sich gewöhnen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1662",
+    "es": "adaptarse",
+    "de": "sich anpassen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1663",
+    "es": "evolucionar",
+    "de": "sich entwickeln",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1664",
+    "es": "desarrollarse",
+    "de": "sich entwickeln",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1665",
+    "es": "aparecer",
+    "de": "erscheinen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1666",
+    "es": "desaparecer",
+    "de": "verschwinden",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1667",
+    "es": "existir",
+    "de": "existieren",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1668",
+    "es": "ocurrir",
+    "de": "geschehen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1669",
+    "es": "suceder",
+    "de": "passieren",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1670",
+    "es": "resultar",
+    "de": "sich ergeben",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1671",
+    "es": "parecer",
+    "de": "scheinen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1672",
+    "es": "significar",
+    "de": "bedeuten",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1673",
+    "es": "valer",
+    "de": "wert sein",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1674",
+    "es": "costar",
+    "de": "kosten",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1675",
+    "es": "durar",
+    "de": "dauern",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1676",
+    "es": "faltar",
+    "de": "fehlen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1677",
+    "es": "sobrar",
+    "de": "übrig bleiben",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1678",
+    "es": "bastar",
+    "de": "genügen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1679",
+    "es": "apetecer",
+    "de": "Lust haben",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1680",
+    "es": "picar",
+    "de": "jucken/stechen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1681",
+    "es": "arder",
+    "de": "brennen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1682",
+    "es": "oler",
+    "de": "riechen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1683",
+    "es": "tocar",
+    "de": "berühren",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1684",
+    "es": "sentir",
+    "de": "fühlen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1685",
+    "es": "notar",
+    "de": "bemerken",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1686",
+    "es": "percibir",
+    "de": "wahrnehmen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1687",
+    "es": "imaginar",
+    "de": "sich vorstellen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1688",
+    "es": "soñar",
+    "de": "träumen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1689",
+    "es": "desear",
+    "de": "wünschen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1690",
+    "es": "esperar",
+    "de": "hoffen/warten",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1691",
+    "es": "temer",
+    "de": "fürchten",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1692",
+    "es": "dudar",
+    "de": "zweifeln",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1693",
+    "es": "confiar",
+    "de": "vertrauen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1694",
+    "es": "reflexionar",
+    "de": "nachdenken",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1695",
+    "es": "meditar",
+    "de": "meditieren",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1696",
+    "es": "memorizar",
+    "de": "auswendig lernen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1697",
+    "es": "investigar",
+    "de": "untersuchen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1698",
+    "es": "descubrir",
+    "de": "entdecken",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1699",
+    "es": "producir",
+    "de": "produzieren",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1700",
+    "es": "fabricar",
+    "de": "herstellen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1701",
+    "es": "negociar",
+    "de": "verhandeln",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1702",
+    "es": "acordar",
+    "de": "vereinbaren",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1703",
+    "es": "firmar",
+    "de": "unterschreiben",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1704",
+    "es": "colgar",
+    "de": "aufhängen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1705",
+    "es": "descolgar",
+    "de": "abhängen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1706",
+    "es": "observar",
+    "de": "beobachten",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1707",
+    "es": "contemplar",
+    "de": "betrachten",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1708",
+    "es": "vigilar",
+    "de": "bewachen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1709",
+    "es": "cobrar",
+    "de": "kassieren",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1710",
+    "es": "compartir",
+    "de": "teilen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1711",
+    "es": "repartir",
+    "de": "verteilen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1712",
+    "es": "ahorrar",
+    "de": "sparen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1713",
+    "es": "gastar",
+    "de": "ausgeben",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1714",
+    "es": "invertir",
+    "de": "investieren",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1715",
+    "es": "alquilar",
+    "de": "vermieten/mieten",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1716",
+    "es": "contratar",
+    "de": "einstellen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1717",
+    "es": "despedir",
+    "de": "entlassen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1718",
+    "es": "jubilarse",
+    "de": "in Rente gehen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1719",
+    "es": "educar",
+    "de": "erziehen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1720",
+    "es": "criar",
+    "de": "großziehen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1721",
+    "es": "alimentar",
+    "de": "ernähren",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1722",
+    "es": "peinar",
+    "de": "kämmen",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1723",
+    "es": "afeitar",
+    "de": "rasieren",
+    "topic": "Wichtige Verben"
+  },
+  {
+    "id": "w1724",
+    "es": "maquillar",
+    "de": "schminken",
+    "topic": "Wichtige Verben"
+  }
+]

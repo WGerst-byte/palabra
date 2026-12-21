@@ -1,0 +1,2120 @@
+[
+  {
+    "id": "w0296",
+    "es": "cuerpo",
+    "de": "Körper",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0297",
+    "es": "cabeza",
+    "de": "Kopf",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0298",
+    "es": "cara",
+    "de": "Gesicht",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0299",
+    "es": "frente",
+    "de": "Stirn",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0300",
+    "es": "ceja",
+    "de": "Augenbraue",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0301",
+    "es": "ojo",
+    "de": "Auge",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0302",
+    "es": "pestaña",
+    "de": "Wimper",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0303",
+    "es": "nariz",
+    "de": "Nase",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0304",
+    "es": "boca",
+    "de": "Mund",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0305",
+    "es": "labio",
+    "de": "Lippe",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0306",
+    "es": "diente",
+    "de": "Zahn",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0307",
+    "es": "lengua",
+    "de": "Zunge",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0308",
+    "es": "oreja",
+    "de": "Ohr",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0309",
+    "es": "cuello",
+    "de": "Hals",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0310",
+    "es": "hombro",
+    "de": "Schulter",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0311",
+    "es": "brazo",
+    "de": "Arm",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0312",
+    "es": "codo",
+    "de": "Ellenbogen",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0313",
+    "es": "mano",
+    "de": "Hand",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0314",
+    "es": "dedo",
+    "de": "Finger",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0315",
+    "es": "uña",
+    "de": "Nagel",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0316",
+    "es": "pecho",
+    "de": "Brust",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0317",
+    "es": "espalda",
+    "de": "Rücken",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0318",
+    "es": "cintura",
+    "de": "Taille",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0319",
+    "es": "cadera",
+    "de": "Hüfte",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0320",
+    "es": "pierna",
+    "de": "Bein",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0321",
+    "es": "rodilla",
+    "de": "Knie",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0322",
+    "es": "pie",
+    "de": "Fuß",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0323",
+    "es": "tobillo",
+    "de": "Knöchel",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0324",
+    "es": "piel",
+    "de": "Haut",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0325",
+    "es": "hueso",
+    "de": "Knochen",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0326",
+    "es": "músculo",
+    "de": "Muskel",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0327",
+    "es": "sangre",
+    "de": "Blut",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0328",
+    "es": "corazón",
+    "de": "Herz",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0329",
+    "es": "pulmón",
+    "de": "Lunge",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0330",
+    "es": "estómago",
+    "de": "Magen",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0331",
+    "es": "hígado",
+    "de": "Leber",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0332",
+    "es": "riñón",
+    "de": "Niere",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0333",
+    "es": "cerebro",
+    "de": "Gehirn",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0334",
+    "es": "nervio",
+    "de": "Nerv",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0335",
+    "es": "vena",
+    "de": "Vene",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0336",
+    "es": "pelo",
+    "de": "Haar",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0337",
+    "es": "cabello",
+    "de": "Haar",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0338",
+    "es": "barba",
+    "de": "Bart",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0339",
+    "es": "bigote",
+    "de": "Schnurrbart",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0340",
+    "es": "salud",
+    "de": "Gesundheit",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0341",
+    "es": "enfermedad",
+    "de": "Krankheit",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0342",
+    "es": "dolor",
+    "de": "Schmerz",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0343",
+    "es": "fiebre",
+    "de": "Fieber",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0344",
+    "es": "tos",
+    "de": "Husten",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0345",
+    "es": "resfriado",
+    "de": "Erkältung",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0346",
+    "es": "gripe",
+    "de": "Grippe",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0347",
+    "es": "alergia",
+    "de": "Allergie",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0348",
+    "es": "herida",
+    "de": "Wunde",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0349",
+    "es": "cicatriz",
+    "de": "Narbe",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0350",
+    "es": "medicina",
+    "de": "Medizin",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0351",
+    "es": "pastilla",
+    "de": "Tablette",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0352",
+    "es": "receta",
+    "de": "Rezept",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0353",
+    "es": "hospital",
+    "de": "Krankenhaus",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0354",
+    "es": "clínica",
+    "de": "Klinik",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0355",
+    "es": "enfermería",
+    "de": "Pflegestation",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0356",
+    "es": "ambulancia",
+    "de": "Krankenwagen",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0357",
+    "es": "urgencia",
+    "de": "Notfall",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0358",
+    "es": "cita",
+    "de": "Termin",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0359",
+    "es": "tratamiento",
+    "de": "Behandlung",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0360",
+    "es": "operación",
+    "de": "Operation",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0361",
+    "es": "vacuna",
+    "de": "Impfung",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0362",
+    "es": "análisis",
+    "de": "Analyse",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0363",
+    "es": "radiografía",
+    "de": "Röntgenbild",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0364",
+    "es": "terapia",
+    "de": "Therapie",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0365",
+    "es": "dieta",
+    "de": "Diät",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0366",
+    "es": "ejercicio",
+    "de": "Bewegung",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0367",
+    "es": "descanso",
+    "de": "Ruhe",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0368",
+    "es": "sueño",
+    "de": "Schlaf",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0369",
+    "es": "hambre",
+    "de": "Hunger",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0370",
+    "es": "sed",
+    "de": "Durst",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0371",
+    "es": "cansancio",
+    "de": "Müdigkeit",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0372",
+    "es": "energía",
+    "de": "Energie",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0373",
+    "es": "fuerza",
+    "de": "Kraft",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0374",
+    "es": "debilidad",
+    "de": "Schwäche",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0375",
+    "es": "bienestar",
+    "de": "Wohlbefinden",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0376",
+    "es": "estrés",
+    "de": "Stress",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0377",
+    "es": "ansiedad",
+    "de": "Angst",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0378",
+    "es": "depresión",
+    "de": "Depression",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0379",
+    "es": "higiene",
+    "de": "Hygiene",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0380",
+    "es": "limpieza",
+    "de": "Sauberkeit",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0381",
+    "es": "cuidado",
+    "de": "Pflege",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0382",
+    "es": "prevención",
+    "de": "Vorbeugung",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0383",
+    "es": "recuperación",
+    "de": "Genesung",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0384",
+    "es": "síntoma",
+    "de": "Symptom",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0385",
+    "es": "diagnóstico",
+    "de": "Diagnose",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0386",
+    "es": "saludable",
+    "de": "gesund",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0387",
+    "es": "enfermo",
+    "de": "krank",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0388",
+    "es": "sano",
+    "de": "gesund",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0389",
+    "es": "herido",
+    "de": "verletzt",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0390",
+    "es": "dolorido",
+    "de": "schmerzend",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0391",
+    "es": "cansado",
+    "de": "müde",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0392",
+    "es": "descansado",
+    "de": "ausgeruht",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0393",
+    "es": "fuerte",
+    "de": "stark",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0394",
+    "es": "débil",
+    "de": "schwach",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0395",
+    "es": "mareado",
+    "de": "schwindelig",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0396",
+    "es": "embarazada",
+    "de": "schwanger",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0397",
+    "es": "discapacidad",
+    "de": "Behinderung",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0398",
+    "es": "invidente",
+    "de": "blind",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0399",
+    "es": "sordo",
+    "de": "taub",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0400",
+    "es": "mudo",
+    "de": "stumm",
+    "topic": "Körper und Gesundheit"
+  },
+  {
+    "id": "w0401",
+    "es": "ropa",
+    "de": "Kleidung",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0402",
+    "es": "camisa",
+    "de": "Hemd",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0403",
+    "es": "camiseta",
+    "de": "T-Shirt",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0404",
+    "es": "blusa",
+    "de": "Bluse",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0405",
+    "es": "jersey",
+    "de": "Pullover",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0406",
+    "es": "sudadera",
+    "de": "Sweatshirt",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0407",
+    "es": "chaqueta",
+    "de": "Jacke",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0408",
+    "es": "abrigo",
+    "de": "Mantel",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0409",
+    "es": "impermeable",
+    "de": "Regenmantel",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0410",
+    "es": "traje",
+    "de": "Anzug",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0411",
+    "es": "vestido",
+    "de": "Kleid",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0412",
+    "es": "falda",
+    "de": "Rock",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0413",
+    "es": "pantalón",
+    "de": "Hose",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0414",
+    "es": "vaqueros",
+    "de": "Jeans",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0415",
+    "es": "shorts",
+    "de": "Shorts",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0416",
+    "es": "calcetines",
+    "de": "Socken",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0417",
+    "es": "medias",
+    "de": "Strümpfe",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0418",
+    "es": "zapatos",
+    "de": "Schuhe",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0419",
+    "es": "zapatillas",
+    "de": "Turnschuhe",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0420",
+    "es": "botas",
+    "de": "Stiefel",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0421",
+    "es": "sandalias",
+    "de": "Sandalen",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0422",
+    "es": "cinturón",
+    "de": "Gürtel",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0423",
+    "es": "corbata",
+    "de": "Krawatte",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0424",
+    "es": "bufanda",
+    "de": "Schal",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0425",
+    "es": "guantes",
+    "de": "Handschuhe",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0426",
+    "es": "gorro",
+    "de": "Mütze",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0427",
+    "es": "sombrero",
+    "de": "Hut",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0428",
+    "es": "gorra",
+    "de": "Kappe",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0429",
+    "es": "pañuelo",
+    "de": "Taschentuch/Halstuch",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0430",
+    "es": "bolso",
+    "de": "Tasche",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0431",
+    "es": "mochila",
+    "de": "Rucksack",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0432",
+    "es": "cartera",
+    "de": "Geldbörse",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0433",
+    "es": "maleta",
+    "de": "Koffer",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0434",
+    "es": "gafas",
+    "de": "Brille",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0435",
+    "es": "lentillas",
+    "de": "Kontaktlinsen",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0436",
+    "es": "reloj",
+    "de": "Uhr",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0437",
+    "es": "pulsera",
+    "de": "Armband",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0438",
+    "es": "collar",
+    "de": "Halskette",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0439",
+    "es": "pendiente",
+    "de": "Ohrring",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0440",
+    "es": "anillo",
+    "de": "Ring",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0441",
+    "es": "broche",
+    "de": "Brosche",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0442",
+    "es": "botón",
+    "de": "Knopf",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0443",
+    "es": "cremallera",
+    "de": "Reißverschluss",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0444",
+    "es": "bolsillo",
+    "de": "Tasche",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0445",
+    "es": "manga",
+    "de": "Ärmel",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0446",
+    "es": "cuello",
+    "de": "Kragen",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0447",
+    "es": "dobladillo",
+    "de": "Saum",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0448",
+    "es": "talla",
+    "de": "Größe",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0449",
+    "es": "color",
+    "de": "Farbe",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0450",
+    "es": "tela",
+    "de": "Stoff",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0451",
+    "es": "algodón",
+    "de": "Baumwolle",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0452",
+    "es": "lana",
+    "de": "Wolle",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0453",
+    "es": "seda",
+    "de": "Seide",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0454",
+    "es": "cuero",
+    "de": "Leder",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0455",
+    "es": "plástico",
+    "de": "Plastik",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0456",
+    "es": "lavar",
+    "de": "waschen",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0457",
+    "es": "planchar",
+    "de": "bügeln",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0458",
+    "es": "coser",
+    "de": "nähen",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0459",
+    "es": "vestir",
+    "de": "anziehen",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0460",
+    "es": "quitar",
+    "de": "ausziehen",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0461",
+    "es": "poner",
+    "de": "anziehen",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0462",
+    "es": "probar",
+    "de": "anprobieren",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0463",
+    "es": "comprar",
+    "de": "kaufen",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0464",
+    "es": "vender",
+    "de": "verkaufen",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0465",
+    "es": "nuevo",
+    "de": "neu",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0466",
+    "es": "viejo",
+    "de": "alt",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0467",
+    "es": "limpio",
+    "de": "sauber",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0468",
+    "es": "sucio",
+    "de": "schmutzig",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0469",
+    "es": "cómodo",
+    "de": "bequem",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0470",
+    "es": "elegante",
+    "de": "elegant",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0471",
+    "es": "informal",
+    "de": "informell",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0472",
+    "es": "deportivo",
+    "de": "sportlich",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0473",
+    "es": "moderno",
+    "de": "modern",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0474",
+    "es": "clásico",
+    "de": "klassisch",
+    "topic": "Kleidung und Accessoires"
+  },
+  {
+    "id": "w0475",
+    "es": "comida",
+    "de": "Essen",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0476",
+    "es": "alimento",
+    "de": "Lebensmittel",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0477",
+    "es": "desayuno",
+    "de": "Frühstück",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0478",
+    "es": "almuerzo",
+    "de": "Mittagessen",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0479",
+    "es": "cena",
+    "de": "Abendessen",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0480",
+    "es": "merienda",
+    "de": "Zwischenmahlzeit",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0481",
+    "es": "aperitivo",
+    "de": "Aperitif",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0482",
+    "es": "postre",
+    "de": "Nachtisch",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0483",
+    "es": "plato",
+    "de": "Gericht/Teller",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0484",
+    "es": "ingrediente",
+    "de": "Zutat",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0485",
+    "es": "sal",
+    "de": "Salz",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0486",
+    "es": "pimienta",
+    "de": "Pfeffer",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0487",
+    "es": "azúcar",
+    "de": "Zucker",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0488",
+    "es": "aceite",
+    "de": "Öl",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0489",
+    "es": "vinagre",
+    "de": "Essig",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0490",
+    "es": "harina",
+    "de": "Mehl",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0491",
+    "es": "pan",
+    "de": "Brot",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0492",
+    "es": "panecillo",
+    "de": "Brötchen",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0493",
+    "es": "tostada",
+    "de": "Toast",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0494",
+    "es": "bollo",
+    "de": "Gebäck",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0495",
+    "es": "pastel",
+    "de": "Kuchen",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0496",
+    "es": "tarta",
+    "de": "Torte",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0497",
+    "es": "galleta",
+    "de": "Keks",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0498",
+    "es": "bizcocho",
+    "de": "Biskuitkuchen",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0499",
+    "es": "pasta",
+    "de": "Nudeln",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0500",
+    "es": "fideos",
+    "de": "Nudeln",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0501",
+    "es": "arroz",
+    "de": "Reis",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0502",
+    "es": "patata",
+    "de": "Kartoffel",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0503",
+    "es": "patata frita",
+    "de": "Pommes frites",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0504",
+    "es": "puré",
+    "de": "Püree",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0505",
+    "es": "sopa",
+    "de": "Suppe",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0506",
+    "es": "caldo",
+    "de": "Brühe",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0507",
+    "es": "ensalada",
+    "de": "Salat",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0508",
+    "es": "verdura",
+    "de": "Gemüse",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0509",
+    "es": "vegetal",
+    "de": "Gemüse",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0510",
+    "es": "fruta",
+    "de": "Obst",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0511",
+    "es": "manzana",
+    "de": "Apfel",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0512",
+    "es": "pera",
+    "de": "Birne",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0513",
+    "es": "plátano",
+    "de": "Banane",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0514",
+    "es": "mandarina",
+    "de": "Mandarine",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0515",
+    "es": "limón",
+    "de": "Zitrone",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0516",
+    "es": "lima",
+    "de": "Limette",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0517",
+    "es": "uva",
+    "de": "Traube",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0518",
+    "es": "fresa",
+    "de": "Erdbeere",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0519",
+    "es": "frambuesa",
+    "de": "Himbeere",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0520",
+    "es": "arándano",
+    "de": "Blaubeere",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0521",
+    "es": "cereza",
+    "de": "Kirsche",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0522",
+    "es": "melocotón",
+    "de": "Pfirsich",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0523",
+    "es": "albaricoque",
+    "de": "Aprikose",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0524",
+    "es": "ciruela",
+    "de": "Pflaume",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0525",
+    "es": "kiwi",
+    "de": "Kiwi",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0526",
+    "es": "piña",
+    "de": "Ananas",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0527",
+    "es": "mango",
+    "de": "Mango",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0528",
+    "es": "melón",
+    "de": "Melone",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0529",
+    "es": "sandía",
+    "de": "Wassermelone",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0530",
+    "es": "aguacate",
+    "de": "Avocado",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0531",
+    "es": "tomate",
+    "de": "Tomate",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0532",
+    "es": "lechuga",
+    "de": "Salat",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0533",
+    "es": "pepino",
+    "de": "Gurke",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0534",
+    "es": "zanahoria",
+    "de": "Karotte",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0535",
+    "es": "cebolla",
+    "de": "Zwiebel",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0536",
+    "es": "ajo",
+    "de": "Knoblauch",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0537",
+    "es": "pimiento",
+    "de": "Paprika",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0538",
+    "es": "berenjena",
+    "de": "Aubergine",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0539",
+    "es": "calabacín",
+    "de": "Zucchini",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0540",
+    "es": "calabaza",
+    "de": "Kürbis",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0541",
+    "es": "espinaca",
+    "de": "Spinat",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0542",
+    "es": "acelga",
+    "de": "Mangold",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0543",
+    "es": "col",
+    "de": "Kohl",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0544",
+    "es": "coliflor",
+    "de": "Blumenkohl",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0545",
+    "es": "brócoli",
+    "de": "Brokkoli",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0546",
+    "es": "champiñón",
+    "de": "Champignon",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0547",
+    "es": "seta",
+    "de": "Pilz",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0548",
+    "es": "maíz",
+    "de": "Mais",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0549",
+    "es": "guisante",
+    "de": "Erbse",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0550",
+    "es": "judía",
+    "de": "Bohne",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0551",
+    "es": "lenteja",
+    "de": "Linse",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0552",
+    "es": "garbanzo",
+    "de": "Kichererbse",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0553",
+    "es": "carne",
+    "de": "Fleisch",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0554",
+    "es": "ternera",
+    "de": "Kalbfleisch",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0555",
+    "es": "cerdo",
+    "de": "Schweinefleisch",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0556",
+    "es": "pollo",
+    "de": "Huhn",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0557",
+    "es": "pavo",
+    "de": "Truthahn",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0558",
+    "es": "cordero",
+    "de": "Lamm",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0559",
+    "es": "conejo",
+    "de": "Kaninchen",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0560",
+    "es": "pescado",
+    "de": "Fisch",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0561",
+    "es": "atún",
+    "de": "Thunfisch",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0562",
+    "es": "bacalao",
+    "de": "Kabeljau",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0563",
+    "es": "marisco",
+    "de": "Meeresfrüchte",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0564",
+    "es": "gamba",
+    "de": "Garnele",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0565",
+    "es": "langostino",
+    "de": "Riesengarnele",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0566",
+    "es": "mejillón",
+    "de": "Miesmuschel",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0567",
+    "es": "almeja",
+    "de": "Venusmuschel",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0568",
+    "es": "pulpo",
+    "de": "Oktopus",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0569",
+    "es": "calamar",
+    "de": "Tintenfisch",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0570",
+    "es": "huevo",
+    "de": "Ei",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0571",
+    "es": "tortilla",
+    "de": "Omelett",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0572",
+    "es": "queso",
+    "de": "Käse",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0573",
+    "es": "leche",
+    "de": "Milch",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0574",
+    "es": "yogur",
+    "de": "Joghurt",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0575",
+    "es": "mantequilla",
+    "de": "Butter",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0576",
+    "es": "nata",
+    "de": "Sahne",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0577",
+    "es": "helado",
+    "de": "Eis",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0578",
+    "es": "miel",
+    "de": "Honig",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0579",
+    "es": "mermelada",
+    "de": "Marmelade",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0580",
+    "es": "chocolate",
+    "de": "Schokolade",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0581",
+    "es": "caramelo",
+    "de": "Bonbon",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0582",
+    "es": "dulce",
+    "de": "süß",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0583",
+    "es": "salado",
+    "de": "salzig",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0584",
+    "es": "amargo",
+    "de": "bitter",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0585",
+    "es": "ácido",
+    "de": "sauer",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0586",
+    "es": "picante",
+    "de": "scharf",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0587",
+    "es": "soso",
+    "de": "fad",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0588",
+    "es": "rico",
+    "de": "lecker",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0589",
+    "es": "delicioso",
+    "de": "köstlich",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0590",
+    "es": "sabroso",
+    "de": "schmackhaft",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0591",
+    "es": "crudo",
+    "de": "roh",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0592",
+    "es": "cocido",
+    "de": "gekocht",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0593",
+    "es": "asado",
+    "de": "gebraten",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0594",
+    "es": "frito",
+    "de": "frittiert",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0595",
+    "es": "hervido",
+    "de": "gekocht",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0596",
+    "es": "a la plancha",
+    "de": "gegrillt",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0597",
+    "es": "horno",
+    "de": "Ofen",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0598",
+    "es": "cocina",
+    "de": "Küche",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0599",
+    "es": "cocinar",
+    "de": "kochen",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0600",
+    "es": "comer",
+    "de": "essen",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0601",
+    "es": "beber",
+    "de": "trinken",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0602",
+    "es": "probar",
+    "de": "probieren",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0603",
+    "es": "servir",
+    "de": "servieren",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0604",
+    "es": "pedir",
+    "de": "bestellen",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0605",
+    "es": "pagar",
+    "de": "bezahlen",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0606",
+    "es": "invitar",
+    "de": "einladen",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0607",
+    "es": "ayunar",
+    "de": "fasten",
+    "topic": "Essen und Lebensmittel"
+  },
+  {
+    "id": "w0608",
+    "es": "agua",
+    "de": "Wasser",
+    "topic": "Getränke"
+  },
+  {
+    "id": "w0609",
+    "es": "agua mineral",
+    "de": "Mineralwasser",
+    "topic": "Getränke"
+  },
+  {
+    "id": "w0610",
+    "es": "agua con gas",
+    "de": "Sprudelwasser",
+    "topic": "Getränke"
+  },
+  {
+    "id": "w0611",
+    "es": "zumo",
+    "de": "Saft",
+    "topic": "Getränke"
+  },
+  {
+    "id": "w0612",
+    "es": "jugo",
+    "de": "Saft",
+    "topic": "Getränke"
+  },
+  {
+    "id": "w0613",
+    "es": "refresco",
+    "de": "Erfrischungsgetränk",
+    "topic": "Getränke"
+  },
+  {
+    "id": "w0614",
+    "es": "cola",
+    "de": "Cola",
+    "topic": "Getränke"
+  },
+  {
+    "id": "w0615",
+    "es": "limonada",
+    "de": "Limonade",
+    "topic": "Getränke"
+  },
+  {
+    "id": "w0616",
+    "es": "té",
+    "de": "Tee",
+    "topic": "Getränke"
+  },
+  {
+    "id": "w0617",
+    "es": "café",
+    "de": "Kaffee",
+    "topic": "Getränke"
+  },
+  {
+    "id": "w0618",
+    "es": "café con leche",
+    "de": "Milchkaffee",
+    "topic": "Getränke"
+  },
+  {
+    "id": "w0619",
+    "es": "cortado",
+    "de": "Espresso mit Milch",
+    "topic": "Getränke"
+  },
+  {
+    "id": "w0620",
+    "es": "capuchino",
+    "de": "Cappuccino",
+    "topic": "Getränke"
+  },
+  {
+    "id": "w0621",
+    "es": "chocolate caliente",
+    "de": "heiße Schokolade",
+    "topic": "Getränke"
+  },
+  {
+    "id": "w0622",
+    "es": "batido",
+    "de": "Milchshake",
+    "topic": "Getränke"
+  },
+  {
+    "id": "w0623",
+    "es": "cerveza",
+    "de": "Bier",
+    "topic": "Getränke"
+  },
+  {
+    "id": "w0624",
+    "es": "vino",
+    "de": "Wein",
+    "topic": "Getränke"
+  },
+  {
+    "id": "w0625",
+    "es": "vino tinto",
+    "de": "Rotwein",
+    "topic": "Getränke"
+  },
+  {
+    "id": "w0626",
+    "es": "vino blanco",
+    "de": "Weißwein",
+    "topic": "Getränke"
+  },
+  {
+    "id": "w0627",
+    "es": "cava",
+    "de": "Sekt",
+    "topic": "Getränke"
+  },
+  {
+    "id": "w0628",
+    "es": "champán",
+    "de": "Champagner",
+    "topic": "Getränke"
+  },
+  {
+    "id": "w0629",
+    "es": "sidra",
+    "de": "Apfelwein",
+    "topic": "Getränke"
+  },
+  {
+    "id": "w0630",
+    "es": "licor",
+    "de": "Likör",
+    "topic": "Getränke"
+  },
+  {
+    "id": "w0631",
+    "es": "whisky",
+    "de": "Whisky",
+    "topic": "Getränke"
+  },
+  {
+    "id": "w0632",
+    "es": "ginebra",
+    "de": "Gin",
+    "topic": "Getränke"
+  },
+  {
+    "id": "w0633",
+    "es": "ron",
+    "de": "Rum",
+    "topic": "Getränke"
+  },
+  {
+    "id": "w0634",
+    "es": "vodka",
+    "de": "Wodka",
+    "topic": "Getränke"
+  },
+  {
+    "id": "w0635",
+    "es": "coctel",
+    "de": "Cocktail",
+    "topic": "Getränke"
+  },
+  {
+    "id": "w0636",
+    "es": "sangría",
+    "de": "Sangria",
+    "topic": "Getränke"
+  },
+  {
+    "id": "w0637",
+    "es": "infusión",
+    "de": "Kräutertee",
+    "topic": "Getränke"
+  },
+  {
+    "id": "w0638",
+    "es": "manzanilla",
+    "de": "Kamillentee",
+    "topic": "Getränke"
+  },
+  {
+    "id": "w0639",
+    "es": "tila",
+    "de": "Lindenblütentee",
+    "topic": "Getränke"
+  },
+  {
+    "id": "w0640",
+    "es": "bebida",
+    "de": "Getränk",
+    "topic": "Getränke"
+  },
+  {
+    "id": "w0641",
+    "es": "botella",
+    "de": "Flasche",
+    "topic": "Getränke"
+  },
+  {
+    "id": "w0642",
+    "es": "vaso",
+    "de": "Glas",
+    "topic": "Getränke"
+  },
+  {
+    "id": "w0643",
+    "es": "copa",
+    "de": "Weinglas",
+    "topic": "Getränke"
+  },
+  {
+    "id": "w0644",
+    "es": "taza",
+    "de": "Tasse",
+    "topic": "Getränke"
+  },
+  {
+    "id": "w0645",
+    "es": "jarra",
+    "de": "Krug",
+    "topic": "Getränke"
+  },
+  {
+    "id": "w0646",
+    "es": "lata",
+    "de": "Dose",
+    "topic": "Getränke"
+  },
+  {
+    "id": "w0647",
+    "es": "pajita",
+    "de": "Strohhalm",
+    "topic": "Getränke"
+  },
+  {
+    "id": "w0648",
+    "es": "hielo",
+    "de": "Eis",
+    "topic": "Getränke"
+  }
+]

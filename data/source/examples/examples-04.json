@@ -1,0 +1,678 @@
+{
+  "w0868": {
+    "exampleEs": "En la naturaleza encontramos muchos animales y plantas.",
+    "exampleDe": "In der Natur finden wir viele Tiere und Pflanzen."
+  },
+  "w0869": {
+    "exampleEs": "Quiero viajar por el mundo y conocer otras culturas.",
+    "exampleDe": "Ich möchte die Welt bereisen und andere Kulturen kennenlernen."
+  },
+  "w0870": {
+    "exampleEs": "La Tierra es el único planeta donde hay vida.",
+    "exampleDe": "Die Erde ist der einzige Planet, auf dem es Leben gibt."
+  },
+  "w0871": {
+    "exampleEs": "Hoy el cielo está despejado y azul.",
+    "exampleDe": "Heute ist der Himmel klar und blau."
+  },
+  "w0872": {
+    "exampleEs": "El sol sale por el este cada mañana.",
+    "exampleDe": "Die Sonne geht jeden Morgen im Osten auf."
+  },
+  "w0873": {
+    "exampleEs": "La luna llena brilla sobre el mar.",
+    "exampleDe": "Der Vollmond leuchtet über dem Meer."
+  },
+  "w0874": {
+    "exampleEs": "Anoche vimos muchas estrellas desde la montaña.",
+    "exampleDe": "Letzte Nacht sahen wir vom Berg aus viele Sterne."
+  },
+  "w0875": {
+    "exampleEs": "Marte es el planeta rojo del sistema solar.",
+    "exampleDe": "Der Mars ist der rote Planet unseres Sonnensystems."
+  },
+  "w0876": {
+    "exampleEs": "El universo está formado por millones de galaxias.",
+    "exampleDe": "Das Universum besteht aus Millionen von Galaxien."
+  },
+  "w0877": {
+    "exampleEs": "El telescopio nos permite observar el espacio.",
+    "exampleDe": "Mit dem Teleskop können wir den Weltraum beobachten."
+  },
+  "w0878": {
+    "exampleEs": "Unas nubes grises anuncian la lluvia.",
+    "exampleDe": "Graue Wolken kündigen den Regen an."
+  },
+  "w0879": {
+    "exampleEs": "La lluvia golpea suavemente los cristales de la ventana.",
+    "exampleDe": "Der Regen klopft sanft an die Fensterscheiben."
+  },
+  "w0880": {
+    "exampleEs": "Los niños juegan en la nieve durante el invierno.",
+    "exampleDe": "Die Kinder spielen im Winter im Schnee."
+  },
+  "w0881": {
+    "exampleEs": "Ayer cayó granizo y destrozó las flores del jardín.",
+    "exampleDe": "Gestern fiel Hagel und zerstörte die Blumen im Garten."
+  },
+  "w0882": {
+    "exampleEs": "El viento del norte sopla muy fuerte.",
+    "exampleDe": "Der Nordwind weht sehr stark."
+  },
+  "w0883": {
+    "exampleEs": "La tormenta obligó a los barcos a volver al puerto.",
+    "exampleDe": "Der Sturm zwang die Schiffe, in den Hafen zurückzukehren."
+  },
+  "w0884": {
+    "exampleEs": "Un trueno fuerte nos despertó a medianoche.",
+    "exampleDe": "Ein lauter Donner weckte uns um Mitternacht."
+  },
+  "w0885": {
+    "exampleEs": "Un relámpago iluminó todo el cielo en un instante.",
+    "exampleDe": "Ein Blitz erhellte für einen Augenblick den ganzen Himmel."
+  },
+  "w0886": {
+    "exampleEs": "Después de la lluvia apareció un arcoíris sobre el valle.",
+    "exampleDe": "Nach dem Regen erschien ein Regenbogen über dem Tal."
+  },
+  "w0887": {
+    "exampleEs": "La niebla cubría el camino por completo.",
+    "exampleDe": "Der Nebel bedeckte den Weg vollständig."
+  },
+  "w0888": {
+    "exampleEs": "Las flores estaban cubiertas de rocío por la mañana.",
+    "exampleDe": "Am Morgen waren die Blumen mit Tau bedeckt."
+  },
+  "w0889": {
+    "exampleEs": "Hoy hace tanto calor que nos quedamos en casa.",
+    "exampleDe": "Die Hitze ist heute so stark, dass wir zu Hause bleiben."
+  },
+  "w0890": {
+    "exampleEs": "No me gusta nada el frío del invierno.",
+    "exampleDe": "Ich mag die Kälte des Winters überhaupt nicht."
+  },
+  "w0891": {
+    "exampleEs": "En verano la temperatura sube mucho en esta ciudad.",
+    "exampleDe": "Im Sommer steigt die Temperatur in dieser Stadt stark an."
+  },
+  "w0892": {
+    "exampleEs": "El clima mediterráneo tiene veranos secos y cálidos.",
+    "exampleDe": "Das mediterrane Klima hat trockene und warme Sommer."
+  },
+  "w0893": {
+    "exampleEs": "Hoy hace buen tiempo, pero no tengo tiempo para salir.",
+    "exampleDe": "Heute ist schönes Wetter, aber ich habe keine Zeit auszugehen."
+  },
+  "w0894": {
+    "exampleEs": "El otoño es mi estación favorita del año.",
+    "exampleDe": "Der Herbst ist meine liebste Jahreszeit."
+  },
+  "w0895": {
+    "exampleEs": "En primavera los campos se llenan de flores.",
+    "exampleDe": "Im Frühling füllen sich die Felder mit Blumen."
+  },
+  "w0896": {
+    "exampleEs": "Pasamos el verano en una casa cerca del mar.",
+    "exampleDe": "Wir verbringen den Sommer in einem Haus am Meer."
+  },
+  "w0897": {
+    "exampleEs": "En otoño las hojas de los árboles caen.",
+    "exampleDe": "Im Herbst fallen die Blätter von den Bäumen."
+  },
+  "w0898": {
+    "exampleEs": "En invierno nieva mucho en las montañas.",
+    "exampleDe": "In den Bergen schneit es im Winter viel."
+  },
+  "w0899": {
+    "exampleEs": "Nos levantamos antes del amanecer para ver el paisaje.",
+    "exampleDe": "Wir standen vor Sonnenaufgang auf, um die Landschaft zu sehen."
+  },
+  "w0900": {
+    "exampleEs": "Dimos un paseo por la playa al atardecer.",
+    "exampleDe": "Wir gingen bei Sonnenuntergang am Strand spazieren."
+  },
+  "w0901": {
+    "exampleEs": "A la sombra del árbol se está muy a gusto.",
+    "exampleDe": "Im Schatten des Baumes ist es sehr angenehm."
+  },
+  "w0902": {
+    "exampleEs": "Necesitamos aire limpio para respirar bien.",
+    "exampleDe": "Wir brauchen saubere Luft, um gut atmen zu können."
+  },
+  "w0903": {
+    "exampleEs": "Las plantas producen oxígeno durante el día.",
+    "exampleDe": "Die Pflanzen produzieren tagsüber Sauerstoff."
+  },
+  "w0904": {
+    "exampleEs": "Los excursionistas encendieron un fuego junto a la tienda.",
+    "exampleDe": "Die Wanderer entzündeten ein Feuer neben dem Zelt."
+  },
+  "w0905": {
+    "exampleEs": "La arena de esta playa es muy fina y blanca.",
+    "exampleDe": "Der Sand an diesem Strand ist sehr fein und weiß."
+  },
+  "w0906": {
+    "exampleEs": "Recogimos piedras lisas en la orilla del río.",
+    "exampleDe": "Wir sammelten glatte Steine am Flussufer."
+  },
+  "w0907": {
+    "exampleEs": "La roca es demasiado alta para escalarla.",
+    "exampleDe": "Der Fels ist zu hoch, um ihn zu erklimmen."
+  },
+  "w0908": {
+    "exampleEs": "El volcán entró en erupción de madrugada.",
+    "exampleDe": "Der Vulkan brach im Morgengrauen aus."
+  },
+  "w0909": {
+    "exampleEs": "El terremoto derribó varios edificios antiguos.",
+    "exampleDe": "Das Erdbeben brachte mehrere alte Gebäude zum Einsturz."
+  },
+  "w0910": {
+    "exampleEs": "La inundación dejó muchas calles bajo el agua.",
+    "exampleDe": "Die Überschwemmung setzte viele Straßen unter Wasser."
+  },
+  "w0911": {
+    "exampleEs": "La sequía dura ya varios meses en la región.",
+    "exampleDe": "Die Dürre dauert in der Region schon mehrere Monate an."
+  },
+  "w0912": {
+    "exampleEs": "En verano nadamos todos los días en el mar.",
+    "exampleDe": "Im Sommer schwimmen wir jeden Tag im Meer."
+  },
+  "w0913": {
+    "exampleEs": "El océano Pacífico es el más grande del mundo.",
+    "exampleDe": "Der Pazifische Ozean ist der größte der Welt."
+  },
+  "w0914": {
+    "exampleEs": "En la costa encontramos playas de arena blanca.",
+    "exampleDe": "An der Küste finden wir weiße Sandstrände."
+  },
+  "w0915": {
+    "exampleEs": "Pasamos una semana en una isla pequeña.",
+    "exampleDe": "Wir verbrachten eine Woche auf einer kleinen Insel."
+  },
+  "w0916": {
+    "exampleEs": "La península ibérica está rodeada por el mar.",
+    "exampleDe": "Die Iberische Halbinsel ist vom Meer umgeben."
+  },
+  "w0917": {
+    "exampleEs": "Los delfines nadan tranquilos en el golfo.",
+    "exampleDe": "Die Delfine schwimmen ruhig im Golf."
+  },
+  "w0918": {
+    "exampleEs": "Desde la colina se ve toda la bahía.",
+    "exampleDe": "Vom Hügel aus sieht man die ganze Bucht."
+  },
+  "w0919": {
+    "exampleEs": "El faro se encuentra en el cabo más al sur.",
+    "exampleDe": "Der Leuchtturm befindet sich am südlichsten Kap."
+  },
+  "w0920": {
+    "exampleEs": "Un arroyo pequeño atraviesa el prado.",
+    "exampleDe": "Ein kleiner Bach fließt durch die Wiese."
+  },
+  "w0921": {
+    "exampleEs": "En la laguna viven muchas ranas y patos.",
+    "exampleDe": "In der Lagune leben viele Frösche und Enten."
+  },
+  "w0922": {
+    "exampleEs": "El pantano está lleno de ranas y mosquitos.",
+    "exampleDe": "Der Sumpf ist voller Frösche und Mücken."
+  },
+  "w0923": {
+    "exampleEs": "En la selva amazónica viven miles de especies.",
+    "exampleDe": "Im Dschungel des Amazonas leben Tausende von Arten."
+  },
+  "w0924": {
+    "exampleEs": "El explorador se perdió en la jungla durante tres días.",
+    "exampleDe": "Der Entdecker verirrte sich drei Tage lang im Dschungel."
+  },
+  "w0925": {
+    "exampleEs": "El desierto del Sahara es muy seco y caluroso.",
+    "exampleDe": "Die Sahara-Wüste ist sehr trocken und heiß."
+  },
+  "w0926": {
+    "exampleEs": "Encontramos un oasis con palmeras en medio del desierto.",
+    "exampleDe": "Mitten in der Wüste fanden wir eine Oase mit Palmen."
+  },
+  "w0927": {
+    "exampleEs": "Las vacas pastan tranquilamente en la pradera.",
+    "exampleDe": "Die Kühe grasen gemütlich auf der Wiese."
+  },
+  "w0928": {
+    "exampleEs": "En este campo crece trigo en verano.",
+    "exampleDe": "Auf diesem Feld wächst im Sommer Weizen."
+  },
+  "w0929": {
+    "exampleEs": "En el huerto cultivamos tomates, lechugas y zanahorias.",
+    "exampleDe": "Im Gemüsegarten bauen wir Tomaten, Salat und Karotten an."
+  },
+  "w0930": {
+    "exampleEs": "Le regalé un ramo de flores a mi madre.",
+    "exampleDe": "Ich schenkte meiner Mutter einen Blumenstrauß."
+  },
+  "w0931": {
+    "exampleEs": "Corté una rosa roja para el jarrón.",
+    "exampleDe": "Ich schnitt eine rote Rose für die Vase ab."
+  },
+  "w0932": {
+    "exampleEs": "En el jardín crecen muchas margaritas blancas.",
+    "exampleDe": "Im Garten wachsen viele weiße Gänseblümchen."
+  },
+  "w0933": {
+    "exampleEs": "En el parque florecen tulipanes de muchos colores.",
+    "exampleDe": "Im Park blühen Tulpen in vielen Farben."
+  },
+  "w0934": {
+    "exampleEs": "Los girasoles siempre miran hacia el sol.",
+    "exampleDe": "Sonnenblumen schauen immer zur Sonne."
+  },
+  "w0935": {
+    "exampleEs": "Compré un ramo de claveles para mi abuela.",
+    "exampleDe": "Ich kaufte einen Strauß Nelken für meine Oma."
+  },
+  "w0936": {
+    "exampleEs": "Los lirios blancos crecen junto al estanque.",
+    "exampleDe": "Die weißen Lilien wachsen am Teich."
+  },
+  "w0937": {
+    "exampleEs": "Mi tía cuida una orquídea morada en su ventana.",
+    "exampleDe": "Meine Tante pflegt eine lila Orchidee an ihrem Fenster."
+  },
+  "w0938": {
+    "exampleEs": "Plantamos un árbol en el patio de la escuela.",
+    "exampleDe": "Wir pflanzten einen Baum auf dem Schulhof."
+  },
+  "w0939": {
+    "exampleEs": "Los arbustos del parque están llenos de flores.",
+    "exampleDe": "Die Sträucher im Park sind voller Blumen."
+  },
+  "w0940": {
+    "exampleEs": "La hierba del jardín está muy alta.",
+    "exampleDe": "Das Gras im Garten ist sehr hoch."
+  },
+  "w0941": {
+    "exampleEs": "Riego las plantas del balcón todas las mañanas.",
+    "exampleDe": "Ich gieße die Pflanzen auf dem Balkon jeden Morgen."
+  },
+  "w0942": {
+    "exampleEs": "Las hojas del árbol cambian de color en otoño.",
+    "exampleDe": "Die Blätter des Baumes wechseln im Herbst die Farbe."
+  },
+  "w0943": {
+    "exampleEs": "El viento rompió una rama del manzano.",
+    "exampleDe": "Der Wind brach einen Zweig des Apfelbaums ab."
+  },
+  "w0944": {
+    "exampleEs": "El tronco del roble es muy grueso.",
+    "exampleDe": "Der Stamm der Eiche ist sehr dick."
+  },
+  "w0945": {
+    "exampleEs": "Las raíces del árbol absorben agua del suelo.",
+    "exampleDe": "Die Wurzeln des Baumes nehmen Wasser aus dem Boden auf."
+  },
+  "w0946": {
+    "exampleEs": "Plantamos las semillas en macetas pequeñas.",
+    "exampleDe": "Wir pflanzten die Samen in kleine Töpfe."
+  },
+  "w0947": {
+    "exampleEs": "Esta planta da un fruto muy dulce.",
+    "exampleDe": "Diese Pflanze trägt eine sehr süße Frucht."
+  },
+  "w0948": {
+    "exampleEs": "En el zoo vimos animales de todo el mundo.",
+    "exampleDe": "Im Zoo sahen wir Tiere aus aller Welt."
+  },
+  "w0949": {
+    "exampleEs": "El murciélago es el único mamífero que vuela.",
+    "exampleDe": "Die Fledermaus ist das einzige Säugetier, das fliegen kann."
+  },
+  "w0950": {
+    "exampleEs": "Las aves migratorias vuelan hacia el sur en invierno.",
+    "exampleDe": "Die Zugvögel fliegen im Winter nach Süden."
+  },
+  "w0951": {
+    "exampleEs": "Un pájaro canta en la rama del árbol.",
+    "exampleDe": "Ein Vogel singt auf dem Ast des Baumes."
+  },
+  "w0952": {
+    "exampleEs": "Los peces nadan en el agua clara del río.",
+    "exampleDe": "Die Fische schwimmen im klaren Wasser des Flusses."
+  },
+  "w0953": {
+    "exampleEs": "Las serpientes y los lagartos son reptiles.",
+    "exampleDe": "Schlangen und Eidechsen sind Reptilien."
+  },
+  "w0954": {
+    "exampleEs": "Las ranas y los sapos son anfibios.",
+    "exampleDe": "Frösche und Kröten sind Amphibien."
+  },
+  "w0955": {
+    "exampleEs": "La mariposa es un insecto de colores vivos.",
+    "exampleDe": "Der Schmetterling ist ein Insekt mit leuchtenden Farben."
+  },
+  "w0956": {
+    "exampleEs": "Mi perro ladra cada vez que suena el timbre.",
+    "exampleDe": "Mein Hund bellt jedes Mal, wenn es klingelt."
+  },
+  "w0957": {
+    "exampleEs": "El cachorro de mi vecino juega con una pelota.",
+    "exampleDe": "Der Welpe meines Nachbarn spielt mit einem Ball."
+  },
+  "w0958": {
+    "exampleEs": "El gato de mi vecina duerme en el tejado.",
+    "exampleDe": "Die Katze meiner Nachbarin schläft auf dem Dach."
+  },
+  "w0959": {
+    "exampleEs": "El gatito duerme junto a la estufa.",
+    "exampleDe": "Das Kätzchen schläft neben dem Ofen."
+  },
+  "w0960": {
+    "exampleEs": "El caballo blanco galopa por la playa.",
+    "exampleDe": "Das weiße Pferd galoppiert am Strand."
+  },
+  "w0961": {
+    "exampleEs": "La yegua marrón corre por el prado.",
+    "exampleDe": "Die braune Stute läuft über die Wiese."
+  },
+  "w0962": {
+    "exampleEs": "El potro sigue a su madre por el campo.",
+    "exampleDe": "Das Fohlen folgt seiner Mutter über das Feld."
+  },
+  "w0963": {
+    "exampleEs": "Cada mañana el granjero ordeña a la vaca.",
+    "exampleDe": "Jeden Morgen melkt der Bauer die Kuh."
+  },
+  "w0964": {
+    "exampleEs": "El toro negro pasta tranquilo en el prado.",
+    "exampleDe": "Der schwarze Stier grast friedlich auf der Wiese."
+  },
+  "w0965": {
+    "exampleEs": "El ternero bebe leche de su madre.",
+    "exampleDe": "Das Kalb trinkt Milch von seiner Mutter."
+  },
+  "w0966": {
+    "exampleEs": "El pastor lleva sus ovejas a la montaña.",
+    "exampleDe": "Der Hirte führt seine Schafe in die Berge."
+  },
+  "w0967": {
+    "exampleEs": "La cabra sube por las rocas sin miedo.",
+    "exampleDe": "Die Ziege klettert furchtlos über die Felsen."
+  },
+  "w0968": {
+    "exampleEs": "En la granja hay un cerdo muy gordo.",
+    "exampleDe": "Auf dem Bauernhof gibt es ein sehr fettes Schwein."
+  },
+  "w0969": {
+    "exampleEs": "Un jabalí apareció anoche cerca del bosque.",
+    "exampleDe": "Ein Wildschwein tauchte gestern Nacht in der Nähe des Waldes auf."
+  },
+  "w0970": {
+    "exampleEs": "Una liebre cruzó el camino muy deprisa.",
+    "exampleDe": "Ein Hase überquerte sehr schnell den Weg."
+  },
+  "w0971": {
+    "exampleEs": "Un ratón pequeño se escondió detrás del armario.",
+    "exampleDe": "Eine kleine Maus versteckte sich hinter dem Schrank."
+  },
+  "w0972": {
+    "exampleEs": "Una rata gris salió del agujero de la pared.",
+    "exampleDe": "Eine graue Ratte kam aus dem Loch in der Wand."
+  },
+  "w0973": {
+    "exampleEs": "La ardilla guarda nueces para el invierno.",
+    "exampleDe": "Das Eichhörnchen versteckt Nüsse für den Winter."
+  },
+  "w0974": {
+    "exampleEs": "El zorro rojo se acercó al gallinero.",
+    "exampleDe": "Der Rotfuchs näherte sich dem Hühnerstall."
+  },
+  "w0975": {
+    "exampleEs": "Los lobos aúllan a la luna llena.",
+    "exampleDe": "Die Wölfe heulen den Vollmond an."
+  },
+  "w0976": {
+    "exampleEs": "Un oso pardo buscaba miel en el bosque.",
+    "exampleDe": "Ein Braunbär suchte im Wald nach Honig."
+  },
+  "w0977": {
+    "exampleEs": "El ciervo tiene unas astas enormes.",
+    "exampleDe": "Der Hirsch hat ein gewaltiges Geweih."
+  },
+  "w0978": {
+    "exampleEs": "Un corzo salió corriendo entre los árboles.",
+    "exampleDe": "Ein Reh rannte zwischen den Bäumen hervor."
+  },
+  "w0979": {
+    "exampleEs": "El elefante bebe agua con la trompa.",
+    "exampleDe": "Der Elefant trinkt Wasser mit seinem Rüssel."
+  },
+  "w0980": {
+    "exampleEs": "El león descansa a la sombra de un árbol.",
+    "exampleDe": "Der Löwe ruht im Schatten eines Baumes."
+  },
+  "w0981": {
+    "exampleEs": "La leona caza para alimentar a sus cachorros.",
+    "exampleDe": "Die Löwin jagt, um ihre Jungen zu ernähren."
+  },
+  "w0982": {
+    "exampleEs": "El tigre de Bengala vive en la selva.",
+    "exampleDe": "Der Bengaltiger lebt im Dschungel."
+  },
+  "w0983": {
+    "exampleEs": "Una pantera negra acecha entre las rocas.",
+    "exampleDe": "Ein schwarzer Panther lauert zwischen den Felsen."
+  },
+  "w0984": {
+    "exampleEs": "La jirafa tiene el cuello muy largo.",
+    "exampleDe": "Die Giraffe hat einen sehr langen Hals."
+  },
+  "w0985": {
+    "exampleEs": "Las cebras corren por la sabana al atardecer.",
+    "exampleDe": "Die Zebras laufen bei Sonnenuntergang durch die Savanne."
+  },
+  "w0986": {
+    "exampleEs": "El mono salta de una rama a otra.",
+    "exampleDe": "Der Affe springt von einem Ast zum anderen."
+  },
+  "w0987": {
+    "exampleEs": "El chimpancé usa una rama como herramienta.",
+    "exampleDe": "Der Schimpanse benutzt einen Ast als Werkzeug."
+  },
+  "w0988": {
+    "exampleEs": "El gorila macho protege a toda su familia.",
+    "exampleDe": "Der männliche Gorilla beschützt seine ganze Familie."
+  },
+  "w0989": {
+    "exampleEs": "El hipopótamo pasa el día dentro del río.",
+    "exampleDe": "Das Flusspferd verbringt den Tag im Fluss."
+  },
+  "w0990": {
+    "exampleEs": "El rinoceronte tiene dos cuernos en el hocico.",
+    "exampleDe": "Das Nashorn hat zwei Hörner auf der Schnauze."
+  },
+  "w0991": {
+    "exampleEs": "El camello puede caminar muchos días sin beber.",
+    "exampleDe": "Das Kamel kann viele Tage wandern, ohne zu trinken."
+  },
+  "w0992": {
+    "exampleEs": "El dromedario solo tiene una joroba.",
+    "exampleDe": "Das Dromedar hat nur einen Höcker."
+  },
+  "w0993": {
+    "exampleEs": "La llama vive en las montañas de los Andes.",
+    "exampleDe": "Das Lama lebt in den Bergen der Anden."
+  },
+  "w0994": {
+    "exampleEs": "La alpaca tiene una lana muy suave.",
+    "exampleDe": "Das Alpaka hat sehr weiche Wolle."
+  },
+  "w0995": {
+    "exampleEs": "El canguro salta muy alto con sus patas fuertes.",
+    "exampleDe": "Das Känguru springt mit seinen kräftigen Beinen sehr hoch."
+  },
+  "w0996": {
+    "exampleEs": "El koala duerme casi todo el día en el árbol.",
+    "exampleDe": "Der Koala schläft fast den ganzen Tag im Baum."
+  },
+  "w0997": {
+    "exampleEs": "El panda come bambú durante casi todo el día.",
+    "exampleDe": "Der Panda frisst fast den ganzen Tag Bambus."
+  },
+  "w0998": {
+    "exampleEs": "El oso polar vive en el hielo del Ártico.",
+    "exampleDe": "Der Eisbär lebt im Eis der Arktis."
+  },
+  "w0999": {
+    "exampleEs": "Una foca descansa sobre el hielo.",
+    "exampleDe": "Eine Robbe ruht sich auf dem Eis aus."
+  },
+  "w1000": {
+    "exampleEs": "Los delfines saltan junto al barco.",
+    "exampleDe": "Die Delfine springen neben dem Boot."
+  },
+  "w1001": {
+    "exampleEs": "La ballena azul es el animal más grande del mundo.",
+    "exampleDe": "Der Blauwal ist das größte Tier der Welt."
+  },
+  "w1002": {
+    "exampleEs": "Un tiburón nada cerca de la playa.",
+    "exampleDe": "Ein Hai schwimmt nahe am Strand."
+  },
+  "w1003": {
+    "exampleEs": "La tortuga camina lentamente por la arena.",
+    "exampleDe": "Die Schildkröte geht langsam durch den Sand."
+  },
+  "w1004": {
+    "exampleEs": "Una serpiente venenosa se escondió entre las piedras.",
+    "exampleDe": "Eine giftige Schlange versteckte sich zwischen den Steinen."
+  },
+  "w1005": {
+    "exampleEs": "El lagarto toma el sol sobre una piedra.",
+    "exampleDe": "Die Eidechse sonnt sich auf einem Stein."
+  },
+  "w1006": {
+    "exampleEs": "El cocodrilo espera inmóvil en el río.",
+    "exampleDe": "Das Krokodil wartet regungslos im Fluss."
+  },
+  "w1007": {
+    "exampleEs": "Las ranas croan junto al estanque por la noche.",
+    "exampleDe": "Die Frösche quaken nachts am Teich."
+  },
+  "w1008": {
+    "exampleEs": "Un sapo grande apareció en el jardín.",
+    "exampleDe": "Eine große Kröte erschien im Garten."
+  },
+  "w1009": {
+    "exampleEs": "Una mariposa de colores se posó en la flor.",
+    "exampleDe": "Ein bunter Schmetterling setzte sich auf die Blume."
+  },
+  "w1010": {
+    "exampleEs": "Las abejas producen miel en sus colmenas.",
+    "exampleDe": "Die Bienen produzieren Honig in ihren Bienenstöcken."
+  },
+  "w1011": {
+    "exampleEs": "Una avispa me picó en el brazo ayer.",
+    "exampleDe": "Eine Wespe hat mich gestern in den Arm gestochen."
+  },
+  "w1012": {
+    "exampleEs": "Las hormigas llevan migajas al hormiguero.",
+    "exampleDe": "Die Ameisen tragen Krümel zum Ameisenhaufen."
+  },
+  "w1013": {
+    "exampleEs": "Un mosquito me molestó toda la noche.",
+    "exampleDe": "Eine Mücke belästigte mich die ganze Nacht."
+  },
+  "w1014": {
+    "exampleEs": "Una mosca vuela alrededor de la comida.",
+    "exampleDe": "Eine Fliege fliegt um das Essen herum."
+  },
+  "w1015": {
+    "exampleEs": "La araña teje una tela en la esquina.",
+    "exampleDe": "Die Spinne webt ein Netz in der Ecke."
+  },
+  "w1016": {
+    "exampleEs": "Un escarabajo negro camina por el sendero.",
+    "exampleDe": "Ein schwarzer Käfer läuft den Pfad entlang."
+  },
+  "w1017": {
+    "exampleEs": "Una mariquita roja se posó en mi mano.",
+    "exampleDe": "Ein roter Marienkäfer setzte sich auf meine Hand."
+  },
+  "w1018": {
+    "exampleEs": "Un gusano de tierra sale después de la lluvia.",
+    "exampleDe": "Ein Regenwurm kommt nach dem Regen hervor."
+  },
+  "w1019": {
+    "exampleEs": "El caracol lleva su casa a cuestas.",
+    "exampleDe": "Die Schnecke trägt ihr Haus auf dem Rücken."
+  },
+  "w1020": {
+    "exampleEs": "Un águila vuela alto sobre las montañas.",
+    "exampleDe": "Ein Adler fliegt hoch über den Bergen."
+  },
+  "w1021": {
+    "exampleEs": "El halcón cazó un ratón en el campo.",
+    "exampleDe": "Der Falke jagte auf dem Feld eine Maus."
+  },
+  "w1022": {
+    "exampleEs": "El búho sale a cazar por la noche.",
+    "exampleDe": "Der Uhu geht nachts auf die Jagd."
+  },
+  "w1023": {
+    "exampleEs": "Una lechuza blanca dormía en el granero.",
+    "exampleDe": "Eine weiße Schleiereule schlief in der Scheune."
+  },
+  "w1024": {
+    "exampleEs": "Un cuervo negro graznó desde el tejado.",
+    "exampleDe": "Ein schwarzer Rabe krächzte vom Dach."
+  },
+  "w1025": {
+    "exampleEs": "Las palomas comen migas en la plaza.",
+    "exampleDe": "Die Tauben fressen Krümel auf dem Platz."
+  },
+  "w1026": {
+    "exampleEs": "Un gorrión se baña en el charco.",
+    "exampleDe": "Ein Spatz badet in der Pfütze."
+  },
+  "w1027": {
+    "exampleEs": "Las golondrinas vuelven cada primavera a nuestro pueblo.",
+    "exampleDe": "Die Schwalben kehren jeden Frühling in unser Dorf zurück."
+  },
+  "w1028": {
+    "exampleEs": "La cigüeña hizo su nido en la torre.",
+    "exampleDe": "Der Storch baute sein Nest auf dem Turm."
+  },
+  "w1029": {
+    "exampleEs": "El flamenco rosa tiene las patas muy largas.",
+    "exampleDe": "Der rosa Flamingo hat sehr lange Beine."
+  },
+  "w1030": {
+    "exampleEs": "Los pingüinos caminan torpemente sobre el hielo.",
+    "exampleDe": "Die Pinguine gehen unbeholfen über das Eis."
+  },
+  "w1031": {
+    "exampleEs": "El avestruz corre más rápido que un caballo.",
+    "exampleDe": "Der Strauß läuft schneller als ein Pferd."
+  },
+  "w1032": {
+    "exampleEs": "La gallina pone un huevo cada mañana.",
+    "exampleDe": "Die Henne legt jeden Morgen ein Ei."
+  },
+  "w1033": {
+    "exampleEs": "El gallo canta al amanecer todos los días.",
+    "exampleDe": "Der Hahn kräht jeden Tag im Morgengrauen."
+  },
+  "w1034": {
+    "exampleEs": "El pollo sigue a la gallina por el corral.",
+    "exampleDe": "Das Küken folgt der Henne durch den Hühnerhof."
+  },
+  "w1035": {
+    "exampleEs": "Los patos nadan en el estanque del parque.",
+    "exampleDe": "Die Enten schwimmen im Teich des Parks."
+  },
+  "w1036": {
+    "exampleEs": "Un cisne blanco nada por el lago.",
+    "exampleDe": "Ein weißer Schwan schwimmt über den See."
+  }
+}

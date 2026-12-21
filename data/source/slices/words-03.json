@@ -1,0 +1,1316 @@
+[
+  {
+    "id": "w0649",
+    "es": "casa",
+    "de": "Haus",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0650",
+    "es": "hogar",
+    "de": "Zuhause",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0651",
+    "es": "vivienda",
+    "de": "Wohnung",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0652",
+    "es": "piso",
+    "de": "Wohnung",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0653",
+    "es": "apartamento",
+    "de": "Apartment",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0654",
+    "es": "habitación",
+    "de": "Zimmer",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0655",
+    "es": "dormitorio",
+    "de": "Schlafzimmer",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0656",
+    "es": "sala",
+    "de": "Saal",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0657",
+    "es": "salón",
+    "de": "Wohnzimmer",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0658",
+    "es": "comedor",
+    "de": "Esszimmer",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0659",
+    "es": "baño",
+    "de": "Bad",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0660",
+    "es": "aseo",
+    "de": "WC",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0661",
+    "es": "pasillo",
+    "de": "Flur",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0662",
+    "es": "entrada",
+    "de": "Eingang",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0663",
+    "es": "recibidor",
+    "de": "Empfangsraum",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0664",
+    "es": "escalera",
+    "de": "Treppe",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0665",
+    "es": "ascensor",
+    "de": "Aufzug",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0666",
+    "es": "terraza",
+    "de": "Terrasse",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0667",
+    "es": "balcón",
+    "de": "Balkon",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0668",
+    "es": "jardín",
+    "de": "Garten",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0669",
+    "es": "patio",
+    "de": "Hof",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0670",
+    "es": "garaje",
+    "de": "Garage",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0671",
+    "es": "sótano",
+    "de": "Keller",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0672",
+    "es": "ático",
+    "de": "Dachgeschoss",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0673",
+    "es": "tejado",
+    "de": "Dach",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0674",
+    "es": "techo",
+    "de": "Decke",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0675",
+    "es": "pared",
+    "de": "Wand",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0676",
+    "es": "suelo",
+    "de": "Boden",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0677",
+    "es": "puerta",
+    "de": "Tür",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0678",
+    "es": "ventana",
+    "de": "Fenster",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0679",
+    "es": "cristal",
+    "de": "Glas",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0680",
+    "es": "persiana",
+    "de": "Rollladen",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0681",
+    "es": "cortina",
+    "de": "Vorhang",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0682",
+    "es": "alfombra",
+    "de": "Teppich",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0683",
+    "es": "mueble",
+    "de": "Möbel",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0684",
+    "es": "mesa",
+    "de": "Tisch",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0685",
+    "es": "silla",
+    "de": "Stuhl",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0686",
+    "es": "sofá",
+    "de": "Sofa",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0687",
+    "es": "sillón",
+    "de": "Sessel",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0688",
+    "es": "cama",
+    "de": "Bett",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0689",
+    "es": "armario",
+    "de": "Schrank",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0690",
+    "es": "estantería",
+    "de": "Regal",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0691",
+    "es": "escritorio",
+    "de": "Schreibtisch",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0692",
+    "es": "cómoda",
+    "de": "Kommode",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0693",
+    "es": "espejo",
+    "de": "Spiegel",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0694",
+    "es": "lámpara",
+    "de": "Lampe",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0695",
+    "es": "luz",
+    "de": "Licht",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0696",
+    "es": "bombilla",
+    "de": "Glühbirne",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0697",
+    "es": "enchufe",
+    "de": "Steckdose",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0698",
+    "es": "interruptor",
+    "de": "Schalter",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0699",
+    "es": "cable",
+    "de": "Kabel",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0700",
+    "es": "antena",
+    "de": "Antenne",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0701",
+    "es": "radio",
+    "de": "Radio",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0702",
+    "es": "televisión",
+    "de": "Fernseher",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0703",
+    "es": "ordenador",
+    "de": "Computer",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0704",
+    "es": "impresora",
+    "de": "Drucker",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0705",
+    "es": "teléfono",
+    "de": "Telefon",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0706",
+    "es": "móvil",
+    "de": "Handy",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0707",
+    "es": "batería",
+    "de": "Batterie",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0708",
+    "es": "llave",
+    "de": "Schlüssel",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0709",
+    "es": "cerradura",
+    "de": "Schloss",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0710",
+    "es": "timbre",
+    "de": "Klingel",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0711",
+    "es": "basura",
+    "de": "Müll",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0712",
+    "es": "cubo",
+    "de": "Eimer",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0713",
+    "es": "escoba",
+    "de": "Besen",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0714",
+    "es": "aspiradora",
+    "de": "Staubsauger",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0715",
+    "es": "plancha",
+    "de": "Bügeleisen",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0716",
+    "es": "lavadora",
+    "de": "Waschmaschine",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0717",
+    "es": "secadora",
+    "de": "Trockner",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0718",
+    "es": "nevera",
+    "de": "Kühlschrank",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0719",
+    "es": "congelador",
+    "de": "Gefrierschrank",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0720",
+    "es": "horno",
+    "de": "Backofen",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0721",
+    "es": "microondas",
+    "de": "Mikrowelle",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0722",
+    "es": "vitrocerámica",
+    "de": "Glaskeramikherd",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0723",
+    "es": "fregadero",
+    "de": "Spüle",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0724",
+    "es": "grifo",
+    "de": "Wasserhahn",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0725",
+    "es": "bañera",
+    "de": "Badewanne",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0726",
+    "es": "ducha",
+    "de": "Dusche",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0727",
+    "es": "lavabo",
+    "de": "Waschbecken",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0728",
+    "es": "inodoro",
+    "de": "Toilette",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0729",
+    "es": "papel higiénico",
+    "de": "Toilettenpapier",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0730",
+    "es": "toalla",
+    "de": "Handtuch",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0731",
+    "es": "jabón",
+    "de": "Seife",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0732",
+    "es": "champú",
+    "de": "Shampoo",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0733",
+    "es": "cepillo",
+    "de": "Bürste",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0734",
+    "es": "pasta de dientes",
+    "de": "Zahnpasta",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0735",
+    "es": "peine",
+    "de": "Kamm",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0736",
+    "es": "secador",
+    "de": "Föhn",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0737",
+    "es": "cepillo de dientes",
+    "de": "Zahnbürste",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0738",
+    "es": "esponja",
+    "de": "Schwamm",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0739",
+    "es": "detergente",
+    "de": "Waschmittel",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0740",
+    "es": "limpiar",
+    "de": "putzen",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0741",
+    "es": "ordenar",
+    "de": "aufräumen",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0742",
+    "es": "decorar",
+    "de": "dekorieren",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0743",
+    "es": "amueblar",
+    "de": "möblieren",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0744",
+    "es": "alquilar",
+    "de": "mieten",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0745",
+    "es": "mudarse",
+    "de": "umziehen",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0746",
+    "es": "vivir",
+    "de": "leben",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0747",
+    "es": "habitar",
+    "de": "bewohnen",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0748",
+    "es": "entrar",
+    "de": "eintreten",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0749",
+    "es": "salir",
+    "de": "hinausgehen",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0750",
+    "es": "subir",
+    "de": "hinaufgehen",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0751",
+    "es": "bajar",
+    "de": "hinuntergehen",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0752",
+    "es": "abrir",
+    "de": "öffnen",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0753",
+    "es": "cerrar",
+    "de": "schließen",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0754",
+    "es": "encender",
+    "de": "einschalten",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0755",
+    "es": "apagar",
+    "de": "ausschalten",
+    "topic": "Haus und Wohnen"
+  },
+  {
+    "id": "w0756",
+    "es": "ciudad",
+    "de": "Stadt",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0757",
+    "es": "pueblo",
+    "de": "Dorf",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0758",
+    "es": "aldea",
+    "de": "kleines Dorf",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0759",
+    "es": "barrio",
+    "de": "Viertel",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0760",
+    "es": "calle",
+    "de": "Straße",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0761",
+    "es": "avenida",
+    "de": "Allee",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0762",
+    "es": "plaza",
+    "de": "Platz",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0763",
+    "es": "parque",
+    "de": "Park",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0764",
+    "es": "mercado",
+    "de": "Markt",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0765",
+    "es": "supermercado",
+    "de": "Supermarkt",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0766",
+    "es": "tienda",
+    "de": "Geschäft",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0767",
+    "es": "centro comercial",
+    "de": "Einkaufszentrum",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0768",
+    "es": "farmacia",
+    "de": "Apotheke",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0769",
+    "es": "escuela",
+    "de": "Schule",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0770",
+    "es": "colegio",
+    "de": "Schule",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0771",
+    "es": "instituto",
+    "de": "Gymnasium",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0772",
+    "es": "universidad",
+    "de": "Universität",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0773",
+    "es": "biblioteca",
+    "de": "Bibliothek",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0774",
+    "es": "museo",
+    "de": "Museum",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0775",
+    "es": "teatro",
+    "de": "Theater",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0776",
+    "es": "cine",
+    "de": "Kino",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0777",
+    "es": "restaurante",
+    "de": "Restaurant",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0778",
+    "es": "bar",
+    "de": "Bar",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0779",
+    "es": "cafetería",
+    "de": "Café",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0780",
+    "es": "hotel",
+    "de": "Hotel",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0781",
+    "es": "albergue",
+    "de": "Herberge",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0782",
+    "es": "estación",
+    "de": "Bahnhof",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0783",
+    "es": "aeropuerto",
+    "de": "Flughafen",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0784",
+    "es": "puerto",
+    "de": "Hafen",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0785",
+    "es": "parada",
+    "de": "Haltestelle",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0786",
+    "es": "metro",
+    "de": "U-Bahn",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0787",
+    "es": "autobús",
+    "de": "Bus",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0788",
+    "es": "tren",
+    "de": "Zug",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0789",
+    "es": "tranvía",
+    "de": "Straßenbahn",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0790",
+    "es": "taxi",
+    "de": "Taxi",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0791",
+    "es": "coche",
+    "de": "Auto",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0792",
+    "es": "moto",
+    "de": "Motorrad",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0793",
+    "es": "bicicleta",
+    "de": "Fahrrad",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0794",
+    "es": "patinete",
+    "de": "Roller",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0795",
+    "es": "camión",
+    "de": "Lastwagen",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0796",
+    "es": "furgoneta",
+    "de": "Lieferwagen",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0797",
+    "es": "barco",
+    "de": "Schiff",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0798",
+    "es": "avión",
+    "de": "Flugzeug",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0799",
+    "es": "helicóptero",
+    "de": "Hubschrauber",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0800",
+    "es": "carretera",
+    "de": "Landstraße",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0801",
+    "es": "autopista",
+    "de": "Autobahn",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0802",
+    "es": "camino",
+    "de": "Weg",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0803",
+    "es": "sendero",
+    "de": "Pfad",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0804",
+    "es": "puente",
+    "de": "Brücke",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0805",
+    "es": "túnel",
+    "de": "Tunnel",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0806",
+    "es": "semáforo",
+    "de": "Ampel",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0807",
+    "es": "señal",
+    "de": "Schild",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0808",
+    "es": "acera",
+    "de": "Bürgersteig",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0809",
+    "es": "aparcamiento",
+    "de": "Parkplatz",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0810",
+    "es": "gasolinera",
+    "de": "Tankstelle",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0811",
+    "es": "taller",
+    "de": "Werkstatt",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0812",
+    "es": "banco",
+    "de": "Bank",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0813",
+    "es": "cajero",
+    "de": "Geldautomat",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0814",
+    "es": "correos",
+    "de": "Post",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0815",
+    "es": "ayuntamiento",
+    "de": "Rathaus",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0816",
+    "es": "iglesia",
+    "de": "Kirche",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0817",
+    "es": "mezquita",
+    "de": "Moschee",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0818",
+    "es": "sinagoga",
+    "de": "Synagoge",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0819",
+    "es": "cementerio",
+    "de": "Friedhof",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0820",
+    "es": "estadio",
+    "de": "Stadion",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0821",
+    "es": "piscina",
+    "de": "Schwimmbad",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0822",
+    "es": "gimnasio",
+    "de": "Fitnessstudio",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0823",
+    "es": "parque infantil",
+    "de": "Spielplatz",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0824",
+    "es": "fuente",
+    "de": "Brunnen",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0825",
+    "es": "monumento",
+    "de": "Denkmal",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0826",
+    "es": "castillo",
+    "de": "Burg",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0827",
+    "es": "muralla",
+    "de": "Stadtmauer",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0828",
+    "es": "torre",
+    "de": "Turm",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0829",
+    "es": "faro",
+    "de": "Leuchtturm",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0830",
+    "es": "playa",
+    "de": "Strand",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0831",
+    "es": "paseo marítimo",
+    "de": "Strandpromenade",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0832",
+    "es": "río",
+    "de": "Fluss",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0833",
+    "es": "lago",
+    "de": "See",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0834",
+    "es": "montaña",
+    "de": "Berg",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0835",
+    "es": "colina",
+    "de": "Hügel",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0836",
+    "es": "valle",
+    "de": "Tal",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0837",
+    "es": "bosque",
+    "de": "Wald",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0838",
+    "es": "campo",
+    "de": "Land",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0839",
+    "es": "granja",
+    "de": "Bauernhof",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0840",
+    "es": "polígono",
+    "de": "Gewerbegebiet",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0841",
+    "es": "frontera",
+    "de": "Grenze",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0842",
+    "es": "aduana",
+    "de": "Zoll",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0843",
+    "es": "dirección",
+    "de": "Adresse",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0844",
+    "es": "mapa",
+    "de": "Karte",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0845",
+    "es": "plano",
+    "de": "Plan",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0846",
+    "es": "billete",
+    "de": "Fahrkarte",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0847",
+    "es": "tarjeta",
+    "de": "Karte",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0848",
+    "es": "transporte",
+    "de": "Verkehr",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0849",
+    "es": "viaje",
+    "de": "Reise",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0850",
+    "es": "viajar",
+    "de": "reisen",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0851",
+    "es": "conducir",
+    "de": "fahren",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0852",
+    "es": "aparcar",
+    "de": "parken",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0853",
+    "es": "caminar",
+    "de": "gehen",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0854",
+    "es": "correr",
+    "de": "laufen",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0855",
+    "es": "esperar",
+    "de": "warten",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0856",
+    "es": "llegar",
+    "de": "ankommen",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0857",
+    "es": "salir",
+    "de": "ausgehen",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0858",
+    "es": "partir",
+    "de": "abreisen",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0859",
+    "es": "volver",
+    "de": "zurückkehren",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0860",
+    "es": "ir",
+    "de": "gehen",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0861",
+    "es": "venir",
+    "de": "kommen",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0862",
+    "es": "cruzar",
+    "de": "überqueren",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0863",
+    "es": "girar",
+    "de": "abbiegen",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0864",
+    "es": "seguir",
+    "de": "weitergehen",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0865",
+    "es": "parar",
+    "de": "anhalten",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0866",
+    "es": "subir",
+    "de": "einsteigen",
+    "topic": "Stadt, Verkehr und Wege"
+  },
+  {
+    "id": "w0867",
+    "es": "bajar",
+    "de": "aussteigen",
+    "topic": "Stadt, Verkehr und Wege"
+  }
+]
