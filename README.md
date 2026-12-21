@@ -3,6 +3,8 @@
 **Die offlinefähige Spanisch-Lern-App fürs Handy, Tablet und den Desktop.**
 1.940 Grundwörter aus 15 Themen, jeder mit Beispielsatz und deutscher Übersetzung, kluge Wiederholungen, eigene Wortlisten und Fortschritt – ohne Konto, ohne Backend, ohne Tracking.
 
+**Live:** [wgerst-byte.github.io/palabra](https://wgerst-byte.github.io/palabra/) · **Quellcode:** [github.com/WGerst-byte/palabra](https://github.com/WGerst-byte/palabra)
+
 | Desktop | Smartphone |
 |:---:|:---:|
 | ![Palabra – Heute-Ansicht mit Tagesziel, Wiederholungen und Thema des Tages](assets/screenshots/dashboard.png) | ![Palabra – Lernen auf dem Smartphone](assets/screenshots/mobile-lernen.png) |
@@ -40,19 +42,11 @@ Alternativ genügt jeder andere statische Server, z. B. `python3 -m http.server 
 
 Beim ersten Start fragt Palabra nach deinem Rhythmus (5, 10 oder 15 Minuten) und startet direkt in die erste Lerneinheit. Alles lässt sich später in den Einstellungen anpassen.
 
-## Auf GitHub veröffentlichen
+## Veröffentlichung & Updates
 
-Das Repository ist lokal bereits initialisiert und committet. Du musst nur noch ein leeres GitHub-Repository anlegen, verbinden und pushen:
+Die App ist unter **[https://wgerst-byte.github.io/palabra/](https://wgerst-byte.github.io/palabra/)** veröffentlicht. Jeder Push auf `main` startet die CI und das GitHub-Pages-Deployment; die Workflows liegen in `.github/workflows/`.
 
-```powershell
-git remote add origin https://github.com/DEIN-NAME/palabra.git
-git push -u origin main
-```
-
-Danach im Repository **Settings → Pages → Source: GitHub Actions** auswählen. Der mitgelieferte Workflow veröffentlicht die App automatisch unter
-`https://DEIN-NAME.github.io/palabra/`.
-
-Die ausführliche Schritt-für-Schritt-Anleitung (inkl. Fallback ohne Actions, Updates, Custom Domain, Smartphone-Installation und Rechtecheck) steht in **[docs/VEROEFFENTLICHEN.md](docs/VEROEFFENTLICHEN.md)**.
+Für eine eigene Kopie in einem neuen Repository: leeres GitHub-Repository anlegen, `origin` auf die eigene Adresse setzen, `main` pushen und unter **Settings → Pages → Source** „GitHub Actions“ wählen. Die ausführliche Schritt-für-Schritt-Anleitung (inkl. Fallback ohne Actions, Updates, Custom Domain, Smartphone-Installation und Rechtecheck) steht in **[docs/VEROEFFENTLICHEN.md](docs/VEROEFFENTLICHEN.md)**.
 
 Enthalten sind außerdem:
 

@@ -71,6 +71,13 @@ Geprüfte Abläufe:
   temporär erhöhter SW-Version getestet: Update-Hinweis erscheint,
   „Jetzt aktualisieren“ aktiviert den neuen Worker, alter Cache wird
   entfernt, Seite lädt neu.
+- **Veröffentlichung:** Nach dem Push auf `main` liefen CI und der
+  GitHub-Pages-Workflow erfolgreich durch. Die Live-App unter
+  `https://wgerst-byte.github.io/palabra/` wurde in Edge gegen den echten
+  HTTPS-Ursprung geprüft: HTTP 200, Begrüßung, lokale Schriften, Manifest,
+  Icons, Lerneinheit, aktiver Service Worker mit 36 gecachten Einträgen und
+  Fortsetzen der Einheit nach Offline-Neuladen – ohne Konsolen- oder
+  HTTP-Fehler.
 - **Responsive:** 390 × 844 ohne horizontale Überläufe in Heute, Lernen
   (Start/Frage/Feedback/Abschluss), Wortschatz inkl. Modal, Fortschritt,
   Daten und Einstellungen; Desktop bei 1280 × 800 und 1440 × 900 geprüft.

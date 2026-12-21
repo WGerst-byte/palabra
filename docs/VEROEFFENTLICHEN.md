@@ -1,5 +1,11 @@
 # Palabra auf GitHub veröffentlichen
 
+> **Status:** Dieses Projekt ist bereits veröffentlicht:
+> **https://wgerst-byte.github.io/palabra/** (GitHub Pages, CI und Pages-Workflow
+> sind erfolgreich durchgelaufen). Die Anleitung unten beschreibt, wie du
+> Änderungen veröffentlichst oder eine eigene Kopie in einem neuen Repository
+> aufsetzt.
+
 Das Repository ist lokal bereits als Git-Repository mit einem ersten Commit
 vorbereitet. Du musst nur noch ein leeres GitHub-Repository anlegen, es
 verbinden und pushen. Danach übernimmt der enthaltene Workflow den Rest.
@@ -118,4 +124,3 @@ darf, die Quelle in `data/README.md` ergänzen oder sie durch eine selbst
 erstellte/gemeinfreie Liste ersetzen. Die App bezieht ihren Wortschatz aus
 `data/vocab.js`; für eine andere Liste genügt es, die Quelle bzw.
 `data/vocab.json` zu ersetzen und `scripts/build_vocab.py` anzupassen.
-
