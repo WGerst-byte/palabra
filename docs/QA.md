@@ -92,7 +92,12 @@ Geprüfte Abläufe:
   HTTPS-Ursprung geprüft: HTTP 200, Begrüßung, lokale Schriften, Manifest,
   Icons, Lerneinheit, aktiver Service Worker mit 36 gecachten Einträgen und
   Fortsetzen der Einheit nach Offline-Neuladen – ohne Konsolen- oder
-  HTTP-Fehler.
+  HTTP-Fehler. Am 28.12.2026 wurde der UX-Commit `6730101` veröffentlicht;
+  CI, GitHub Pages und der Pages-Build waren erfolgreich. Die Live-Prüfung
+  bestand 18/18 Punkte: Cache `static-palabra-v1.0.1`, mobiler Start-CTA,
+  Themenstreuung (10 Themen beim Standardpreset), „Lösung zeigen“,
+  sichtbare Wortschatzfilter, Speicherleiste inkl. Speichern und
+  Offline-Neuladen – ohne Laufzeit- oder HTTP-Fehler.
 - **Responsive:** 390 × 844 ohne horizontale Überläufe in Heute, Lernen
   (Start/Frage/Feedback/Abschluss), Wortschatz inkl. Modal, Fortschritt,
   Daten und Einstellungen; Desktop bei 1280 × 800 und 1440 × 900 geprüft.
