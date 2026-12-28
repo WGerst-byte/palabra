@@ -107,6 +107,38 @@ function interleaveByTopic(sortedItems) {
   return result;
 }
 
+/**
+ * Wählt `count` Einträge reihum aus den vorhandenen Themen aus.
+ * So besteht die erste Lektion nicht nur aus den ersten Wörtern des ersten
+ * Themas (z. B. zehn Zahlen), sondern zeigt direkt eine abwechslungsreiche
+ * Mischung. Innerhalb eines Themas bleibt die Quellreihenfolge erhalten.
+ */
+function pickDiverseByTopic(sortedItems, count) {
+  if (count <= 0) return [];
+  const topicQueues = new Map();
+  for (const item of sortedItems) {
+    const topic = item.word.topic;
+    if (!topicQueues.has(topic)) topicQueues.set(topic, []);
+    topicQueues.get(topic).push(item);
+  }
+  const queues = [...topicQueues.values()];
+  const result = [];
+  let round = 0;
+  while (result.length < count) {
+    let addedInRound = false;
+    for (const queue of queues) {
+      if (result.length >= count) break;
+      if (round < queue.length) {
+        result.push(queue[round]);
+        addedInRound = true;
+      }
+    }
+    if (!addedInRound) break;
+    round += 1;
+  }
+  return result;
+}
+
 /** Proportionale Mischung zweier Listen, die ihre interne Reihenfolge wahrt. */
 function mixProportionally(first, second) {
   const result = [];
@@ -196,7 +228,7 @@ export function buildSession({ words, reviews = {}, settings = {}, today, random
     reason: 'due',
     overdueDays: Math.max(0, diffDays(entry.review.due, today)),
   }));
-  const selectedNew = unseenPool.slice(0, newTake).map((entry) => ({
+  const selectedNew = pickDiverseByTopic(unseenPool, newTake).map((entry) => ({
     word: entry.word,
     order: entry.order,
     review: null,

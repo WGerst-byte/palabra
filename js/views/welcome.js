@@ -96,8 +96,8 @@ export default function renderWelcome(container, ctx) {
               }).join('')}
             </div>
 
-            <button type="button" class="btn btn-primary btn-lg btn-block welcome-start" id="start-button">
-              <span id="start-button-label">Mit „Regelmäßig“ starten</span>
+            <button type="button" class="btn btn-primary btn-lg btn-block welcome-start" id="start-button" data-welcome-start>
+              <span class="start-button-label">Mit „Regelmäßig“ starten</span>
               ${icon('arrowRight', { size: 19 })}
             </button>
             <button type="button" class="link-btn welcome-customize" id="customize-button">Lieber selbst einstellen</button>
@@ -113,12 +113,19 @@ export default function renderWelcome(container, ctx) {
         <span aria-hidden="true">·</span>
         <span>Eigene Wörter importierbar</span>
       </footer>
+
+      <div class="welcome-mobile-cta">
+        <button type="button" class="btn btn-primary btn-lg btn-block" id="start-button-mobile" data-welcome-start>
+          ${icon('play', { size: 18 })}
+          <span class="start-button-label">Mit „Regelmäßig“ starten</span>
+        </button>
+      </div>
     </section>
   `;
 
   const presetButtons = [...container.querySelectorAll('[data-preset]')];
-  const startLabel = container.querySelector('#start-button-label');
-  const startButton = container.querySelector('#start-button');
+  const startLabels = [...container.querySelectorAll('.start-button-label')];
+  const startButtons = [...container.querySelectorAll('[data-welcome-start]')];
   const customizeButton = container.querySelector('#customize-button');
 
   function selectPreset(id) {
@@ -129,7 +136,9 @@ export default function renderWelcome(container, ctx) {
       button.classList.toggle('is-selected', active);
       button.setAttribute('aria-pressed', String(active));
     });
-    if (startLabel) startLabel.textContent = `Mit „${preset.title}“ starten`;
+    startLabels.forEach((label) => {
+      label.textContent = `Mit „${preset.title}“ starten`;
+    });
   }
 
   function finishOnboarding(customize = false) {
@@ -157,7 +166,9 @@ export default function renderWelcome(container, ctx) {
   presetButtons.forEach((button) => {
     button.addEventListener('click', () => selectPreset(button.dataset.preset));
   });
-  startButton?.addEventListener('click', () => finishOnboarding(false));
+  startButtons.forEach((button) => {
+    button.addEventListener('click', () => finishOnboarding(false));
+  });
   customizeButton?.addEventListener('click', () => finishOnboarding(true));
 
   // Sanfter Start für Screenreader: Überschrift erhält den Fokus.

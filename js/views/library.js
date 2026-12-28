@@ -223,21 +223,73 @@ export default function renderLibrary(container, ctx, info = {}) {
     </article>`;
   }
 
+  function emptyListState() {
+    const query = search.trim();
+    const resetAction = `<div class="empty-actions"><button type="button" class="btn btn-primary" data-action="clear-filters">Alle Wörter anzeigen</button></div>`;
+    if (query) {
+      const shown = query.length > 36 ? `${query.slice(0, 35)}…` : query;
+      return {
+        iconName: 'search',
+        title: `Keine Treffer für „${shown}“`,
+        text: 'Prüfe die Schreibweise oder versuche einen allgemeineren Begriff. Gesucht wird in spanischen Wörtern, deutschen Übersetzungen und Themen.',
+        action: '<div class="empty-actions"><button type="button" class="btn btn-primary" data-action="clear-filters">Suche und Filter zurücksetzen</button></div>',
+      };
+    }
+    if (filterStatus === 'favorites') {
+      return {
+        iconName: 'star',
+        title: 'Noch keine Favoriten',
+        text: 'Tippe bei einem Wort auf den Stern, um es hier zu sammeln. So hast du schwierige Wörter und persönliche Lieblingswörter schnell wieder zur Hand.',
+        action: resetAction,
+      };
+    }
+    if (filterStatus === 'due') {
+      return {
+        iconName: 'check',
+        title: 'Keine Karten fällig',
+        text: 'Gerade wartet keine Wiederholung auf dich. Neue Wörter findest du im Lernbereich – oder stöbere in deinem Wortschatz.',
+        action: '<div class="empty-actions"><a class="btn btn-primary" href="#/lernen">Zum Lernen</a><button type="button" class="btn btn-secondary" data-action="clear-filters">Alle Wörter anzeigen</button></div>',
+      };
+    }
+    if (filterStatus === 'custom') {
+      return {
+        iconName: 'plus',
+        title: 'Noch keine eigenen Wörter',
+        text: 'Importiere deine eigene Wortliste als CSV oder Markdown – mit Vorschau, Beispielsätzen und Duplikatprüfung.',
+        action: '<div class="empty-actions"><a class="btn btn-primary" href="#/daten">Wörter importieren</a></div>',
+      };
+    }
+    const statusNames = { new: 'Neu', learning: 'Im Lernen', solid: 'Gefestigt', mastered: 'Gemeistert' };
+    if (statusNames[filterStatus]) {
+      return {
+        iconName: 'sparkles',
+        title: `Noch keine Wörter unter „${statusNames[filterStatus]}“`,
+        text: 'Sobald du Wörter lernst oder wiederholst, erscheinen sie hier. Du kannst auch alle Wörter anzeigen.',
+        action: resetAction,
+      };
+    }
+    if (filterTopic !== 'all') {
+      return {
+        iconName: 'words',
+        title: 'Keine Wörter zu diesem Thema',
+        text: 'Zu diesem Thema gibt es noch keine Einträge. Wähle ein anderes Thema oder zeige alle Wörter.',
+        action: resetAction,
+      };
+    }
+    return {
+      iconName: 'words',
+      title: 'Dein Wortschatz ist noch leer',
+      text: 'Importiere eigene Wörter, um loszulegen.',
+      action: '<div class="empty-actions"><a class="btn btn-primary" href="#/daten">Wörter importieren</a></div>',
+    };
+  }
+
   function renderList() {
     const filtered = getFilteredWords();
     const active = search.trim() !== '' || filterTopic !== 'all' || filterStatus !== 'all';
     const allCount = ctx.getWords().length;
     if (filtered.length === 0) {
-      listEl.innerHTML = emptyState({
-        iconName: 'search',
-        title: 'Keine Wörter gefunden',
-        text: active
-          ? 'Probier einen anderen Suchbegriff oder setze die Filter zurück.'
-          : 'In deinem Wortschatz ist noch nichts vorhanden.',
-        action: active
-          ? '<button type="button" class="btn btn-primary" data-action="clear-filters">Filter zurücksetzen</button>'
-          : '<a class="btn btn-primary" href="#/daten">Wörter importieren</a>',
-      });
+      listEl.innerHTML = emptyState(emptyListState());
       countEl.textContent = 'Keine Wörter gefunden';
     } else {
       const slice = filtered.slice(0, visibleCount);

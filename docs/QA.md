@@ -1,6 +1,6 @@
 # Qualitätssicherung & Selbstcheck
 
-Stand: 21. Dezember 2026 · Version 1.0.0
+Stand: 28. Dezember 2026 · Version 1.0.0
 
 Dieses Dokument hält fest, was automatisiert und im Browser geprüft wurde –
 und was bewusst nicht Teil der Prüfung war.
@@ -9,17 +9,26 @@ und was bewusst nicht Teil der Prüfung war.
 
 | Prüfung | Werkzeug | Ergebnis |
 |---|---|---|
-| Unit-Tests für SRS, Datumslogik, Antwortprüfung, Auswahl, Import, Zustand/Backup | Node.js `node --test` (54 Tests) | **54/54 bestanden** |
+| Unit-Tests für SRS, Datumslogik, Antwortprüfung, Auswahl, Import, Zustand/Backup, Session/Aufdecken | Node.js `node --test` (57 Tests) | **57/57 bestanden** |
 | Datenkonsistenz (1.940 Karten, 15 Themen, 1.940 Beispielsätze, keine Duplikate, IDs, Themen) | `scripts/check-data.mjs` | bestanden |
 | PWA-Precache: alle JS/CSS/Fonts/Screenshots im Service Worker vorhanden | `scripts/check-data.mjs` | bestanden (36 Einträge) |
 | Reproduzierbarer Daten-Build | `python scripts/build_vocab.py` | identische Ausgabe, 0 Warnungen |
-| Barrierefreiheit (WCAG 2.0/2.1/2.2 A + AA) | axe-core 4.14.1 in Microsoft Edge 159 | **0 Verstöße** in 17 geprüften Ansichten |
+| Barrierefreiheit (WCAG 2.0/2.1/2.2 A + AA) | axe-core 4.14.1 in Microsoft Edge 159 | **0 Verstöße** in 15 nach den UX-Änderungen erneut geprüften Ansichten (zuvor: 0 in 17) |
 
-Getestete Ansichten für axe: 11 helle/mobile Ansichten (Willkommen, Heute,
+Getestete Ansichten für axe (Ausgangsstand): 11 helle/mobile Ansichten (Willkommen, Heute,
 Wortschatz, Wortdetail-Modal, Fortschritt, Daten, Einstellungen, Lernen mit
 Frage + Feedback, mobile Heute- und Lernansicht) sowie 6 Ansichten im dunklen
 Theme (Heute, Wortschatz, Fortschritt, Daten, Einstellungen, Lernen) –
 zusammen 17.
+
+Nach der UX-Überarbeitung am 28.12.2026 wurden 15 Ansichten erneut geprüft –
+ebenfalls mit **0 Verstößen**: Willkommen mobil und Desktop, Auswahlfrage,
+Feedback nach „Lösung zeigen“, Wiederholung „Zweiter Anlauf“, Wortschatz mit
+umgebrochenen Filtern (hell/dunkel), Favoriten-Leerzustand, Einstellungen mit
+Speicherleiste (hell/dunkel), Heute dunkel sowie Schreibfrage und
+Schreib-Feedback (aufgedeckt, falsch, richtig) auf dem Desktop. axe markierte
+bei 17 Kontrastgruppen (u. a. Text auf Farbverläufen) eine manuelle Prüfung;
+diese wurden nicht als Verstoß gewertet.
 
 ## Browser- und Ablaufprüfung
 
@@ -27,6 +36,10 @@ Umgebung: Windows, Microsoft Edge 159 (Chromium, Headless), Playwright-Core
 als temporäres Testwerkzeug außerhalb des Projekts, lokaler Server
 `http://127.0.0.1:4173`. Zusätzlich wurde die mobile Ansicht bei 390 × 844
 Pixel mit Touch-/Mobile-Emulation geprüft.
+
+Für die UX-Überarbeitung wurde am 28.12.2026 erneut bei 320 × 568, 360 × 740,
+390 × 844, 768 × 1024 und 1366 × 900 geprüft; **109 von 109** Browser-Prüfungen
+bestanden (99 im Hauptdurchlauf und 10 Zusatzprüfungen bei 320 und 1024 px).
 
 Geprüfte Abläufe:
 
@@ -70,7 +83,9 @@ Geprüfte Abläufe:
   offline; zweiter Tab startet offline aus dem Cache. Update-Flow mit
   temporär erhöhter SW-Version getestet: Update-Hinweis erscheint,
   „Jetzt aktualisieren“ aktiviert den neuen Worker, alter Cache wird
-  entfernt, Seite lädt neu.
+  entfernt, Seite lädt neu. Am 28.12.2026 mit Cache `static-palabra-v1.0.1`
+  erneut bestätigt: 36 Einträge, geänderte Dateien im Cache, Offline-Neuladen
+  sowie Lerneinheit inkl. „Lösung zeigen“ ohne Laufzeit- oder Konsolenfehler.
 - **Veröffentlichung:** Nach dem Push auf `main` liefen CI und der
   GitHub-Pages-Workflow erfolgreich durch. Die Live-App unter
   `https://wgerst-byte.github.io/palabra/` wurde in Edge gegen den echten
@@ -81,6 +96,17 @@ Geprüfte Abläufe:
 - **Responsive:** 390 × 844 ohne horizontale Überläufe in Heute, Lernen
   (Start/Frage/Feedback/Abschluss), Wortschatz inkl. Modal, Fortschritt,
   Daten und Einstellungen; Desktop bei 1280 × 800 und 1440 × 900 geprüft.
+- **UX-Überarbeitung (28.12.2026):** mobiler Start-CTA ohne Scrollen
+  (320–768 px), Preset-Wechsel aktualisiert beide Start-Buttons, erste Lektion
+  mit 15 neuen Wörtern über alle 15 Themen gestreut; „Lösung zeigen“ in
+  Auswahl und Schreiben, Zählung als nicht gewusst, erneuter Anlauf und
+  konsistentes Feedback
+  (inkl. „Weiter“ vollständig über der Bottom-Nav); alle acht
+  Wortschatz-Filter ohne verstecktes Horizontalscrollen, kontextuelle
+  Leerzustände; Speicherleiste zeigt ungespeicherte Einstellungen, speichert
+  zuverlässig (auch bei sichtbarem Toast) und bleibt nach Reload erhalten;
+  Installations-Button sichtbar, Navigationslabels vollständig; keine
+  Laufzeit- oder HTTP-Fehler in den geprüften Abläufen.
 
 ## Manuelle/redaktionelle Prüfung der Daten
 
@@ -125,7 +151,7 @@ Geprüfte Abläufe:
 | Lokale Persistenz, Export/Import als JSON | erfüllt (localStorage, Backup) |
 | Responsive, freundlich, WCAG AA, Tastatur, Fokus, reduzierte Bewegung | erfüllt – axe 0 Verstöße, Tastaturflüsse geprüft |
 | Keine Dark Patterns, keine Werbung, keine Bestrafung | erfüllt |
-| Tests für SRS, Antwortprüfung, Auswahl | erfüllt – 54 Tests gesamt |
+| Tests für SRS, Antwortprüfung, Auswahl, Session/Aufdecken | erfüllt – 57 Tests gesamt |
 | README mit Start, Importformat, Tastenkürzeln, Didaktik | erfüllt |
 | GitHub-Vorbereitung | erfüllt – Repo, CI, Pages-Workflow, Lizenz, Templates, Anleitung |
 | Smartphone-tauglich & einfach installierbar | erfüllt als installierbare PWA; mobile Ansicht geprüft |

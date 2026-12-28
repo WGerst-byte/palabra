@@ -86,7 +86,7 @@ eine Verbindung.
 1. `https://DEIN-NAME.github.io/palabra/` öffnen und die Begrüßung abschließen.
 2. Eine Karte beantworten, Seite neu laden: Der Fortschritt bleibt erhalten.
 3. In den DevTools unter **Application → Service Workers** prüfen, ob der
-   Worker aktiv ist; unter **Cache Storage** liegt `static-palabra-v1.0.0`.
+   Worker aktiv ist; unter **Cache Storage** liegt `static-palabra-v1.0.1`.
 4. Flugmodus/Offline-Modus aktivieren und die Seite neu laden: Sie muss
    weiter funktionieren.
 5. Auf dem Smartphone installieren und die App einmal im Standalone-Modus
@@ -108,8 +108,8 @@ eine Verbindung.
 
 1. Änderungen committen und auf `main` pushen.
 2. Wurden Dateien geändert, die im `APP_SHELL` von `sw.js` stehen, dort
-   `VERSION` erhöhen (z. B. `palabra-v1.0.1`). Sonst zeigen installierte
-   Geräte u. U. noch die alte App-Shell.
+   `VERSION` erhöhen (z. B. von `palabra-v1.0.1` auf `palabra-v1.0.2`).
+   Sonst zeigen installierte Geräte u. U. noch die alte App-Shell.
 3. Der Pages-Workflow deployt automatisch. Die App zeigt bei geöffneter
    Seite „Eine neue Version von Palabra ist verfügbar“ mit
    „Jetzt aktualisieren“.

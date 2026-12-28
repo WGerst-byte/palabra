@@ -83,7 +83,7 @@ Nach der Installation:
 2. **Lernen** plant eine Einheit aus fälligen Wiederholungen und – im Rahmen deines Tageskontingents – neuen Wörtern. Die Länge folgt deiner gewählten Einheitendauer (Standard: 10 Minuten ≈ 12 Karten).
 3. Du beantwortest pro Karte eine Frage: Multiple Choice oder Freitext, je nach Sicherheit und Einstellung.
 4. Nach jeder Antwort gibt es sofort Feedback: Lösung, Beispielsatz, ggf. Merkhilfe, falscher Freund oder Verwechslungshinweis.
-5. Nicht gewusste Karten kommen in derselben Runde noch einmal. Falsch ist Teil des Lernens – ohne Strafe, ohne Punktabzug.
+5. Nicht gewusste Karten – auch aufgedeckte – kommen in derselben Runde noch einmal. Wer nicht raten möchte, wählt „Lösung zeigen“; das zählt als noch nicht gewusst. Falsch ist Teil des Lernens – ohne Strafe, ohne Punktabzug.
 6. Am Ende zeigt die Auswertung Karten, „auf Anhieb richtig“, neue Wörter und Zeit. Bei richtiger Antwort kannst du optional „Das war leicht“ wählen.
 
 ### Spaced Repetition
@@ -103,11 +103,11 @@ Ease startet bei 2,5 (Grenzen 1,3–3,0), Intervalle sind auf 365 Tage begrenzt.
 
 - **Fällige zuerst:** Überfällige und heute fällige Karten haben Vorrang. Freie Plätze werden mit neuen Wörtern gefüllt.
 - **Tageskontingent:** Neue Wörter werden nur eingeführt, solange `neue Wörter pro Tag − heute schon eingeführte` Platz lässt. Eingeführte Wörter werden über `firstSeenAt` tagesgenau gezählt.
-- **Themen mischen:** Fällige und neue Karten werden abwechselnd über Themen verteilt; aufeinanderfolgende Karten mit demselben Thema werden möglichst vermieden.
+- **Themen mischen:** Fällige und neue Karten werden abwechselnd über Themen verteilt; aufeinanderfolgende Karten mit demselben Thema werden möglichst vermieden. Auch die Auswahl neuer Wörter greift reihum über die vorhandenen Themen, damit schon die erste Lektion eine Mischung ist und nicht nur aus einem Themenblock besteht.
 - **Richtung nach Erfahrung:** „Gemischt“ beginnt mit Erkennen (ES→DE) und wählt danach die Richtung mit weniger Übung bzw. schwächerer Trefferquote. So wird aus Erkennen schrittweise Abrufen (DE→ES).
 - **Übungsform nach Sicherheit:** Neue Wörter und die erste Begegnung in einer Richtung sind Multiple Choice. Mit wachsender Sicherheit kommt Schreiben hinzu; in den Einstellungen lässt sich beides fest vorgeben.
 - **Sanfte Ablenker:** Falsche Optionen sind nie gültige Alternativübersetzungen. Bevorzugt kommen sie aus demselben Thema und – wenn vorhanden – aus den kuratierten Verwechslungspaaren (z. B. `casa`/`caza`, `perro`/`pero`).
-- **Fehler erneut sehen:** Eine falsch beantwortete Karte wird nach drei Karten erneut eingereiht – höchstens einmal pro Runde. Auch danach bleibt sie für die nächste Wiederholung vorgemerkt.
+- **Fehler erneut sehen:** Eine falsch beantwortete oder aufgedeckte Karte wird nach drei Karten erneut eingereiht – höchstens einmal pro Runde. Auch danach bleibt sie für die nächste Wiederholung vorgemerkt.
 
 ### Antwortprüfung
 
@@ -217,9 +217,9 @@ Ohne Kopfzeile gilt die Reihenfolge `es, de, topic, exampleEs, exampleDe`. Ferti
 - **Tastaturbedienung** für alle Funktionen; `:focus-visible`-Ringe; Skip-Link; logische Fokusführung; Fokusfalle und `Esc` in Dialogen; Fokus kehrt nach dem Schließen zurück.
 - **Screenreader-Unterstützung:** Landmarks, Labels, `aria-current`, `aria-pressed`, `aria-live`-Statusmeldungen, Fortschrittsbalken mit Werten, Diagramme mit zusammenfassendem `aria-label` und Tabellen-Fallback.
 - **Bewegung:** `prefers-reduced-motion` reduziert Übergänge und Scroll-Animationen; keine essenziellen Animationen.
-- **Responsiv:** Desktop-Sidebar, mobile Bottom-Navigation, Touch-Ziele, Bottom-Sheet-Dialoge, kein horizontaler Überlauf bei 390 px.
+- **Responsiv:** Desktop-Sidebar, mobile Bottom-Navigation, Touch-Ziele, Bottom-Sheet-Dialoge, kein horizontaler Überlauf ab 320 px (geprüft bei 320, 360, 390, 768 und 1366 px).
 - **Visuelles Konzept:** warmes Papier, Terrakotta, Waldgrün und Sonnengold; lokale Schriften **Fraunces** (Display) und **DM Sans** (Text), beide SIL OFL 1.1.
-- **Automatisierte Prüfung:** axe-core 4.14.1 (WCAG 2.0/2.1/2.2 A + AA) meldete in 17 geprüften Ansichten (hell, dunkel, mobil) **0 Verstöße**; Details in [docs/QA.md](docs/QA.md). Die Prüfung mit echten Screenreadern und auf echten Geräten steht noch aus.
+- **Automatisierte Prüfung:** axe-core 4.14.1 (WCAG 2.0/2.1/2.2 A + AA) meldete in den 15 nach den UX-Änderungen erneut geprüften Ansichten (hell, dunkel, mobil) **0 Verstöße**; zuvor waren bereits 17 Ansichten geprüft. Details in [docs/QA.md](docs/QA.md). Die Prüfung mit echten Screenreadern und auf echten Geräten steht noch aus.
 
 ## Technik
 
@@ -259,7 +259,7 @@ Palabra/
 │   ├── check-data.mjs          Daten-, Manifest- und SW-Precache-Prüfung
 │   ├── serve.mjs               kleiner Zero-Dependency-Dev-Server
 │   └── create_icons.py         Icon-Generator (Entwicklungswerkzeug, Pillow)
-├── tests/                      54 Unit-Tests (node:test)
+├── tests/                      57 Unit-Tests (node:test)
 ├── docs/                       Deployment, QA, Importbeispiele
 └── .github/                    CI, GitHub Pages, Issue-Templates
 ```
@@ -268,7 +268,7 @@ Palabra/
 
 ```bash
 node scripts/serve.mjs --port 4173   # lokaler Server
-npm test                              # 54 Unit-Tests
+npm test                              # 57 Unit-Tests
 npm run check:data                    # Datenkonsistenz + PWA-Precache
 python3 scripts/build_vocab.py        # Wortschatz aus den Quellen neu bauen
 ```

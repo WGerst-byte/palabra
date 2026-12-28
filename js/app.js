@@ -63,7 +63,7 @@ const MOBILE_NAV = [
   { path: '/lernen', label: 'Lernen', icon: 'learn' },
   { path: '/wortschatz', label: 'Wörter', icon: 'words' },
   { path: '/fortschritt', label: 'Fortschritt', icon: 'progress' },
-  { path: '/einstellungen', label: 'Mehr', icon: 'settings' },
+  { path: '/einstellungen', label: 'Einstellungen', icon: 'settings' },
 ];
 
 const appEl = document.getElementById('app');
@@ -814,7 +814,7 @@ function startSession({ fresh = true } = {}) {
   return { started: true, empty: false, plan, session };
 }
 
-function submitSessionAnswer({ input = '', optionIndex = null } = {}) {
+function submitSessionAnswer({ input = '', optionIndex = null, reveal = false } = {}) {
   if (!session || session.status !== 'active') return { error: 'Es läuft gerade keine Einheit.' };
   const today = getToday();
   const d = getDerived();
@@ -823,6 +823,7 @@ function submitSessionAnswer({ input = '', optionIndex = null } = {}) {
     state,
     input,
     optionIndex,
+    reveal,
     today,
     words: d.words,
     lexicon: d.lexicon,

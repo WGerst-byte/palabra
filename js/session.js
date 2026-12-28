@@ -12,7 +12,7 @@ import {
   chooseExercise,
   requeueAfterMiss,
 } from './core/selection.js';
-import { checkAnswer, getExpectedAnswer } from './core/matching.js';
+import { checkAnswer, getAcceptedAnswers, getExpectedAnswer } from './core/matching.js';
 import {
   applyAnswerToState,
   registerSessionFinished,
@@ -95,6 +95,7 @@ export function submitAnswer({
   state,
   input = '',
   optionIndex = null,
+  reveal = false,
   today,
   words,
   lexicon = null,
@@ -108,7 +109,21 @@ export function submitAnswer({
   const expected = getExpectedAnswer(word, item.direction);
   let result;
 
-  if (item.exercise === 'choice') {
+  if (reveal) {
+    // Wer nicht weiterweiß, darf die Lösung aufdecken. Das zählt bewusst als
+    // „noch nicht gewusst“: Die Karte wird erneut eingeplant und kommt in
+    // derselben Runde noch einmal, statt dass jemand raten muss.
+    result = {
+      status: 'incorrect',
+      reason: 'revealed',
+      expected,
+      accepted: getAcceptedAnswers(word, item.direction, words, lexicon),
+      matched: null,
+      input: '',
+    };
+    input = '';
+    optionIndex = null;
+  } else if (item.exercise === 'choice') {
     if (!Number.isInteger(optionIndex) || !item.options?.[optionIndex]) {
       return { error: 'Bitte wähle eine Antwort aus.' };
     }
@@ -201,6 +216,7 @@ export function submitAnswer({
     retryCount: Number(item.retryCount) || 0,
     isFirstAttempt,
     wasNew,
+    revealed: Boolean(reveal),
     requeued,
     easyApplied: false,
     previousReview: applied.previousReview,

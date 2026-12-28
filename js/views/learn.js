@@ -238,6 +238,13 @@ export default function renderLearn(container, ctx) {
       : item.isNew
         ? `<span class="badge badge--new">${icon('sparkles', { size: 13 })} Neu für dich</span>`
         : `<span class="badge badge--due">${icon('rotate', { size: 13 })} Wiederholung</span>`;
+    const revealRow = `
+      <div class="question-skip-row">
+        <button type="button" class="link-btn question-skip" data-action="reveal">
+          ${icon('info', { size: 15 })} <span>Lösung zeigen</span>
+          <span class="question-skip__note">zählt als noch nicht gewusst</span>
+        </button>
+      </div>`;
 
     let answerArea = '';
     if (item.exercise === 'choice') {
@@ -255,6 +262,7 @@ export default function renderLearn(container, ctx) {
             .join('')}
         </div>
         <p class="answer-help">${icon('info', { size: 14 })} Wähle die passende Antwort. Mit den Tasten <kbd class="kbd">1</kbd>–<kbd class="kbd">4</kbd> geht es noch schneller.</p>
+        ${revealRow}
       `;
     } else {
       const showHints = booleanSetting(state, 'showHints');
@@ -288,6 +296,7 @@ export default function renderLearn(container, ctx) {
               : ''
           }
         </form>
+        ${revealRow}
       `;
     }
 
@@ -364,10 +373,17 @@ export default function renderLearn(container, ctx) {
         notes.push(`Mit der vollständigen Form „${feedback.matched || feedback.expected}“ ist es perfekt.`);
       }
     } else if (feedback.status === 'incorrect') {
-      tone = 'incorrect';
-      iconName = 'rotate';
-      kicker = feedback.requeued ? 'Noch nicht – wir sehen uns gleich wieder' : 'Noch nicht – das wird später wiederholt';
-      title = feedback.requeued ? 'Das üben wir gleich noch einmal.' : 'Noch nicht ganz – kein Problem.';
+      if (feedback.revealed) {
+        tone = 'almost';
+        iconName = 'bulb';
+        kicker = 'Lösung angezeigt – zählt als noch nicht gewusst';
+        title = feedback.requeued ? 'Gleich noch einmal – dann klappt es.' : 'Für die nächste Runde vorgemerkt.';
+      } else {
+        tone = 'incorrect';
+        iconName = 'rotate';
+        kicker = feedback.requeued ? 'Noch nicht – wir sehen uns gleich wieder' : 'Noch nicht – das wird später wiederholt';
+        title = feedback.requeued ? 'Das üben wir gleich noch einmal.' : 'Noch nicht ganz – kein Problem.';
+      }
     } else if (feedback.easyApplied) {
       kicker = 'Als leicht markiert';
       title = '¡Perfecto!';
@@ -415,12 +431,21 @@ export default function renderLearn(container, ctx) {
     const details = feedbackDetails(feedback, word);
     const audioOn = audioReady();
     const wrong = feedback.status === 'incorrect';
+    const revealed = Boolean(feedback.revealed);
     const canEasy = feedback.grade === 'good' && feedback.status === 'correct' && !feedback.easyApplied && !feedback.hintUsed;
     const isLast = session.currentIndex + 1 >= session.queue.length;
     const confusables = getConfusableEntries(word, ctx.getWords());
     const noteText = word.note ? word.note.replace(/^Falscher Freund:\s*/i, '') : '';
     const directionLabel = feedback.direction === 'es-de' ? 'ES → DE' : 'DE → ES';
     const exerciseLabel = feedback.exercise === 'choice' ? 'Auswahl' : 'Schreiben';
+    const wrongAsideTitle = revealed ? 'Jetzt kennst du die Lösung.' : feedback.requeued ? 'Gleich noch einmal.' : 'Für später vorgemerkt.';
+    const wrongAsideCopy = revealed
+      ? feedback.requeued
+        ? 'Du hast die Lösung aufgedeckt. Nimm dir kurz das Beispiel mit – gleich versuchst du es selbst noch einmal.'
+        : 'Du hast die Lösung aufgedeckt. Nimm dir kurz das Beispiel mit – die Karte ist für die nächste Runde vorgemerkt.'
+      : feedback.requeued
+        ? 'Die Karte kommt in derselben Runde noch einmal. Lies dir kurz Beispiel und Merkhilfe durch – dann klappt es.'
+        : 'Die Karte ist für die nächste Runde vorgemerkt. Lies dir kurz Beispiel und Merkhilfe durch – dann geht es weiter.';
 
     const notesHtml = details.notes.length
       ? `<ul class="feedback-notes">${details.notes.map((note) => `<li>${escapeHtml(note)}</li>`).join('')}</ul>`
@@ -455,7 +480,7 @@ export default function renderLearn(container, ctx) {
               <p class="question-label">${feedback.status === 'incorrect' ? 'Die Lösung' : 'Erkannt'}</p>
               <h1 class="question-word" id="question-heading" tabindex="-1" lang="es">${escapeHtml(word.es)}</h1>
               <p class="question-meaning" lang="de">${escapeHtml(word.de)}</p>
-              ${wrong ? `<p class="feedback-user-answer">Deine Antwort: <strong>${escapeHtml(feedback.input || '–')}</strong></p>` : ''}
+              ${wrong && !revealed ? `<p class="feedback-user-answer">Deine Antwort: <strong>${escapeHtml(feedback.input || '–')}</strong></p>` : ''}
             </article>
 
             <section class="feedback feedback--${details.tone}" aria-labelledby="feedback-title">
@@ -501,10 +526,10 @@ export default function renderLearn(container, ctx) {
           </div>
           <aside class="learn-aside" aria-label="Tastenkürzel">
             <div class="card learn-tip learn-tip--compact">
-              <span class="learn-tip__icon">${icon(wrong ? 'rotate' : 'check', { size: 22 })}</span>
-              <p class="eyebrow">${wrong ? 'Fehler sind Lernstoff' : 'Schön gemacht'}</p>
-              <h2>${wrong ? 'Beim nächsten Mal sitzt es.' : 'Weiter im Rhythmus.'}</h2>
-              <p>${wrong ? 'Die Karte wurde für später vorgemerkt. Lies dir kurz Beispiel und Merkhilfe durch – dann geht es weiter.' : 'Nimm dir einen Moment für das Beispiel. Danach wartet schon die nächste Karte.'}</p>
+              <span class="learn-tip__icon">${icon(revealed ? 'bulb' : wrong ? 'rotate' : 'check', { size: 22 })}</span>
+              <p class="eyebrow">${revealed ? 'Lösung angesehen' : wrong ? 'Fehler sind Lernstoff' : 'Schön gemacht'}</p>
+              <h2>${wrong ? wrongAsideTitle : 'Weiter im Rhythmus.'}</h2>
+              <p>${wrong ? wrongAsideCopy : 'Nimm dir einen Moment für das Beispiel. Danach wartet schon die nächste Karte.'}</p>
             </div>
             <div class="learn-shortcuts">
               <p class="eyebrow">Tastenkürzel</p>
@@ -687,6 +712,21 @@ export default function renderLearn(container, ctx) {
     renderAll();
   }
 
+  function revealAnswer() {
+    if (busy) return;
+    const session = getActive();
+    if (!session || session.phase !== 'question') return;
+    busy = true;
+    const result = ctx.submitSessionAnswer({ reveal: true });
+    if (result.error) {
+      busy = false;
+      ctx.toast(result.error, { type: 'info' });
+      return;
+    }
+    busy = false;
+    renderAll();
+  }
+
   function goNext() {
     if (busy) return;
     const session = getActive();
@@ -810,6 +850,9 @@ export default function renderLearn(container, ctx) {
     } else if (action === 'hint') {
       event.preventDefault();
       revealHint();
+    } else if (action === 'reveal') {
+      event.preventDefault();
+      revealAnswer();
     } else if (action === 'next') {
       event.preventDefault();
       goNext();

@@ -248,6 +248,14 @@ export default function renderSettings(container, ctx) {
             </div>
           </aside>
         </div>
+
+        <div class="settings-savebar" id="settings-savebar" hidden>
+          <div class="settings-savebar__text">
+            <strong>Ungespeicherte Änderungen</strong>
+            <span>Noch nicht gespeichert</span>
+          </div>
+          <button type="submit" class="btn btn-primary" id="save-settings-mobile">${icon('check', { size: 16 })} Speichern</button>
+        </div>
       </form>
     </section>
   `;
@@ -260,6 +268,7 @@ export default function renderSettings(container, ctx) {
   const dailyGoalOut = container.querySelector('#dailyGoal-out');
   const newWordsOut = container.querySelector('#newWordsPerDay-out');
   const sessionEstimate = container.querySelector('#session-estimate');
+  const savebar = container.querySelector('#settings-savebar');
   let dirty = false;
 
   function updateOutputs() {
@@ -272,6 +281,8 @@ export default function renderSettings(container, ctx) {
 
   function setDirty(value) {
     dirty = value;
+    if (savebar) savebar.hidden = !value;
+    form.classList.toggle('has-unsaved', value);
     if (!saveStatus) return;
     saveStatus.classList.toggle('is-dirty', value);
     saveStatus.classList.toggle('is-saved', !value);
@@ -282,20 +293,12 @@ export default function renderSettings(container, ctx) {
 
   form.addEventListener('input', () => {
     updateOutputs();
-    if (!dirty) {
-      dirty = true;
-      saveStatus.classList.add('is-dirty');
-      saveStatus.textContent = 'Ungespeicherte Änderungen – noch nicht gespeichert.';
-    }
+    if (!dirty) setDirty(true);
   });
 
   form.addEventListener('change', () => {
     updateOutputs();
-    if (!dirty) {
-      dirty = true;
-      saveStatus.classList.add('is-dirty');
-      saveStatus.textContent = 'Ungespeicherte Änderungen – noch nicht gespeichert.';
-    }
+    if (!dirty) setDirty(true);
   });
 
   form.addEventListener('submit', (event) => {
@@ -316,12 +319,7 @@ export default function renderSettings(container, ctx) {
     const current = ctx.getState();
     const nextState = normalizeState({ ...current, settings: candidateSettings });
     ctx.setState(nextState);
-    dirty = false;
-    if (saveStatus) {
-      saveStatus.classList.remove('is-dirty');
-      saveStatus.classList.add('is-saved');
-      saveStatus.textContent = 'Gespeichert. Deine Änderungen sind aktiv.';
-    }
+    setDirty(false);
     const saveButton = container.querySelector('#save-settings');
     if (saveButton) {
       saveButton.classList.add('is-saved');

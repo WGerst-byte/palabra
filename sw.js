@@ -11,7 +11,7 @@
  * Bei Änderungen an gecachten Dateien VERSION erhöhen.
  */
 
-const VERSION = 'palabra-v1.0.0';
+const VERSION = 'palabra-v1.0.1';
 const CACHE_NAME = `static-${VERSION}`;
 
 const APP_SHELL = [
